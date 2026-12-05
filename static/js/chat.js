@@ -294,10 +294,13 @@
       updateContextBadge(d.country_kr, d.iso_code);
     });
 
-    // dashboard.js의 submit 훅 연결
+    // dashboard.js의 submit 훅 및 외부 원클릭 질문 전송 훅 연결
     window.handleDashboardChat = async (e) => {
       if (e) e.preventDefault();
       await sendChatMessage(inputEl.value);
+    };
+    window.sendDashboardChatPrompt = async (promptText) => {
+      await sendChatMessage(promptText);
     };
 
     // Enter 전송 / Shift+Enter 줄바꿈 처리

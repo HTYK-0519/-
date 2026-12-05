@@ -1077,13 +1077,16 @@
         formatter: (params) => {
           const item = params[0] && params[0].data && params[0].data.groupObj;
           if (!item) return "";
+          const clickHint = detail.has_detail_jobs
+            ? "클릭하여 하위 세부 직무 보기 ▼"
+            : "클릭하여 청년·주니어 연봉 기준선 및 AI 초봉 검색 보기 ▼";
           return `
             <div style="font-family:Pretendard,sans-serif;font-size:12.5px;color:#0f172a;">
               <strong>${escapeHtml(item.job_group_kr)}</strong> <span style="color:#64748b;">(${escapeHtml(item.isco_code)})</span><br/>
               명목 평균 연봉: <strong>$${Math.round(item.avg_wage_usd).toLocaleString()}</strong><br/>
               PPP 평균 연봉: <strong>$${Math.round(item.avg_wage_ppp_usd).toLocaleString()}</strong><br/>
               청년 취업 비중: <strong>${Number(item.youth_share_pct).toFixed(1)}%</strong> · 전망: <strong>${escapeHtml(item.growth_outlook)}</strong><br/>
-              <span style="font-size:11px;color:#1d4ed8;">클릭하여 하위 세부 직무 보기 ▼</span>
+              <span style="font-size:11px;color:#1d4ed8;">${clickHint}</span>
             </div>
           `;
         },
@@ -1136,32 +1139,88 @@
     const container = document.getElementById("detailJobsContainer");
     if (!detail) return;
 
-    // 공식 세부 직무 미제공 국가 처리
-    if (!detail.has_detail_jobs) {
-      container.innerHTML = `
-        <div class="detail-jobs-empty-notice">
-          공식 세부 직무 통계 미제공 국가입니다. AI 챗봇에서 최신 현지 채용 정보를 검색해 보세요.
-        </div>
-      `;
-      return;
-    }
-
     if (!jobGroupId) {
-      container.innerHTML = `
-        <div class="detail-jobs-placeholder">
-          위 차트에서 관심 직무군 막대를 클릭하면 <strong>${escapeHtml(detail.country_kr)}</strong>의 세부 직무(2-Depth) 평균 연봉·신입 초봉·채용 요건이 펼쳐집니다.
-        </div>
-      `;
+      const guideText = detail.has_detail_jobs
+        ? `위 차트에서 관심 직무군 막대를 클릭하면 <strong>${escapeHtml(detail.country_kr)}</strong>의 세부 직무(2-Depth) 평균 연봉·신입 초봉·채용 요건이 펼쳐집니다.`
+        : `위 차트에서 관심 직무군 막대를 클릭하면 <strong>${escapeHtml(detail.country_kr)}</strong>의 <strong>공식 청년·주니어 연봉 기준선</strong>과 <strong>원클릭 AI 신입 초봉 검색</strong>이 펼쳐집니다.`;
+      container.innerHTML = `<div class="detail-jobs-placeholder">${guideText}</div>`;
       return;
     }
 
     const groupObj = (detail.job_groups || []).find((g) => g.job_group_id === jobGroupId);
-    if (!groupObj || !groupObj.detail_jobs || groupObj.detail_jobs.length === 0) {
+    if (!groupObj) return;
+
+    // 공식 세부 직무 미수록 26개국: 공식 청년·주니어 직무군 연봉 기준선 요약 카드 + 원클릭 AI 초봉 검색 버튼 제공
+    if (!detail.has_detail_jobs || !groupObj.detail_jobs || groupObj.detail_jobs.length === 0) {
+      const bm = groupObj.youth_benchmark;
+      const aiPrompt = `${detail.country_kr}(${detail.iso_code}) ${groupObj.job_group_kr} 분야의 주요 세부 직무별 현지 신입 초봉(Entry-level 연봉) 수준과 채용·비자 여건을 검색해서 참고 링크와 함께 알려줘`;
+
+      const benchmarkCardHtml = bm
+        ? `
+          <article class="detail-job-card youth-benchmark-card">
+            <div class="detail-job-top">
+              <div>
+                <h4 class="detail-job-kr">${escapeHtml(groupObj.job_group_kr)} 청년·주니어 공식 연봉 기준선</h4>
+                <p class="detail-job-en">${escapeHtml(bm.source_org)} · ${escapeHtml(groupObj.isco_code)}</p>
+              </div>
+              <span class="demand-pill high">${escapeHtml(bm.age_band_label)}</span>
+            </div>
+            <div class="detail-wage-row">
+              <span>청년 명목 연봉 <strong>$${Math.round(bm.youth_wage_usd).toLocaleString()}</strong></span>
+              <span>청년 PPP 연봉 <strong>$${Math.round(bm.youth_wage_ppp_usd).toLocaleString()}</strong></span>
+              <span class="detail-code-tag">전 연령 대비 ${Number(bm.ratio_vs_all_age_pct)}%</span>
+            </div>
+            <p class="detail-job-note">
+              ${escapeHtml(bm.official_ref_text)}. 세부 소분류(4자리) 직업별 초봉은 국가 통계청 미공표 대상으로, 아래 버튼을 누르면 AI가 현지 현업 초봉과 출처 링크를 바로 검색해 드립니다.
+            </p>
+            <button type="button" id="askAiEntryWageBtn" class="ai-entry-search-btn" data-ai-prompt="${escapeHtml(aiPrompt)}">
+              🔍 AI 챗봇으로 '${escapeHtml(detail.country_kr)} ${escapeHtml(groupObj.job_group_kr)}' 세부 신입 초봉·채용 검색
+            </button>
+          </article>
+        `
+        : `
+          <div class="detail-jobs-empty-notice">
+            공식 세부 직무 통계 미제공 국가입니다.
+            <button type="button" id="askAiEntryWageBtn" class="ai-entry-search-btn" data-ai-prompt="${escapeHtml(aiPrompt)}">
+              🔍 AI 챗봇으로 '${escapeHtml(detail.country_kr)} ${escapeHtml(groupObj.job_group_kr)}' 신입 초봉 검색
+            </button>
+          </div>
+        `;
+
       container.innerHTML = `
-        <div class="detail-jobs-empty-notice">
-          공식 세부 직무 통계 미제공 국가입니다. AI 챗봇에서 최신 현지 채용 정보를 검색해 보세요.
+        <div class="detail-group-banner">
+          <span class="detail-group-title">
+            [${escapeHtml(detail.country_kr)}] ${escapeHtml(groupObj.job_group_kr)} 청년·초임 기준선
+          </span>
+          <button type="button" id="closeDetailJobsBtn" class="btn-outline-sm" style="height:26px;font-size:11px;padding:0 8px;">
+            접기
+          </button>
         </div>
+        <div class="detail-cards-list">${benchmarkCardHtml}</div>
       `;
+
+      const closeBtn = document.getElementById("closeDetailJobsBtn");
+      if (closeBtn) {
+        closeBtn.addEventListener("click", () => {
+          state.selectedJobGroupId = null;
+          renderJobGroupsChart(state.activeDetail);
+          renderDetailJobsArea(state.activeDetail, null);
+        });
+      }
+
+      const aiBtn = document.getElementById("askAiEntryWageBtn");
+      if (aiBtn) {
+        aiBtn.addEventListener("click", () => {
+          const promptText = aiBtn.getAttribute("data-ai-prompt");
+          if (promptText && typeof window.sendDashboardChatPrompt === "function") {
+            window.sendDashboardChatPrompt(promptText);
+            const dockEl = document.getElementById("aiChatbotDock");
+            if (dockEl) {
+              dockEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+            }
+          }
+        });
+      }
       return;
     }
 

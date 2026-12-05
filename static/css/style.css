@@ -705,6 +705,33 @@ body {
   color: var(--text-secondary);
 }
 
+.detail-job-card.youth-benchmark-card {
+  border-left-color: var(--accent-teal);
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+}
+
+.ai-entry-search-btn {
+  margin-top: 10px;
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #93c5fd;
+  border-radius: var(--radius-sm);
+  background: var(--brand-primary-soft);
+  color: var(--brand-primary);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-align: center;
+}
+
+.ai-entry-search-btn:hover {
+  background: var(--brand-primary);
+  border-color: var(--brand-primary);
+  color: #ffffff;
+}
+
 /* ---------------- 우측 하단 AI 챗봇 컨테이너 (Phase 4 연결 슬롯) ---------------- */
 .chatbot-dock {
   flex-shrink: 0;
