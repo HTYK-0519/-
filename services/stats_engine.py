@@ -90,18 +90,28 @@ class StatsEngine:
         eu_path = config.RAW_DATA_DIR / "Eurostat_30세미만_직종별_연평균임금_2022.csv"
         oecd_yw_path = config.RAW_DATA_DIR / "OECD_청년고용_국가별_2022-2025_청년임금반영.csv"
 
-        group_primary_oc: dict[str, tuple[str, str]] = {
-            "IT_SW": ("OC2", "전문가"),
-            "BIZ_FIN": ("OC2", "전문가·관리직"),
-            "ENG_MFG": ("OC2", "전문가·기술기능직"),
-            "HEALTH_MED": ("OC2", "보건·의료 전문가"),
-            "MKT_SALES": ("OC5", "영업·판매직"),
-            "DESIGN_MEDIA": ("OC2", "전문가·준전문가"),
-            "EDU_RES": ("OC2", "교육·연구 전문가"),
-            "LOGI_TRADE": ("OC3", "물류·사무 준전문가"),
-            "LAW_ADMIN": ("OC4", "법무·행정 사무직"),
-            "TOUR_SVC": ("OC5", "관광·서비스직"),
+        oc_label_kr: dict[str, str] = {
+            "OC1": "관리자",
+            "OC2": "전문가",
+            "OC3": "기술자 및 준전문가",
+            "OC4": "사무 종사자",
+            "OC5": "서비스·판매 종사자",
+            "OC7": "기능원 및 관련 기능 종사자",
+            "OC8": "장치·기계 조작 및 조립 종사자",
+            "OC9": "단순노무 종사자",
         }
+
+        def _oc_codes_from_isco(isco_text: str) -> list[str]:
+            """'ISCO-21/72' -> ['OC2', 'OC7'] 처럼 직무군 ISCO 코드의 대분류(1자리) 목록을 순서대로 추출한다."""
+            raw = str(isco_text).upper().replace("ISCO-", "").strip()
+            codes: list[str] = []
+            for part in raw.split("/"):
+                part = part.strip()
+                if part and part[0].isdigit():
+                    oc = f"OC{part[0]}"
+                    if oc not in codes:
+                        codes.append(oc)
+            return codes
 
         eu_piv: pd.DataFrame | None = None
         if eu_path.exists():
@@ -133,55 +143,72 @@ class StatsEngine:
             if not m_info:
                 continue
 
+            macro_nom = float(m_info["avg_wage_nominal_usd"])
             macro_ppp = float(m_info["avg_wage_ppp_usd"])
-            grp_nom = float(g_row["avg_wage_usd"])
+            # PPP 실측치를 명목 USD로 보여줄 때만 쓰는 국가별 명목/PPP 환산 비율 (참고용)
+            nom_per_ppp = (macro_nom / macro_ppp) if macro_ppp > 0 else 1.0
             grp_ppp = float(g_row["avg_wage_ppp_usd"])
 
-            # 1순위: 유럽 Eurostat SES 30세 미만(만 15~29세 주니어·사회초년생) 직종별 공식 연봉
+            # 1순위: Eurostat SES 30세 미만 직종 대분류별 공식 실측 연봉을 가공 없이 그대로 사용
             if eu_piv is not None and iso in eu_piv.index and pd.notna(eu_piv.loc[iso, "TOTAL"]):
                 u30_tot = float(eu_piv.loc[iso, "TOTAL"])
-                ratio = min(0.92, max(0.55, u30_tot / macro_ppp)) if macro_ppp > 0 else 0.80
-                y_nom = int(round((grp_nom * ratio) / 100.0) * 100)
-                y_ppp = int(round((grp_ppp * ratio) / 100.0) * 100)
+                oc_codes = _oc_codes_from_isco(str(g_row["isco_code"]))
 
-                oc_code, oc_kr = group_primary_oc.get(jg_id, ("OC2", "관련 직종"))
-                oc_val = (
-                    float(eu_piv.loc[iso, oc_code])
-                    if (oc_code in eu_piv.columns and pd.notna(eu_piv.loc[iso, oc_code]))
-                    else None
-                )
-                if oc_val is not None:
+                measured: list[tuple[str, float]] = [
+                    (oc, float(eu_piv.loc[iso, oc]))
+                    for oc in oc_codes
+                    if oc in eu_piv.columns and pd.notna(eu_piv.loc[iso, oc])
+                ]
+
+                if measured:
+                    main_oc, main_val = measured[0]
+                    scope_label = f"{oc_label_kr.get(main_oc, main_oc)}({main_oc}) 30세 미만 실측"
+                    extra = [
+                        f"{oc_label_kr.get(oc, oc)}({oc}) 연 ${int(round(v)):,} PPP"
+                        for oc, v in measured[1:]
+                    ]
                     ref_txt = (
-                        f"Eurostat 30세 미만 공식 실측(2022, 상여금 포함): "
-                        f"{oc_kr}({oc_code}) 연 ${int(round(oc_val)):,} PPP · 전직종 평균 연 ${int(round(u30_tot)):,} PPP"
+                        f"Eurostat SES 2022 30세 미만 실측(상여금 포함): "
+                        f"{oc_label_kr.get(main_oc, main_oc)}({main_oc}) 연 ${int(round(main_val)):,} PPP"
                     )
+                    if extra:
+                        ref_txt += f" · 함께 포함된 대분류 {', '.join(extra)}"
+                    ref_txt += f" · 30세 미만 전직종 평균 연 ${int(round(u30_tot)):,} PPP"
                 else:
-                    ref_txt = f"Eurostat 30세 미만 공식 실측(2022, 상여금 포함): 전직종 평균 연 ${int(round(u30_tot)):,} PPP"
+                    # 해당 대분류가 표본 부족으로 비공개(NaN)인 경우 30세 미만 전직종 평균 실측치를 표시
+                    main_val = u30_tot
+                    scope_label = "30세 미만 전직종 평균 실측 (해당 직종 대분류 비공개)"
+                    ref_txt = (
+                        f"Eurostat SES 2022 30세 미만 실측(상여금 포함): 해당 직종 대분류는 표본 부족으로 비공개 · "
+                        f"30세 미만 전직종 평균 연 ${int(round(u30_tot)):,} PPP"
+                    )
 
                 benchmarks[(iso, jg_id)] = {
                     "age_band_label": "만 30세 미만 (주니어·초년생)",
-                    "youth_wage_usd": y_nom,
-                    "youth_wage_ppp_usd": y_ppp,
-                    "ratio_vs_all_age_pct": int(round(ratio * 100)),
+                    "is_measured": True,
+                    "measure_scope": scope_label,
+                    "youth_wage_ppp_usd": int(round(main_val)),
+                    "youth_wage_usd": int(round(main_val * nom_per_ppp)),
+                    "ratio_vs_all_age_pct": int(round(main_val / grp_ppp * 100)) if grp_ppp > 0 else 0,
                     "official_ref_text": ref_txt,
-                    "source_org": "Eurostat 임금구조조사(SES, 30세 미만 직종별 임금)",
+                    "source_org": "Eurostat 임금구조조사(SES 2022, 30세 미만 직종별 연평균 총임금)",
                 }
-            # 2순위: 비유럽 OECD·ILO 청년(15~24세) 공식 평균임금 × 국가별 실측 직무군 임금배율
+            # 2순위: 비유럽 7개국은 직무군별 청년 임금이 공표되지 않으므로 15~24세 전직종 평균 실측치를 그대로 사용
             elif iso in oecd_yw_by_iso:
                 yw_yr, mo_ppp, yw_src = oecd_yw_by_iso[iso]
                 ann_ppp = mo_ppp * 12.0
-                ratio = min(0.85, max(0.40, ann_ppp / macro_ppp)) if macro_ppp > 0 else 0.58
-                y_nom = int(round((grp_nom * ratio) / 100.0) * 100)
-                y_ppp = int(round((grp_ppp * ratio) / 100.0) * 100)
 
                 benchmarks[(iso, jg_id)] = {
-                    "age_band_label": "만 15~24세 (청년 초임 기준선)",
-                    "youth_wage_usd": y_nom,
-                    "youth_wage_ppp_usd": y_ppp,
-                    "ratio_vs_all_age_pct": int(round(ratio * 100)),
+                    "age_band_label": "만 15~24세 (청년 전직종 평균)",
+                    "is_measured": True,
+                    "measure_scope": "15~24세 전직종 평균 실측 (직무군별 청년 임금 미공표)",
+                    "youth_wage_ppp_usd": int(round(ann_ppp)),
+                    "youth_wage_usd": int(round(ann_ppp * nom_per_ppp)),
+                    "ratio_vs_all_age_pct": int(round(ann_ppp / grp_ppp * 100)) if grp_ppp > 0 else 0,
                     "official_ref_text": (
-                        f"공식 청년(15~24세) 전직종 평균 월 ${int(round(mo_ppp)):,} PPP "
-                        f"(연 ${int(round(ann_ppp)):,} PPP, {yw_yr}년) × 해당 국가 직무군 실측 임금배율 반영"
+                        f"공식 청년(15~24세) 전직종 월평균 ${int(round(mo_ppp)):,} PPP × 12개월 = "
+                        f"연 ${int(round(ann_ppp)):,} PPP ({yw_yr}년). 이 나라는 직무군별 청년 임금을 공표하지 않아 "
+                        f"모든 직무군에 같은 전직종 평균이 표시됩니다"
                     ),
                     "source_org": yw_src.split("(")[0].strip() or "OECD · ILOSTAT 공식 청년임금",
                 }

@@ -1079,7 +1079,7 @@
           if (!item) return "";
           const clickHint = detail.has_detail_jobs
             ? "클릭하여 하위 세부 직무 보기 ▼"
-            : "클릭하여 청년·주니어 연봉 기준선 및 AI 초봉 검색 보기 ▼";
+            : "클릭하여 청년·주니어 실측 연봉 및 AI 초봉 검색 보기 ▼";
           return `
             <div style="font-family:Pretendard,sans-serif;font-size:12.5px;color:#0f172a;">
               <strong>${escapeHtml(item.job_group_kr)}</strong> <span style="color:#64748b;">(${escapeHtml(item.isco_code)})</span><br/>
@@ -1142,7 +1142,7 @@
     if (!jobGroupId) {
       const guideText = detail.has_detail_jobs
         ? `위 차트에서 관심 직무군 막대를 클릭하면 <strong>${escapeHtml(detail.country_kr)}</strong>의 세부 직무(2-Depth) 평균 연봉·신입 초봉·채용 요건이 펼쳐집니다.`
-        : `위 차트에서 관심 직무군 막대를 클릭하면 <strong>${escapeHtml(detail.country_kr)}</strong>의 <strong>공식 청년·주니어 연봉 기준선</strong>과 <strong>원클릭 AI 신입 초봉 검색</strong>이 펼쳐집니다.`;
+        : `위 차트에서 관심 직무군 막대를 클릭하면 <strong>${escapeHtml(detail.country_kr)}</strong>의 <strong>공식 청년·주니어 실측 연봉</strong>과 <strong>원클릭 AI 신입 초봉 검색</strong>이 펼쳐집니다.`;
       container.innerHTML = `<div class="detail-jobs-placeholder">${guideText}</div>`;
       return;
     }
@@ -1160,18 +1160,18 @@
           <article class="detail-job-card youth-benchmark-card">
             <div class="detail-job-top">
               <div>
-                <h4 class="detail-job-kr">${escapeHtml(groupObj.job_group_kr)} 청년·주니어 공식 연봉 기준선</h4>
-                <p class="detail-job-en">${escapeHtml(bm.source_org)} · ${escapeHtml(groupObj.isco_code)}</p>
+                <h4 class="detail-job-kr">${escapeHtml(groupObj.job_group_kr)} 청년·주니어 공식 실측 연봉</h4>
+                <p class="detail-job-en">${escapeHtml(bm.measure_scope)} · ${escapeHtml(groupObj.isco_code)}</p>
               </div>
               <span class="demand-pill high">${escapeHtml(bm.age_band_label)}</span>
             </div>
             <div class="detail-wage-row">
-              <span>청년 명목 연봉 <strong>$${Math.round(bm.youth_wage_usd).toLocaleString()}</strong></span>
-              <span>청년 PPP 연봉 <strong>$${Math.round(bm.youth_wage_ppp_usd).toLocaleString()}</strong></span>
-              <span class="detail-code-tag">전 연령 대비 ${Number(bm.ratio_vs_all_age_pct)}%</span>
+              <span>PPP 실측 연봉 <strong>$${Math.round(bm.youth_wage_ppp_usd).toLocaleString()}</strong></span>
+              <span>명목 환산(참고) <strong>$${Math.round(bm.youth_wage_usd).toLocaleString()}</strong></span>
+              <span class="detail-code-tag">직무군 전 연령 평균 대비 ${Number(bm.ratio_vs_all_age_pct)}%</span>
             </div>
             <p class="detail-job-note">
-              ${escapeHtml(bm.official_ref_text)}. 세부 소분류(4자리) 직업별 초봉은 국가 통계청 미공표 대상으로, 아래 버튼을 누르면 AI가 현지 현업 초봉과 출처 링크를 바로 검색해 드립니다.
+              ${escapeHtml(bm.official_ref_text)}. 출처: ${escapeHtml(bm.source_org)}. 명목 금액은 PPP 실측치에 국가 명목/PPP 비율을 곱한 참고 환산값입니다. 세부 소분류(4자리) 직업별 초봉은 국가 통계청 미공표 대상으로, 아래 버튼을 누르면 AI가 현지 현업 초봉과 출처 링크를 바로 검색해 드립니다.
             </p>
             <button type="button" id="askAiEntryWageBtn" class="ai-entry-search-btn" data-ai-prompt="${escapeHtml(aiPrompt)}">
               🔍 AI 챗봇으로 '${escapeHtml(detail.country_kr)} ${escapeHtml(groupObj.job_group_kr)}' 세부 신입 초봉·채용 검색
@@ -1190,7 +1190,7 @@
       container.innerHTML = `
         <div class="detail-group-banner">
           <span class="detail-group-title">
-            [${escapeHtml(detail.country_kr)}] ${escapeHtml(groupObj.job_group_kr)} 청년·초임 기준선
+            [${escapeHtml(detail.country_kr)}] ${escapeHtml(groupObj.job_group_kr)} 청년 실측 연봉
           </span>
           <button type="button" id="closeDetailJobsBtn" class="btn-outline-sm" style="height:26px;font-size:11px;padding:0 8px;">
             접기
