@@ -87,8 +87,11 @@
                 <option value="KOR">대한민국 (KOR) — 불러오는 중...</option>
               </select>
             </div>
-            <button type="button" id="resetKorBtn" class="btn-outline-sm" title="대한민국 기준으로 복귀">
+            <button type="button" id="resetKorBtn" class="btn-outline-sm" title="대한민국 기준으로 복귀 및 확대">
               KOR 기준
+            </button>
+            <button type="button" id="resetWorldZoomBtn" class="btn-outline-sm" title="세계 전체 지도 배율로 축소">
+              전체 지도
             </button>
           </div>
         </div>
@@ -118,7 +121,7 @@
     </section>
 
     <!-- ==================== 우측(38%): 국가 상세 패널 + AI 챗봇 컨테이너 ==================== -->
-    <aside class="right-detail-column" aria-label="국가 상세 통계 및 AI 탐색">
+    <aside id="rightDetailColumn" class="right-detail-column" aria-label="국가 상세 통계 및 AI 탐색">
       <div class="surface-card detail-card" id="countryDetailPanel">
         <!-- 1) 최상단 국가 헤더 + 배지 + 12px 청년 연령 기준 캡션 -->
         <div class="detail-header">
@@ -183,16 +186,16 @@
         </div>
       </div>
 
-      <!-- 5) 우측 하단 고정/토글형 AI 챗봇 UI 컨테이너 (Phase 4 3-Way 하이브리드 연동) -->
-      <section id="aiChatbotDock" class="surface-card chatbot-dock" aria-label="AI 청년 고용 탐색 챗봇">
-        <div class="chatbot-dock-header" id="chatbotToggleHeader" role="button" tabindex="0" aria-expanded="true">
+      <!-- 5) 우측 하단 고정/토글형 AI 챗봇 UI 컨테이너 (열기 시 우측 상세 패널 전체 영역으로 확장) -->
+      <section id="aiChatbotDock" class="surface-card chatbot-dock collapsed" aria-label="AI 청년 고용 탐색 챗봇">
+        <div class="chatbot-dock-header" id="chatbotToggleHeader" role="button" tabindex="0" aria-expanded="false">
           <div class="chatbot-title-wrap">
             <span class="ai-status-dot"></span>
             <span class="chatbot-title">AI 청년고용 탐색 챗봇</span>
             <span id="chatbotContextBadge" class="chatbot-context-pill">현재 연동 국가: 대한민국(KOR)</span>
           </div>
           <button type="button" id="chatbotToggleBtn" class="chatbot-toggle-btn" aria-label="챗봇 창 열기/닫기">
-            접기 ▼
+            열기 ▲
           </button>
         </div>
 
@@ -357,8 +360,9 @@
     </div>
   </section>
 
-  <!-- 로컬 Apache ECharts 5 번들 우선 로드 -->
+  <!-- 로컬 Apache ECharts 5 번들 및 전 세계 한글 지명 사전 우선 로드 -->
   <script src="{{ url_for('static', filename='js/echarts.min.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/world_ko_names.js') }}"></script>
   <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
   <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
 </body>

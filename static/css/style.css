@@ -190,19 +190,20 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  flex-wrap: wrap;
+  gap: 8px;
+  flex-wrap: nowrap;
   padding-bottom: 10px;
   border-bottom: 1px solid var(--border-light);
 }
 
 .metric-toggle-group {
   display: inline-flex;
+  flex-shrink: 0;
   background: var(--bg-subtle);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-md);
-  padding: 3px;
-  gap: 3px;
+  padding: 2px;
+  gap: 2px;
 }
 
 .metric-toggle-btn {
@@ -210,10 +211,11 @@ body {
   background: transparent;
   color: var(--text-secondary);
   font-family: inherit;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 700;
-  padding: 7px 14px;
+  padding: 6px 10px;
   border-radius: var(--radius-sm);
+  white-space: nowrap;
   cursor: pointer;
   transition: all 0.15s ease;
 }
@@ -232,25 +234,35 @@ body {
 .map-quick-controls {
   display: flex;
   align-items: center;
-  gap: 8px;
+  justify-content: flex-end;
+  flex: 1;
+  min-width: 0;
+  gap: 5px;
 }
 
 .quick-select-wrap {
   display: flex;
   align-items: center;
-  gap: 6px;
+  flex: 1;
+  min-width: 0;
+  max-width: 340px;
+  gap: 5px;
 }
 
 .country-filter-input {
-  width: 175px;
-  height: 35px;
-  padding: 0 10px;
+  flex: 1 1 125px;
+  min-width: 92px;
+  max-width: 155px;
+  width: 100%;
+  height: 32px;
+  padding: 0 8px;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
   font-family: inherit;
-  font-size: 13px;
+  font-size: 12px;
   color: var(--text-primary);
   background: var(--bg-subtle);
+  text-overflow: ellipsis;
 }
 
 .country-filter-input:focus,
@@ -261,17 +273,29 @@ body {
 }
 
 .country-quick-select {
-  min-width: 205px;
-  height: 35px;
-  padding: 0 10px;
+  flex: 1 1 145px;
+  min-width: 112px;
+  max-width: 180px;
+  width: 100%;
+  height: 32px;
+  padding: 0 6px;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
   font-family: inherit;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 600;
   color: var(--text-primary);
   background: #ffffff;
+  text-overflow: ellipsis;
   cursor: pointer;
+}
+
+.map-toolbar .btn-outline-sm {
+  flex-shrink: 0;
+  height: 32px;
+  padding: 0 9px;
+  font-size: 11.5px;
+  white-space: nowrap;
 }
 
 .btn-outline-sm {
@@ -870,6 +894,24 @@ body {
 
 .chatbot-dock.collapsed .chatbot-body {
   display: none;
+}
+
+/* 열기(확장) 상태: 위쪽 국가 상세 패널 영역까지 우측 컬럼 전체(100%) 높이로 확장 */
+.right-detail-column.chat-expanded .detail-card {
+  display: none;
+}
+
+.right-detail-column.chat-expanded .chatbot-dock {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.right-detail-column.chat-expanded .chatbot-body {
+  flex: 1;
+  height: auto;
+  min-height: 0;
 }
 
 .chatbot-body {
@@ -1621,5 +1663,14 @@ body {
   }
   .world-map-canvas {
     height: 460px;
+  }
+  .right-detail-column.chat-expanded .chatbot-body {
+    min-height: 580px;
+  }
+}
+
+@media (max-width: 780px) {
+  .map-toolbar {
+    flex-wrap: wrap;
   }
 }

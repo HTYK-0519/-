@@ -205,13 +205,19 @@
     const cleanMsg = (messageText || "").trim();
     if (!cleanMsg || isSending) return;
 
-    const dock = document.getElementById("aiChatbotDock");
-    const toggleHeader = document.getElementById("chatbotToggleHeader");
-    const toggleBtn = document.getElementById("chatbotToggleBtn");
-    if (dock && dock.classList.contains("collapsed")) {
-      dock.classList.remove("collapsed");
-      if (toggleHeader) toggleHeader.setAttribute("aria-expanded", "true");
-      if (toggleBtn) toggleBtn.textContent = "접기 ▼";
+    if (typeof window.setChatbotExpanded === "function") {
+      window.setChatbotExpanded(true);
+    } else {
+      const dock = document.getElementById("aiChatbotDock");
+      const rightCol = document.getElementById("rightDetailColumn");
+      const toggleHeader = document.getElementById("chatbotToggleHeader");
+      const toggleBtn = document.getElementById("chatbotToggleBtn");
+      if (dock && dock.classList.contains("collapsed")) {
+        dock.classList.remove("collapsed");
+        if (rightCol) rightCol.classList.add("chat-expanded");
+        if (toggleHeader) toggleHeader.setAttribute("aria-expanded", "true");
+        if (toggleBtn) toggleBtn.textContent = "접기 ▼";
+      }
     }
 
     const inputEl = document.getElementById("chatInput");

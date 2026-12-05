@@ -43,6 +43,24 @@
     avg_wage_ppp_usd: { label: "PPP 실질 연봉 (USD PPP)", defaultDir: "desc" },
   };
 
+  const DEFAULT_MAP_ZOOM = 1.18;
+  const DEFAULT_MAP_CENTER = [16, 22];
+  const LARGE_AREA_ISOS = new Set(["USA", "CAN", "AUS", "CHN"]);
+  const MEDIUM_LARGE_ISOS = new Set([
+    "MEX", "COL", "CHL", "TUR", "IDN", "FRA", "ESP", "SWE",
+    "NOR", "FIN", "JPN", "NZL", "POL", "ITA", "GBR", "DEU",
+  ]);
+  const MICRO_STATE_ISOS = new Set(["SGP", "LUX"]);
+
+  function getCountryTargetZoom(isoCode) {
+    const iso = String(isoCode || "").toUpperCase();
+    if (MICRO_STATE_ISOS.has(iso)) return 6.8;
+    if (LARGE_AREA_ISOS.has(iso)) return 2.65;
+    if (MEDIUM_LARGE_ISOS.has(iso)) return 3.7;
+    if (iso === "KOR") return 5.0;
+    return 4.6;
+  }
+
   const state = {
     currentMetric: "employment",
     currentWageBasis: "nominal", // 'nominal' | 'ppp'
@@ -51,6 +69,8 @@
     activeDetail: null,
     selectedJobGroupId: null,
     worldMapReady: false,
+    mapZoom: DEFAULT_MAP_ZOOM,
+    mapCenter: [...DEFAULT_MAP_CENTER],
     rankSortCol: "youth_employment_rate",
     rankSortDir: "desc", // 'desc' | 'asc'
     rankScope: "all", // 'all' | 'oecd' | 'non_oecd'
@@ -99,6 +119,28 @@
     return `${sign}${num.toFixed(1)}${suffix}`;
   }
 
+  function setChatbotExpanded(expanded) {
+    const dock = document.getElementById("aiChatbotDock");
+    const rightCol = document.getElementById("rightDetailColumn");
+    const toggleHeader = document.getElementById("chatbotToggleHeader");
+    const toggleBtn = document.getElementById("chatbotToggleBtn");
+    if (!dock) return;
+
+    const isExpanded = Boolean(expanded);
+    dock.classList.toggle("collapsed", !isExpanded);
+    if (rightCol) {
+      rightCol.classList.toggle("chat-expanded", isExpanded);
+    }
+    if (toggleHeader) {
+      toggleHeader.setAttribute("aria-expanded", isExpanded ? "true" : "false");
+    }
+    if (toggleBtn) {
+      toggleBtn.textContent = isExpanded ? "접기 ▼" : "열기 ▲";
+    }
+    scheduleChartsResize();
+  }
+  window.setChatbotExpanded = setChatbotExpanded;
+
   /* ---------------- 1. 초기화 및 로컬 GeoJSON 로드 ---------------- */
   async function initDashboard() {
     const mapDom = document.getElementById("worldMapChart");
@@ -118,7 +160,7 @@
       state.worldMapReady = true;
 
       await loadOverview(state.currentMetric);
-      await selectCountry("KOR", { skipMapRefresh: false });
+      await selectCountry("KOR", { skipMapRefresh: false, zoomToCountry: false });
     } catch (err) {
       console.error("[Dashboard Init Error]", err);
       mapDom.innerHTML = `<div style="padding:24px;color:#b91c1c;font-weight:700;">세계 지도 데이터를 불러오지 못했습니다: ${escapeHtml(err.message)}</div>`;
@@ -195,6 +237,12 @@
       };
     });
 
+    const isZoomedIn = state.mapZoom >= 2.05;
+    const showMinorLabels = state.mapZoom >= 4.5;
+    const pinnedEchartsNames = new Set(
+      state.overviewCountries.filter((c) => c.is_small_marker).map((c) => c.echarts_name)
+    );
+
     // Series 2: 소형국 및 핵심 관심국(is_small_marker=True) 좌표 핀
     const scatterData = state.overviewCountries
       .filter((c) => c.is_small_marker)
@@ -212,7 +260,11 @@
     const tooltipFormatter = (params) => {
       const c = params.data && params.data.countryData;
       if (!c) {
-        return `<div style="font-size:12px;color:#64748b;">${escapeHtml(params.name)}<br/>분석 대상 외 국가</div>`;
+        const koName =
+          typeof window.getWorldCountryKoName === "function"
+            ? window.getWorldCountryKoName(params.name)
+            : params.name;
+        return `<div style="font-family:Pretendard,sans-serif;font-size:12.5px;color:#334155;"><strong>${escapeHtml(koName)}</strong><br/><span style="font-size:11.5px;color:#64748b;">분석 대상 외 주변국</span></div>`;
       }
       const badgeBg = c.is_oecd ? "#dbeafe" : "#ccfbf1";
       const badgeFg = c.is_oecd ? "#1d4ed8" : "#0f766e";
@@ -271,16 +323,58 @@
       geo: {
         map: "world",
         roam: true,
-        zoom: 1.18,
-        center: [16, 22],
-        scaleLimit: { min: 1.0, max: 8.0 },
+        zoom: state.mapZoom,
+        center: state.mapCenter,
+        scaleLimit: { min: 1.0, max: 12.0 },
+        label: {
+          show: isZoomedIn,
+          color: "#1e293b",
+          fontSize: 11.5,
+          fontWeight: 700,
+          fontFamily: "Pretendard, sans-serif",
+          textBorderColor: "rgba(255, 255, 255, 0.92)",
+          textBorderWidth: 2.5,
+          formatter: (params) => {
+            const enName = params.name || "";
+            if (!enName || pinnedEchartsNames.has(enName)) {
+              return "";
+            }
+            if (
+              !showMinorLabels &&
+              window.WORLD_MINOR_TERRITORIES &&
+              window.WORLD_MINOR_TERRITORIES.has(enName)
+            ) {
+              return "";
+            }
+            return typeof window.getWorldCountryKoName === "function"
+              ? window.getWorldCountryKoName(enName)
+              : enName;
+          },
+        },
         itemStyle: {
           areaColor: "#e2e8f0",
           borderColor: "#cbd5e1",
           borderWidth: 0.65,
         },
         emphasis: {
-          label: { show: false },
+          label: {
+            show: true,
+            color: "#0f172a",
+            fontSize: 12.5,
+            fontWeight: 800,
+            fontFamily: "Pretendard, sans-serif",
+            textBorderColor: "rgba(255, 255, 255, 0.96)",
+            textBorderWidth: 3,
+            formatter: (params) => {
+              const enName = params.name || "";
+              if (!enName || (isZoomedIn && pinnedEchartsNames.has(enName))) {
+                return "";
+              }
+              return typeof window.getWorldCountryKoName === "function"
+                ? window.getWorldCountryKoName(enName)
+                : enName;
+            },
+          },
           itemStyle: {
             areaColor: "#fde68a",
             borderColor: "#d97706",
@@ -314,12 +408,16 @@
             show: true,
             position: "right",
             distance: 4,
-            formatter: (p) => (p.data && p.data.countryData ? p.data.countryData.iso_code : ""),
-            fontSize: 10.5,
+            formatter: (p) => {
+              const cd = p.data && p.data.countryData;
+              if (!cd) return "";
+              return isZoomedIn ? cd.country_kr : cd.iso_code;
+            },
+            fontSize: isZoomedIn ? 11.5 : 10.5,
             fontWeight: 800,
             color: "#0f172a",
-            backgroundColor: "rgba(255,255,255,0.82)",
-            padding: [1, 4],
+            backgroundColor: "rgba(255,255,255,0.88)",
+            padding: [1.5, 4.5],
             borderRadius: 3,
           },
           data: scatterData,
@@ -946,6 +1044,16 @@
     renderCountryDetail(detail);
     renderTopRankStrip(state.overviewCountries, state.currentMetric);
     renderFullRankingTable();
+
+    if (opts.zoomToCountry !== false) {
+      const lonVal = Number(detail.lon);
+      const latVal = Number(detail.lat);
+      if (Number.isFinite(lonVal) && Number.isFinite(latVal)) {
+        state.mapCenter = [lonVal, latVal];
+        state.mapZoom = getCountryTargetZoom(detail.iso_code);
+      }
+    }
+
     if (!opts.skipMapRefresh) {
       renderWorldMap();
     }
@@ -1303,24 +1411,47 @@
       });
     });
 
-    // 국가 빠른 필터 입력
+    // 국가 빠른 필터 입력 (정확한 국명·ISO 입력 시 자동 확대 이동 + Enter 시 상위 매칭 이동)
     const filterInput = document.getElementById("countryFilterInput");
+    let filterAutoTimer = null;
     filterInput.addEventListener("input", (e) => {
-      populateCountryDropdown(state.overviewCountries, e.target.value);
+      const rawVal = e.target.value || "";
+      populateCountryDropdown(state.overviewCountries, rawVal);
+      if (filterAutoTimer) {
+        clearTimeout(filterAutoTimer);
+        filterAutoTimer = null;
+      }
+      const trimmed = rawVal.trim().toLowerCase();
+      if (!trimmed) return;
+      const exactHit = state.overviewCountries.find(
+        (c) =>
+          c.country_kr.toLowerCase() === trimmed ||
+          c.iso_code.toLowerCase() === trimmed ||
+          c.echarts_name.toLowerCase() === trimmed
+      );
+      if (exactHit) {
+        filterAutoTimer = setTimeout(() => {
+          selectCountry(exactHit.iso_code, { zoomToCountry: true });
+        }, 240);
+      }
     });
     filterInput.addEventListener("keydown", (e) => {
       if (e.key === "Enter") {
+        if (filterAutoTimer) {
+          clearTimeout(filterAutoTimer);
+          filterAutoTimer = null;
+        }
         const selectEl = document.getElementById("countryQuickSelect");
         if (selectEl && selectEl.value) {
-          selectCountry(selectEl.value);
+          selectCountry(selectEl.value, { zoomToCountry: true });
         }
       }
     });
 
-    // 국가 빠른 검색 드롭다운 변경
+    // 국가 빠른 검색 드롭다운 변경 -> 해당 국가로 선택 및 지도 확대
     document.getElementById("countryQuickSelect").addEventListener("change", (e) => {
       if (e.target.value) {
-        selectCountry(e.target.value);
+        selectCountry(e.target.value, { zoomToCountry: true });
       }
     });
 
@@ -1328,8 +1459,18 @@
     document.getElementById("resetKorBtn").addEventListener("click", () => {
       filterInput.value = "";
       populateCountryDropdown(state.overviewCountries, "");
-      selectCountry("KOR");
+      selectCountry("KOR", { zoomToCountry: true });
     });
+
+    // 전체 지도 보기(배율·중심점 초기화) 버튼
+    const resetWorldZoomBtn = document.getElementById("resetWorldZoomBtn");
+    if (resetWorldZoomBtn) {
+      resetWorldZoomBtn.addEventListener("click", () => {
+        state.mapZoom = DEFAULT_MAP_ZOOM;
+        state.mapCenter = [...DEFAULT_MAP_CENTER];
+        renderWorldMap();
+      });
+    }
 
     // 하단 상위 5개국 칩 클릭 위임
     document.getElementById("topRankChips").addEventListener("click", (e) => {
@@ -1449,12 +1590,35 @@
       });
     }
 
-    // 세계 지도 클릭 (Choropleth 폴리곤 + effectScatter 핀 공통)
+    // 세계 지도 클릭 (Choropleth 폴리곤 + effectScatter 핀 공통) -> 선택 및 해당 국가로 확대
     mapChart.on("click", (params) => {
       const c = params.data && params.data.countryData;
       const iso = c ? c.iso_code : state.echartsNameToIso[params.name];
       if (iso) {
-        selectCountry(iso);
+        selectCountry(iso, { zoomToCountry: true });
+      }
+    });
+
+    // 마우스 휠 확대·축소 및 드래그 이동(georoam) 시 뷰포트 상태 동기화 및 주변국 한글 라벨 자동 표시 전환
+    mapChart.on("georoam", () => {
+      const curOpt = mapChart.getOption();
+      const geoState = curOpt && curOpt.geo && curOpt.geo[0];
+      if (!geoState) return;
+
+      const prevZoomed = state.mapZoom >= 2.05;
+      const prevMinor = state.mapZoom >= 4.5;
+
+      if (typeof geoState.zoom === "number" && Number.isFinite(geoState.zoom)) {
+        state.mapZoom = geoState.zoom;
+      }
+      if (Array.isArray(geoState.center) && geoState.center.length === 2) {
+        state.mapCenter = [geoState.center[0], geoState.center[1]];
+      }
+
+      const nowZoomed = state.mapZoom >= 2.05;
+      const nowMinor = state.mapZoom >= 4.5;
+      if (prevZoomed !== nowZoomed || prevMinor !== nowMinor) {
+        renderWorldMap();
       }
     });
 
@@ -1478,17 +1642,20 @@
       renderDetailJobsArea(state.activeDetail, g.job_group_id);
     });
 
-    // 우측 하단 AI 챗봇 컨테이너 열기/접기 토글
+    // 우측 하단 AI 챗봇 컨테이너 열기/접기 토글 (열기 시 우측 전체 확장 / 접기 시 하단 바 유지)
     const dock = document.getElementById("aiChatbotDock");
     const toggleHeader = document.getElementById("chatbotToggleHeader");
-    const toggleBtn = document.getElementById("chatbotToggleBtn");
     const toggleChat = () => {
-      const isCollapsed = dock.classList.toggle("collapsed");
-      toggleHeader.setAttribute("aria-expanded", isCollapsed ? "false" : "true");
-      toggleBtn.textContent = isCollapsed ? "열기 ▲" : "접기 ▼";
-      scheduleChartsResize();
+      const willExpand = dock.classList.contains("collapsed");
+      setChatbotExpanded(willExpand);
     };
     toggleHeader.addEventListener("click", toggleChat);
+    toggleHeader.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        toggleChat();
+      }
+    });
 
     // Phase 4 연동 전 기본 폼 핸들러 (Phase 4에서 window.handleDashboardChat으로 확장 가능)
     document.getElementById("chatForm").addEventListener("submit", async (e) => {
