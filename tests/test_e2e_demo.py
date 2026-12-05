@@ -87,7 +87,7 @@ class TestPhase5E2EDemo(unittest.TestCase):
         sgp_resp = self.client.get("/api/country/SGP")
         self.assertEqual(sgp_resp.status_code, 200)
         sgp_data = sgp_resp.get_json()
-        self.assertEqual(sgp_data["youth_age_range"], "만 15~24세")
+        self.assertEqual(sgp_data["youth_age_range"], "만 15~29세")
 
         chat_resp = self.client.post(
             "/api/chat",

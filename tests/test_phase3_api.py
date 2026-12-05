@@ -76,7 +76,7 @@ class TestPhase3APIAndDashboard(unittest.TestCase):
             self.assertEqual(len(payload["job_groups"]), 10)
 
             if iso == "USA":
-                self.assertEqual(payload["youth_age_range"], "만 16~24세")
+                self.assertEqual(payload["youth_age_range"], "만 16~29세")
                 biz_group = next(
                     (g for g in payload["job_groups"] if g["job_group_kr"] == "경영·금융·회계"),
                     None,

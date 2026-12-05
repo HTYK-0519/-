@@ -33,7 +33,7 @@ import config  # noqa: E402
 
 RAW_DIR: Path = config.RAW_DATA_DIR
 
-AGE_16_24_ISOS: set[str] = {"USA", "GBR", "ESP", "ISL", "CHN"}
+AGE_16_START_ISOS: set[str] = {"USA", "GBR", "ESP", "ISL"}
 
 REQUIRED_SMALL_MARKERS: set[str] = {
     "KOR", "SGP", "LUX", "ISR", "NLD", "BEL", "CHE", "IRL", "ARE", "DNK", "AUT",
@@ -245,8 +245,8 @@ def _extract_sdg_hourly_notes(sdg_df: pd.DataFrame) -> dict[str, str]:
     return notes
 
 
-def _extract_youth_wage_notes_and_kor() -> tuple[dict[str, str], dict[str, Any]]:
-    """OECD 청년임금 + ILO 청년임금(IDN·VNM 포함) + Eurostat 30세미만 연봉(ISL·유럽 보강) 통합 추출."""
+def _extract_youth_wage_notes_and_15_29_macro() -> tuple[dict[str, str], dict[str, dict[str, Any]]]:
+    """42개국(OECD 38 + 비OECD 4) 만 15~29세(16~29세) 공식 고용·실업률 및 청년임금 비고를 통합 추출한다."""
     oecd_yw = pd.read_csv(
         RAW_DIR / "OECD_청년고용_국가별_2022-2025_청년임금반영.csv",
         encoding="utf-8-sig",
@@ -260,17 +260,55 @@ def _extract_youth_wage_notes_and_kor() -> tuple[dict[str, str], dict[str, Any]]
         encoding="utf-8-sig",
     )
 
-    kor_rows = oecd_yw[
-        (oecd_yw["국가코드"] == "KOR")
+    macro_15_29: dict[str, dict[str, Any]] = {}
+
+    # A) OECD 38개국 전원: 공식 15~29세 고용률·실업률 추출
+    oecd_valid = oecd_yw[
+        (oecd_yw["국가코드"].isin(config.OECD_38_ISO3))
         & (oecd_yw["고용률_15-29세(%)"].notna())
         & (oecd_yw["실업률_15-29세(%)"].notna())
     ].sort_values("연도")
-    kor_latest = kor_rows.iloc[-1]
-    kor_info = {
-        "year": int(kor_latest["연도"]),
-        "emp_15_29": round(float(kor_latest["고용률_15-29세(%)"]), 1),
-        "unemp_15_29": round(float(kor_latest["실업률_15-29세(%)"]), 1),
-    }
+    for iso, grp in oecd_valid.groupby("국가코드"):
+        r = grp.iloc[-1]
+        macro_15_29[str(iso)] = {
+            "year": int(r["연도"]),
+            "emp_15_29": round(float(r["고용률_15-29세(%)"]), 1),
+            "unemp_15_29": round(float(r["실업률_15-29세(%)"]), 1),
+        }
+
+    # B) 비OECD 4개국(ARE, IDN, SGP, VNM): ILOSTAT 5세 구간(15-19, 20-24, 25-29) 인구·경제활동인구·실업자수 가중합산
+    bands = ["AGE_5YRBANDS_Y15-19", "AGE_5YRBANDS_Y20-24", "AGE_5YRBANDS_Y25-29"]
+    non_oecd_targets = {"ARE", "IDN", "SGP", "VNM"}
+
+    def _pivot_ilo_3bands(filename: str) -> pd.DataFrame:
+        df = pd.read_csv(RAW_DIR / filename, encoding="utf-8")
+        sub = df[
+            (df["ref_area"].isin(non_oecd_targets))
+            & (df["sex"] == "SEX_T")
+            & (df["classif1"].isin(bands))
+        ]
+        return sub.pivot_table(index=["ref_area", "time"], columns="classif1", values="obs_value")
+
+    pop_piv = _pivot_ilo_3bands("ilostat_POP_XWAP_SEX_AGE_NB_A.csv")
+    eap_piv = _pivot_ilo_3bands("ilostat_EAP_TEAP_SEX_AGE_NB_A.csv")
+    une_piv = _pivot_ilo_3bands("ilostat_UNE_TUNE_SEX_AGE_NB_A.csv")
+
+    for iso in sorted(non_oecd_targets):
+        p_years = set(pop_piv.loc[iso].dropna(how="any").index)
+        e_years = set(eap_piv.loc[iso].dropna(how="any").index)
+        u_years = set(une_piv.loc[iso].dropna(how="any").index)
+        latest_yr = sorted(p_years & e_years & u_years)[-1]
+
+        tot_pop = float(pop_piv.loc[(iso, latest_yr), bands].sum())
+        tot_lf = float(eap_piv.loc[(iso, latest_yr), bands].sum())
+        tot_une = float(une_piv.loc[(iso, latest_yr), bands].sum())
+        tot_emp = tot_lf - tot_une
+
+        macro_15_29[iso] = {
+            "year": int(latest_yr),
+            "emp_15_29": round(tot_emp / tot_pop * 100.0, 1),
+            "unemp_15_29": round(tot_une / tot_lf * 100.0, 1),
+        }
 
     youth_notes: dict[str, str] = {}
 
@@ -308,7 +346,7 @@ def _extract_youth_wage_notes_and_kor() -> tuple[dict[str, str], dict[str, Any]]
         else:
             youth_notes[iso_s] = f"{youth_notes[iso_s]} · 30세미만 연 ${u30_ppp:,.0f} PPP(2022)"
 
-    return youth_notes, kor_info
+    return youth_notes, macro_15_29
 
 
 def _collect_empirical_occ_ratios(
@@ -606,7 +644,7 @@ def build_oecd_plus_macro(kor_2025_mean_mo_k: float) -> pd.DataFrame:
     )
 
     sdg_notes = _extract_sdg_hourly_notes(sdg_final)
-    youth_wage_notes, kor_15_29 = _extract_youth_wage_notes_and_kor()
+    youth_wage_notes, macro_15_29 = _extract_youth_wage_notes_and_15_29_macro()
 
     ver_by_iso: dict[str, dict[str, Any]] = {
         str(r["iso_code"]).strip().upper(): r.to_dict()
@@ -623,32 +661,36 @@ def build_oecd_plus_macro(kor_2025_mean_mo_k: float) -> pd.DataFrame:
     for _, base in raw_macro.iterrows():
         iso = str(base["iso_code"])
         ver = ver_by_iso[iso]
+        ilo_emp_24 = round(float(ver["official_youth_emp_rate_pct"]), 1)
+        ilo_unemp_24 = round(float(ver["official_youth_unemp_rate_pct"]), 1)
 
-        if iso == "KOR":
-            youth_age_range = "만 15~29세"
-            emp_rate = kor_15_29["emp_15_29"]
-            unemp_rate = kor_15_29["unemp_15_29"]
-            data_year = kor_15_29["year"]
-        else:
-            youth_age_range = "만 16~24세" if iso in AGE_16_24_ISOS else "만 15~24세"
-            emp_rate = round(float(ver["official_youth_emp_rate_pct"]), 1)
-            unemp_rate = round(float(ver["official_youth_unemp_rate_pct"]), 1)
+        if iso == "CHN":
+            # 중국(CHN)은 NBS 통계상 15~29세 통합 고용률 미공표로 만 16~24세 유지
+            youth_age_range = "만 16~24세"
+            emp_rate = ilo_emp_24
+            unemp_rate = ilo_unemp_24
             data_year = int(ver["ilo_macro_year"])
+        else:
+            m29 = macro_15_29[iso]
+            youth_age_range = "만 16~29세" if iso in AGE_16_START_ISOS else "만 15~29세"
+            emp_rate = m29["emp_15_29"]
+            unemp_rate = m29["unemp_15_29"]
+            data_year = m29["year"]
 
         nom_usd = int(round(float(base["avg_wage_nominal_usd"])))
         ppp_usd = int(round(float(base["avg_wage_ppp_usd"])))
 
         inst = INSTITUTION_BY_ISO.get(iso, str(base["source"]))
         notes: list[str] = []
+        if iso != "CHN":
+            ref_band = "16~24세" if iso in AGE_16_START_ISOS else "15~24세"
+            notes.append(f"{ref_band} 참고 고용률 {ilo_emp_24}%·실업률 {ilo_unemp_24}%")
         if iso == "KOR":
-            ilo_emp = round(float(ver["official_youth_emp_rate_pct"]), 1)
-            ilo_unemp = round(float(ver["official_youth_unemp_rate_pct"]), 1)
-            notes.append(f"15~24세 고용률 {ilo_emp}%·실업률 {ilo_unemp}%")
             notes.append(f"15~29세 평균월급 {int(kor_2025_mean_mo_k):,}천원(2025)")
         elif iso == "SGP":
-            notes.append("거주자 기준")
+            notes.append("거주자 15~29세 가중합산")
         elif iso == "CHN":
-            notes.append("비재학생 도시조사 기준")
+            notes.append("비재학생 도시조사 기준·15~29세 통합 미공표")
         elif iso == "IDN":
             notes.append(f"BPS 월평균 {idn_nat_aug_m}백만 IDR(2025.8)")
 

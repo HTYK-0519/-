@@ -513,7 +513,7 @@
         const rankCls = rank === 1 ? "top-1" : rank === 2 ? "top-2" : rank === 3 ? "top-3" : "";
         const groupCls = c.is_oecd ? "oecd" : "non-oecd";
         const groupTxt = c.is_oecd ? "OECD" : "비OECD 진출국";
-        const ageIsDiff = c.youth_age_range !== "만 15~24세";
+        const ageIsDiff = c.youth_age_range !== "만 15~29세";
 
         const empCls = sortCol === "youth_employment_rate" ? "sorted-cell" : "";
         const unempCls = sortCol === "youth_unemployment_rate" ? "sorted-cell" : "";
@@ -892,7 +892,7 @@
 
   /* ---------------- 3. 국가 선택 및 우측 상세 패널 갱신 ---------------- */
   function updateYouthAgeHeaderText(ageRange, dataYear, sourceText) {
-    const safeAge = String(ageRange ?? "").trim() || "만 15~24세";
+    const safeAge = String(ageRange ?? "").trim() || "만 15~29세";
     const safeYear = Number.isFinite(Number(dataYear)) && Number(dataYear) > 1900 ? Number(dataYear) : 2024;
     const safeSource = String(sourceText ?? "").trim() || "OECD / ILOSTAT";
     document.getElementById("detailYouthAgeMeta").textContent =
