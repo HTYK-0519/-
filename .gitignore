@@ -1,0 +1,24 @@
+# 환경변수 및 민감 정보 (절대 커밋 금지)
+.env
+.env.*
+!.env.example
+api키 모음.txt
+*api*키*.txt
+
+# Python 캐시 및 가상환경
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# 에디터 및 로그 파일
+.vscode/
+.idea/
+*.log
+
+# OS 생성 파일
+.DS_Store
+Thumbs.db

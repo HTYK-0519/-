@@ -1,0 +1,8 @@
+flask
+python-dotenv
+pandas
+numpy
+openpyxl
+requests
+cachetools
+google-genai

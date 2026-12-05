@@ -1,0 +1,59 @@
+﻿noc_member_id,noc_2021_occupation,age_group,employed_count,unemployed_count,labor_force_count,youth_unemployment_rate_pct
+1,Total - Occupation - Minor group - National Occupational Classification (NOC) 2021,15 to 24 years,2029335.0,491545.0,2520880.0,19.5
+2,Occupation - not applicable,15 to 24 years,0,151005.0,151005.0,100.0
+3,All occupations,15 to 24 years,2029335.0,340540.0,2369875.0,14.37
+4,0 Legislative and senior management occupations,15 to 24 years,1765.0,155.0,1920.0,8.07
+5,00 Legislative and senior managers,15 to 24 years,1765.0,155.0,1920.0,8.07
+8,"1 Business, finance and administration occupations",15 to 24 years,208715.0,28300.0,237015.0,11.94
+9,"10 Specialized middle management occupations in administrative services, financial and business services and communication (except broadcasting)",15 to 24 years,8255.0,690.0,8945.0,7.71
+14,11 Professional occupations in finance and business,15 to 24 years,37725.0,3465.0,41190.0,8.41
+19,12 Administrative and financial supervisors and specialized administrative occupations,15 to 24 years,19655.0,2260.0,21915.0,10.31
+27,13 Administrative occupations and transportation logistics occupations,15 to 24 years,38230.0,4505.0,42735.0,10.54
+33,14 Administrative and financial support and supply chain logistics occupations,15 to 24 years,104850.0,17380.0,122230.0,14.22
+43,2 Natural and applied sciences and related occupations,15 to 24 years,88505.0,10605.0,99110.0,10.7
+44,"20 Specialized middle management occupations in engineering, architecture, science and information systems",15 to 24 years,1090.0,100.0,1190.0,8.4
+47,21 Professional occupations in natural and applied sciences,15 to 24 years,47920.0,6125.0,54045.0,11.33
+63,22 Technical occupations related to natural and applied sciences,15 to 24 years,39495.0,4380.0,43875.0,9.98
+74,3 Health occupations,15 to 24 years,104660.0,6665.0,111325.0,5.99
+75,30 Specialized middle management occupations in health care,15 to 24 years,345.0,35.0,380.0,9.21
+78,31 Professional occupations in health,15 to 24 years,21360.0,715.0,22075.0,3.24
+87,32 Technical occupations in health,15 to 24 years,26495.0,1200.0,27695.0,4.33
+94,33 Assisting occupations in support of health services,15 to 24 years,56460.0,4720.0,61180.0,7.71
+97,"4 Occupations in education, law and social, community and government services",15 to 24 years,147280.0,21155.0,168435.0,12.56
+98,"40 Managers in public administration, in education and social and community services and in public protection services",15 to 24 years,2630.0,230.0,2860.0,8.04
+104,"41 Professional occupations in law, education, social, community and government services",15 to 24 years,51410.0,9265.0,60675.0,15.27
+117,"42 Front-line public protection services and paraprofessional occupations in legal, social, community, education services",15 to 24 years,53955.0,5995.0,59950.0,10.0
+122,43 Assisting occupations in education and in legal and public protection,15 to 24 years,23445.0,2710.0,26155.0,10.36
+127,44 Care providers and legal and public protection support occupations,15 to 24 years,14495.0,2640.0,17135.0,15.41
+132,"45 Student monitors, crossing guards and related occupations",15 to 24 years,1350.0,320.0,1670.0,19.16
+135,"5 Occupations in art, culture, recreation and sport",15 to 24 years,55170.0,23860.0,79030.0,30.19
+136,"50 Specialized middle management occupations in art, culture, recreation and sport",15 to 24 years,740.0,275.0,1015.0,27.09
+139,51 Professional occupations in art and culture,15 to 24 years,8480.0,1415.0,9895.0,14.3
+144,"52 Technical occupations in art, culture and sport",15 to 24 years,14030.0,2335.0,16365.0,14.27
+149,"53 Occupations in art, culture and sport",15 to 24 years,11710.0,4655.0,16365.0,28.44
+156,54 Support occupations in sport,15 to 24 years,19205.0,14870.0,34075.0,43.64
+159,55 Support occupations in art and culture,15 to 24 years,1005.0,310.0,1315.0,23.57
+162,6 Sales and service occupations,15 to 24 years,977055.0,186210.0,1163265.0,16.01
+163,60 Middle management occupations in retail and wholesale trade and customer services,15 to 24 years,27025.0,3140.0,30165.0,10.41
+169,62 Retail sales and service supervisors and specialized occupations in sales and services,15 to 24 years,43320.0,4475.0,47795.0,9.36
+177,63 Occupations in sales and services,15 to 24 years,80345.0,14650.0,94995.0,15.42
+184,64 Sales and service representatives and other customer and personal services occupations,15 to 24 years,262330.0,60380.0,322710.0,18.71
+196,65 Sales and service support occupations,15 to 24 years,564025.0,103575.0,667600.0,15.51
+206,"7 Trades, transport and equipment operators and related occupations",15 to 24 years,285455.0,37150.0,322605.0,11.52
+207,70 Middle management occupations in trades and transportation,15 to 24 years,6750.0,715.0,7465.0,9.58
+211,72 Technical trades and transportation officers and controllers,15 to 24 years,107015.0,9320.0,116335.0,8.01
+233,73 General trades,15 to 24 years,59290.0,7750.0,67040.0,11.56
+244,"74 Mail and message distribution, other transport equipment operators and related maintenance workers",15 to 24 years,14105.0,2730.0,16835.0,16.22
+249,"75 Helpers and labourers and other transport drivers, operators and labourers",15 to 24 years,98290.0,16645.0,114935.0,14.48
+256,"8 Natural resources, agriculture and related production occupations",15 to 24 years,83110.0,13755.0,96865.0,14.2
+257,80 Middle management occupations in production and agriculture,15 to 24 years,5350.0,130.0,5480.0,2.37
+261,"82 Supervisors in natural resources, agriculture and related production",15 to 24 years,1965.0,205.0,2170.0,9.45
+266,83 Occupations in natural resources and related production,15 to 24 years,2850.0,440.0,3290.0,13.37
+271,"84 Workers in natural resources, agriculture and related production",15 to 24 years,15945.0,1825.0,17770.0,10.27
+276,"85 Harvesting, landscaping and natural resources labourers",15 to 24 years,57010.0,11155.0,68165.0,16.36
+281,9 Occupations in manufacturing and utilities,15 to 24 years,77615.0,12685.0,90300.0,14.05
+282,90 Middle management occupations in manufacturing and utilities,15 to 24 years,1095.0,55.0,1150.0,4.78
+285,"92 Processing, manufacturing and utilities supervisors and utilities operators and controllers",15 to 24 years,3920.0,265.0,4185.0,6.33
+291,93 Central control and process operators and aircraft assembly assemblers and inspectors,15 to 24 years,1205.0,215.0,1420.0,15.14
+296,"94 Machine operators, assemblers and inspectors in processing, manufacturing and printing",15 to 24 years,31315.0,4835.0,36150.0,13.37
+307,"95 Labourers in processing, manufacturing and utilities",15 to 24 years,40075.0,7310.0,47385.0,15.43

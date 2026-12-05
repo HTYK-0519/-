@@ -1,0 +1,325 @@
+iso_code,job_group_id,detail_code,detail_job_kr,detail_job_en,avg_wage_usd,entry_wage_usd,demand_level,note
+USA,IT_SW,SOC-15-1252,소프트웨어 개발자,Software Developers,132270,88500,매우 높음,"BLS SOC 15-1252 기준. 빅테크·스타트업 전반 수요 최상위, STEM OPT 및 H-1B 스폰서 비중 높음"
+USA,IT_SW,SOC-15-2051,데이터 사이언티스트,Data Scientists,108020,76000,매우 높음,BLS SOC 15-2051 기준. 생성형 AI·머신러닝 도입 가속으로 10년 성장률 최상위 직군
+USA,IT_SW,SOC-15-1212,정보보안 분석가,Information Security Analysts,120360,79500,매우 높음,BLS SOC 15-1212 기준. 클라우드 보안·금융·국방 분야 인력 부족 지속
+USA,BIZ_FIN,SOC-41-3031,증권·금융상품 세일즈,"Securities, Commodities, and Financial Services Sales Agents",104740,62500,높음,"BLS SOC 41-3031 기준. 월스트리트·자산운용·IB 프런트오피스 핵심 직무, 성과급 비중 높음"
+USA,BIZ_FIN,SOC-13-2051,재무분석가,Financial Analysts,99890,68400,높음,"BLS SOC 13-2051 기준. 기업 재무·PE·VC·투자은행 분석 직무, CFA 자격 보유 시 우대"
+USA,BIZ_FIN,SOC-13-1111,경영 컨설턴트,Management Analysts,99410,71000,높음,"BLS SOC 13-1111 기준. MBB·Big4 및 기업 전략실 수요 꾸준, MBA·STEM 분석 역량 선호"
+USA,ENG_MFG,SOC-17-2071,전기·반도체 엔지니어,Electrical Engineers,109010,77800,매우 높음,BLS SOC 17-2071 기준. CHIPS Act 반도체·전력망 투자 확대에 따른 채용 급증
+USA,ENG_MFG,SOC-17-2141,기계·배터리 엔지니어,Mechanical Engineers,99510,72600,높음,BLS SOC 17-2141 기준. 전기차·로보틱스·항공우주 제조 리쇼어링 수혜
+USA,HEALTH_MED,SOC-29-1141,공인 간호사(RN),Registered Nurses,86070,66500,매우 높음,BLS SOC 29-1141 기준. NCLEX 취득 외국인 간호사 영주권(EB-3) 경로 활발
+USA,HEALTH_MED,SOC-19-1042,바이오·의학 연구원,Medical Scientists,100890,64200,높음,BLS SOC 19-1042 기준. 보스턴·샌디에이고 바이오 클러스터 중심 연구개발 수요 강세
+USA,MKT_SALES,SOC-13-1161,시장조사·디지털마케팅 분석가,Market Research Analysts and Marketing Specialists,74680,52400,높음,BLS SOC 13-1161 기준. 이커머스·SaaS 그로스 마케팅 및 데이터 기반 캠페인 역량 중시
+USA,MKT_SALES,SOC-41-4011,B2B 테크니컬 세일즈,"Sales Representatives, Wholesale and Manufacturing, Technical",99710,64000,높음,BLS SOC 41-4011 기준. SaaS·클라우드·반도체 장비 B2B 영업 인센티브 구조 우수
+USA,DESIGN_MEDIA,SOC-15-1255,UX·UI 프로덕트 디자이너,Web and Digital Interface Designers,92750,63500,높음,"BLS SOC 15-1255 기준. 테크 기업 제품팀 핵심 직군, 포트폴리오·디자인시스템 경험 중시"
+USA,DESIGN_MEDIA,SOC-27-1024,그래픽·브랜드 디자이너,Graphic Designers,58910,44200,보통,BLS SOC 27-1024 기준. 모션그래픽·AI 크리에이티브 툴 활용 역량 결합 시 경쟁력 상승
+USA,EDU_RES,SOC-25-1000,대학 강사·포닥 연구원,Postsecondary Teachers and Academic Researchers,84380,58000,보통,BLS SOC 25-1000 기준. STEM·AI 분야 연구직은 J-1/H-1B Cap-exempt 비자 활용 가능
+USA,EDU_RES,SOC-25-9031,에듀테크 교육과정 설계자,Instructional Coordinators,74620,52800,보통,BLS SOC 25-9031 기준. 기업 L&D 및 온라인 교육 플랫폼 확산으로 수요 유지
+USA,LOGI_TRADE,SOC-13-1081,공급망·물류 애널리스트,Logisticians,79400,56500,높음,BLS SOC 13-1081 기준. 글로벌 SCM 재편 및 한국계 제조법인 미국 진출에 따른 이중언어 인재 수요
+USA,LOGI_TRADE,SOC-11-3071,물류·유통 운영 매니저,"Transportation, Storage, and Distribution Managers",99200,65000,높음,BLS SOC 11-3071 기준. 북미 풀필먼트·항만 물류 자동화 관리 역량 우대
+USA,LAW_ADMIN,SOC-23-2011,법률 보조·컴플라이언스 스페셜리스트,Paralegals and Legal Assistants,60970,46800,보통,BLS SOC 23-2011 기준. 기업 법무·지식재산·규제 준수(Compliance) 수요 안정적
+USA,LAW_ADMIN,SOC-13-1041,규제·리스크 컴플라이언스 담당자,Compliance Officers,75670,55200,높음,BLS SOC 13-1041 기준. 핀테크·헬스케어·데이터 프라이버시 규제 강화로 채용 증가
+USA,TOUR_SVC,SOC-11-9081,글로벌 호텔·리조트 매니저,Lodging Managers,65360,46500,보통,BLS SOC 11-9081 기준. 주요 관광지·컨벤션 센터 중심으로 J-1 인턴십 후 경력 전환 사례 다수
+USA,TOUR_SVC,SOC-13-1121,컨벤션·MICE 이벤트 플래너,"Meeting, Convention, and Event Planners",56920,42500,보통,BLS SOC 13-1121 기준. 대도시 기업 행사·국제 박람회 회복으로 수요 안정
+KOR,IT_SW,KSCO-2223,백엔드·풀스택 소프트웨어 개발자,Backend / Full-Stack Software Developer,49500,34500,매우 높음,한국표준직업분류(KSCO) 2223 기준. 판교·강남 테크기업 및 금융 IT 부문 신입·주니어 수요 강세
+KOR,IT_SW,KSCO-2224,AI·데이터 엔지니어,AI / Data Engineer,54200,37800,매우 높음,KSCO 2224 기준. 대기업 AX 전환 및 LLM 서비스 개발 확대에 따른 핵심 인재군
+KOR,IT_SW,KSCO-2228,클라우드·정보보안 엔지니어,Cloud & Security Engineer,47800,33800,높음,KSCO 2228 기준. 금융·공공 클라우드 네이티브 전환으로 중장기 수요 탄탄
+KOR,BIZ_FIN,KSCO-2721,재무·회계·세무 전문가,Financial & Accounting Specialist,46800,33200,높음,KSCO 2721 기준. 대기업 재무팀·회계법인(Big4)·금융공기업 청년 선호도 최상위
+KOR,BIZ_FIN,KSCO-2723,증권·투자·자산운용 애널리스트,Investment & Securities Analyst,56500,38000,높음,KSCO 2723 기준. 여의도 증권사·자산운용사·VC 중심 성과급 격차 큰 고임금 직군
+KOR,BIZ_FIN,KSCO-2715,경영전략·사업기획 담당자,Corporate Strategy & Business Planner,45200,32500,보통,KSCO 2715 기준. 대기업 공채·수시채용 경쟁률 높으나 데이터 분석 결합 시 우대
+KOR,ENG_MFG,KSCO-2351,반도체 공정·설계 엔지니어,Semiconductor Process & Design Engineer,58500,41200,매우 높음,KSCO 2351 기준. HBM·첨단 패키징 투자 확대로 국내 제조업 최고 수준 초봉 형성
+KOR,ENG_MFG,KSCO-2352,이차전지·친환경 모빌리티 엔지니어,Battery & EV Mobility Engineer,51400,36800,높음,KSCO 2352 기준. 국내 완성차·배터리 3사 및 해외 공장 파견 기회 풍부
+KOR,HEALTH_MED,KSCO-2430,간호사(상급종합병원·임상),Registered Nurse,41200,31500,매우 높음,KSCO 2430 기준. 고령화 및 의료 인력 확충 정책으로 취업률 최상위권 유지
+KOR,HEALTH_MED,KSCO-2112,바이오·제약 연구개발(R&D) 연구원,Biopharma R&D Researcher,46500,33800,높음,KSCO 2112 기준. 송도·오송 바이오 클러스터 CDMO·신약개발 인력 수요 확대
+KOR,MKT_SALES,KSCO-2733,퍼포먼스·디지털 마케터,Digital & Performance Marketer,38400,27800,높음,KSCO 2733 기준. K-뷰티·이커머스 글로벌 D2C 확장으로 해외 마케팅 인재 선호
+KOR,MKT_SALES,KSCO-2742,해외영업·글로벌 B2B 세일즈,Global B2B Sales Representative,42600,30500,높음,KSCO 2742 기준. 수출 중심 산업 구조 특성상 영어·제2외국어 능통 청년 채용 활발
+KOR,DESIGN_MEDIA,KSCO-2855,UX·UI 프로덕트 디자이너,UX/UI Product Designer,41800,29600,높음,KSCO 2855 기준. 플랫폼·핀테크·게임사 제품 고도화 수요 지속
+KOR,DESIGN_MEDIA,KSCO-2833,영상·콘텐츠 PD 및 모션 디자이너,Video Content Producer & Motion Designer,34200,25200,보통,KSCO 2833 기준. K-콘텐츠·OTT·숏폼 마케팅 성장으로 프리랜서 및 에이전시 수요 공존
+KOR,EDU_RES,KSCO-2520,중등·에듀테크 교육 전문가,Secondary & EdTech Educator,36500,27400,보통,"KSCO 2520 기준. 학령인구 감소로 전통 교원 경쟁 심화, AI 에듀테크 콘텐츠 기획으로 다변화"
+KOR,EDU_RES,KSCO-2122,공공·민간 정책·데이터 연구원,Policy & Data Researcher,43500,31800,보통,"KSCO 2122 기준. 석·박사 학위 선호, 국책연구원·기업경제연구소 안정성 우수"
+KOR,LOGI_TRADE,KSCO-3126,수출입 무역·관세·SCM 담당자,International Trade & SCM Specialist,39200,28600,높음,KSCO 3126 기준. 글로벌 공급망 다변화·해외법인 물류 관리 실무 수요 견조
+KOR,LOGI_TRADE,KSCO-3125,스마트 물류·풀필먼트 운영 관리자,Smart Logistics Operations Manager,37400,27800,높음,KSCO 3125 기준. 이커머스 자동화 물류센터 확산으로 데이터 기반 운영 직무 확대
+KOR,LAW_ADMIN,KSCO-2614,기업 법무·컴플라이언스 담당자,Corporate Legal & Compliance Officer,52000,36200,보통,KSCO 2614 기준. 개인정보·ESG·공정거래 규제 대응 수요 증가
+KOR,LAW_ADMIN,KSCO-3111,공공기관·일반 행정 사무직,Public & General Administrative Officer,38600,28200,보통,"KSCO 3111 기준. 청년층 안정직 선호 높음, NCS 기반 블라인드 채용 경쟁 치열"
+KOR,TOUR_SVC,KSCO-4321,호텔리어·글로벌 호스피탈리티 매니저,Hotel & Hospitality Manager,30800,23800,보통,KSCO 4321 기준. 방한 외래관광객 회복으로 특급호텔·카지노·리조트 채용 재개
+KOR,TOUR_SVC,KSCO-2735,MICE·국제회의 기획자,MICE & Convention Planner,32400,24500,보통,"KSCO 2735 기준. 서울·부산 국제 전시회 확대, 외국어 능통자 우대"
+DEU,IT_SW,KldB-4341,소프트웨어·클라우드 엔지니어,Software & Cloud Engineer,74500,54200,매우 높음,독일 KldB 4341 기준. EU 블루카드(Blue Card) 연봉 기준 완화로 한국 IT 인력 진출 최적 직군
+DEU,IT_SW,KldB-4315,데이터·AI 머신러닝 엔지니어,Data & AI Engineer,78200,56800,매우 높음,KldB 4315 기준. 뮌헨·베를린 테크 허브 중심 영어로 근무 가능한 포지션 다수
+DEU,BIZ_FIN,KldB-7211,기업 재무 컨트롤러(Controlling),Financial Controller,69800,51500,높음,"KldB 7211 기준. 프랑크푸르트 금융권·제조 대기업 핵심 직무, 독일어 B2+ 시 기회 대폭 확대"
+DEU,BIZ_FIN,KldB-7221,회계·감사·세무 어소시에이트,Audit & Tax Associate,64500,48600,높음,KldB 7221 기준. Big4 독일 법인 및 한국계 유럽 법인 회계·IFRS 인력 수요 견조
+DEU,ENG_MFG,KldB-2510,자동차·기계 설계 엔지니어,Automotive & Mechanical Engineer,73400,54500,매우 높음,"KldB 2510 기준. 독일 핵심 기간산업, 친환경 전동화·자율주행 전환 인력 부족 지속"
+DEU,ENG_MFG,KldB-2631,산업 자동화·로보틱스 엔지니어,Automation & Robotics Engineer,75600,55200,매우 높음,KldB 2631 기준. 인더스트리 4.0·스마트팩토리 중견기업(Mittelstand) 채용 활발
+DEU,HEALTH_MED,KldB-8130,전문 간호사(Pflegefachkraft),Registered Nurse (Pflegefachkraft),48500,39200,매우 높음,"KldB 8130 기준. 독일 만성 인력부족(Mangelberufe) 최우선 직군, 자격 인정 지원제도 완비"
+DEU,HEALTH_MED,KldB-4121,제약·바이오 공정 연구원,Pharmaceutical & Biotech Researcher,68900,50400,높음,KldB 4121 기준. 라인-마인·바이에른 제약 클러스터 중심 석·박사 채용 활발
+DEU,MKT_SALES,KldB-9211,디지털·퍼포먼스 마케팅 매니저,Digital Marketing Manager,56400,43200,높음,KldB 9211 기준. 베를린 스타트업·글로벌 이커머스 영어 포지션 비중 높음
+DEU,MKT_SALES,KldB-6112,유럽 B2B 기술영업(Key Account),B2B Key Account Manager,66200,47800,높음,"KldB 6112 기준. 기계·화학·IT 솔루션 유럽 영업망 관리, 성과 인센티브 우수"
+DEU,DESIGN_MEDIA,KldB-2322,UX·UI 및 산업 프로덕트 디자이너,UX/UI & Industrial Designer,58500,44500,높음,KldB 2322 기준. 자동차 HMI·가전·SaaS 디자인 직무에서 한국 디자이너 평가 우수
+DEU,DESIGN_MEDIA,KldB-9451,미디어·브랜드 커뮤니케이션 디자이너,Brand & Media Designer,50200,38800,보통,KldB 9451 기준. 대도시 에이전시 및 글로벌 브랜드 인하우스 중심
+DEU,EDU_RES,KldB-8430,대학·연구소(Fraunhofer 등) 연구원,Academic & Institute Researcher,61800,48200,높음,"KldB 8430 기준. TVöD 공공 급여표 적용, 영어 연구 환경 및 박사과정 병행 용이"
+DEU,EDU_RES,KldB-8451,기업 직무교육·L&D 트레이너,Corporate L&D Specialist,54800,42400,보통,KldB 8451 기준. 아우스빌둥(이원화 직업교육) 연계 기업 교육 수요 안정적
+DEU,LOGI_TRADE,KldB-5131,유럽 공급망(SCM)·물류 플래너,Supply Chain & Logistics Planner,58400,44600,높음,KldB 5131 기준. 함부르크 항만·프랑크푸르트 항공물류 및 한국계 유럽 법인 채용 꾸준
+DEU,LOGI_TRADE,KldB-6111,글로벌 구매·조달 스페셜리스트,Global Procurement Specialist,62100,46800,높음,"KldB 6111 기준. 제조업 글로벌 소싱 핵심 직무, SAP ERP 활용 능력 우대"
+DEU,LAW_ADMIN,KldB-7320,기업 컴플라이언스·GDPR 담당자,Corporate Compliance & Privacy Officer,68500,49800,높음,KldB 7320 기준. EU AI Act·GDPR·공급망실사법 대응 인력 수요 증가
+DEU,LAW_ADMIN,KldB-7140,인사·총무(HR/Admin) 스페셜리스트,HR & Administration Specialist,54200,41800,보통,KldB 7140 기준. 독일 노동법 이해와 독일어 커뮤니케이션 역량 중요
+DEU,TOUR_SVC,KldB-6321,호텔·호스피탈리티 운영 매니저,Hotel Operations Manager,43600,34500,높음,KldB 6321 기준. 대도시 관광·전시회(Messe) 회복과 인력난으로 채용 문호 개방적
+DEU,TOUR_SVC,KldB-6312,국제 박람회·이벤트 코디네이터,Trade Fair & Event Coordinator,46800,36200,보통,KldB 6312 기준. 뮌헨·프랑크푸르트·하노버 대형 메쎄 중심 다국어 인재 선호
+JPN,IT_SW,JSOC-104,시스템·웹 애플리케이션 엔지니어(SE),Systems & Web Application Engineer,44800,30500,매우 높음,"일본표준직업분류(JSOC) 104 기준. 극심한 IT 인력난으로 한국 신졸·경력자 채용 가장 활발, 기술·인문지식·국제업무 비자 발급 원활"
+JPN,IT_SW,JSOC-103,클라우드·AI 데이터 엔지니어,Cloud & AI Data Engineer,51200,34200,매우 높음,JSOC 103 기준. 일본 기업 DX 가속으로 도쿄 외자계·메가벤처 중심 연봉 상승세 뚜렷
+JPN,BIZ_FIN,JSOC-263,기업 재무·경리 스페셜리스트,Corporate Finance & Accounting Specialist,42500,28800,높음,JSOC 263 기준. 도쿄 금융권 및 글로벌 일본 대기업 신졸 종합직 채용 안정적
+JPN,BIZ_FIN,JSOC-261,경영컨설팅·전략 애널리스트,Management Consulting Analyst,54800,36500,높음,"JSOC 261 기준. DX 컨설팅 수요 급증, JLPT N1 + 영어 가능 시 외자계 컨설팅 펌 진입 유리"
+JPN,ENG_MFG,JSOC-082,반도체·정밀기계 설계 엔지니어,Semiconductor & Precision Machinery Engineer,46200,31800,매우 높음,JSOC 082 기준. 구마모토·홋카이도 반도체 투자 및 로보틱스·소부장 기업 채용 강세
+JPN,ENG_MFG,JSOC-083,전기·자동차 전장 엔지니어,Electrical & Automotive Systems Engineer,45400,31200,높음,JSOC 083 기준. 완성차·전장부품사 소프트웨어 정의 차량(SDV) 전환 인력 수요 확대
+JPN,HEALTH_MED,JSOC-133,임상간호사·개호복지 전문가,Clinical Nurse & Care Specialist,36200,27500,매우 높음,JSOC 133 기준. 초고령사회 진입으로 의료·헬스케어 전 분야 만성 구인난 지속
+JPN,HEALTH_MED,JSOC-052,제약·임상시험(CRA) 스페셜리스트,Clinical Research Associate (CRA),44600,31000,높음,JSOC 052 기준. 글로벌 제약사 일본 법인 중심 신약 임상 인력 수요 꾸준
+JPN,MKT_SALES,JSOC-321,글로벌 B2B 법인영업(해외영업),Global B2B Corporate Sales,40800,28200,높음,JSOC 321 기준. 한·일·영 다국어 강점을 살린 무역상사·IT 솔루션 영업 채용 활발
+JPN,MKT_SALES,JSOC-262,디지털·SNS 크로스보더 마케터,Cross-Border Digital Marketer,39200,27600,높음,JSOC 262 기준. K-뷰티·콘텐츠·이커머스 일본 진출 기업 중심 한국인 마케터 수요 높음
+JPN,DESIGN_MEDIA,JSOC-224,UI·UX 및 게임·웹 디자이너,UI/UX & Game Designer,40500,27800,높음,JSOC 224 기준. 일본 게임·엔터·SaaS 기업 중심 한국 디자이너 선호도 높음
+JPN,DESIGN_MEDIA,JSOC-222,캐릭터·영상 3D 크리에이터,3D & Visual Content Creator,35800,25400,보통,JSOC 222 기준. 애니메이션·게임·버추얼 IP 산업 성장으로 포트폴리오 기반 채용 활발
+JPN,EDU_RES,JSOC-161,대학·기업 R&D 연구원,University & Corporate R&D Researcher,46800,32500,보통,"JSOC 161 기준. 이공계 석·박사 우대, 고도인재 포인트 비자 취득에 유리"
+JPN,EDU_RES,JSOC-169,외국어·에듀테크 교육 기획자,Language & EdTech Curriculum Planner,34200,24800,보통,JSOC 169 기준. 한국어·영어 교육 및 온라인 학습 플랫폼 수요 유지
+JPN,LOGI_TRADE,JSOC-273,종합상사·무역 실무 담당자,Trading House & Export-Import Coordinator,43200,29400,높음,JSOC 273 기준. 한·일 교역 및 아세안 거점 물류 실무 인재 수요 꾸준
+JPN,LOGI_TRADE,JSOC-274,물류·공급망(SCM) 코디네이터,Logistics & SCM Coordinator,38400,26800,높음,JSOC 274 기준. 물류 2024년 문제 대응 위한 효율화·자동화 기획 직무 수요 확대
+JPN,LAW_ADMIN,JSOC-251,기업 법무·인사(HR) 담당자,Corporate Legal & HR Specialist,42200,28600,보통,JSOC 251 기준. 외국인 채용 확대 기업 중심으로 글로벌 HRBP 직무 수요 증가
+JPN,LAW_ADMIN,JSOC-252,일반 경영지원·어드민,Business Administration Specialist,34800,25200,보통,JSOC 252 기준. 대기업 사무직 안정성 높으나 JLPT N1 비즈니스 일본어 필수
+JPN,TOUR_SVC,JSOC-361,특급호텔·리조트 프런트/매니저,Luxury Hotel Front & Operations Manager,31200,23800,매우 높음,JSOC 361 기준. 방일 외국인 관광객 사상 최대치 경신으로 다국어 호텔리어 구인 급증
+JPN,TOUR_SVC,JSOC-362,인바운드 여행·항공 지상직,Inbound Travel & Aviation Ground Staff,30400,23200,높음,JSOC 362 기준. 하네다·나리타·간사이 공항 및 여행사 한국어 가능 인력 채용 활발
+SGP,IT_SW,SSOC-2512,소프트웨어·핀테크 개발자,Software & FinTech Developer,84500,56200,매우 높음,"싱가포르 SSOC 2512 기준. 아세안 테크 허브로 글로벌 빅테크·핀테크 지역본부 집중, EP COMPASS 우대"
+SGP,IT_SW,SSOC-2521,AI·데이터 사이언티스트,AI & Data Scientist,88600,59400,매우 높음,SSOC 2521 기준. 국가 AI 전략 2.0 추진에 따라 부족직군(SOL) 가산점 대상 포함
+SGP,BIZ_FIN,SSOC-2413,투자은행·자산운용 애널리스트,Investment Banking & Wealth Analyst,92400,61500,매우 높음,"SSOC 2413 기준. 아시아 최고 금융허브, 프라이빗 뱅킹·패밀리오피스·자산운용 성장 가파름"
+SGP,BIZ_FIN,SSOC-2411,국제 회계·감사·리스크 매니저,International Accountant & Risk Manager,74800,51200,높음,"SSOC 2411 기준. APAC 지역본부 재무총괄 기능 집중, CPA/ACCA 보유자 선호"
+SGP,ENG_MFG,SSOC-2152,반도체·전자공정 엔지니어,Semiconductor & Electronics Engineer,71200,49800,높음,SSOC 2152 기준. 글로벌 파운드리·장비사 싱가포르 팹(Fab) 투자로 엔지니어 수요 탄탄
+SGP,ENG_MFG,SSOC-2145,바이오제약·친환경 플랜트 엔지니어,Biopharma & Sustainability Engineer,73500,51400,높음,SSOC 2145 기준. 글로벌 제약 생산기지 및 그린에너지 전환 프로젝트 확대
+SGP,HEALTH_MED,SSOC-2221,공인 간호사·임상 전문가,Registered Nurse & Clinical Specialist,54200,39600,매우 높음,SSOC 2221 기준. 싱가포르 고령화 및 의료허브 확장으로 외국인 전문간호 인력 적극 유치
+SGP,HEALTH_MED,SSOC-2131,바이오메디컬 연구원,Biomedical Scientist,68400,47800,높음,SSOC 2131 기준. 바이오폴리스(Biopolis) 연구단지 중심 글로벌 연구개발 일자리 풍부
+SGP,MKT_SALES,SSOC-2431,APAC 리저널 디지털 마케터,APAC Regional Digital Marketer,64800,44600,높음,"SSOC 2431 기준. 동남아·동북아 멀티마켓 캠페인 총괄, 한국어+영어 이중언어 인재 강점"
+SGP,MKT_SALES,SSOC-2433,글로벌 B2B 엔터프라이즈 세일즈,Enterprise B2B Account Executive,78500,52400,높음,"SSOC 2433 기준. 글로벌 SaaS·클라우드 기업 APAC 영업본부 밀집, 성과급 비중 높음"
+SGP,DESIGN_MEDIA,SSOC-2166,프로덕트 UX·UI 디자이너,Product UX/UI Designer,66200,45800,높음,SSOC 2166 기준. 슈퍼앱·핀테크·이커머스 디자인 조직 집중
+SGP,DESIGN_MEDIA,SSOC-2432,글로벌 브랜드·PR 스페셜리스트,Global Brand & PR Specialist,61400,42800,보통,SSOC 2432 기준. 다국적 소비재·럭셔리·테크 기업 APAC PR 거점
+SGP,EDU_RES,SSOC-2310,대학·국책연구소(A*STAR) 연구원,University & A*STAR Researcher,72600,50800,높음,SSOC 2310 기준. NUS·NTU·A*STAR 글로벌 연구 인력 유치 적극적
+SGP,EDU_RES,SSOC-2359,에듀테크·기업 교육 컨설턴트,EdTech & Learning Consultant,58400,41200,보통,SSOC 2359 기준. 평생교육(SkillsFuture) 정책 연계 기업 교육 시장 성장
+SGP,LOGI_TRADE,SSOC-3331,해운·항만·글로벌 SCM 스페셜리스트,Maritime & Global SCM Specialist,67400,46500,매우 높음,SSOC 3331 기준. 세계 최대 환적항·원자재 트레이딩 허브로 한국 해운·물류 인재 진출 활발
+SGP,LOGI_TRADE,SSOC-2421,원자재·에너지 트레이딩 오퍼레이션,Commodity Trading Operations Analyst,76200,52800,높음,SSOC 2421 기준. 글로벌 에너지·농산물 트레이딩 데스크 밀집
+SGP,LAW_ADMIN,SSOC-2611,국제 금융·기업 컴플라이언스 매니저,Financial & Corporate Compliance Manager,81200,55600,높음,SSOC 2611 기준. MAS 금융규제·AML/KYC 대응 전문 인력 수요 지속
+SGP,LAW_ADMIN,SSOC-2423,APAC 글로벌 HRBP,APAC Regional HRBP,65800,45200,보통,SSOC 2423 기준. 다국적 기업 아시아 인사·채용 총괄 거점
+SGP,TOUR_SVC,SSOC-1411,럭셔리 호텔·복합리조트 매니저,Luxury Hotel & Integrated Resort Manager,49600,35400,높음,SSOC 1411 기준. 마리나베이·센토사 복합리조트 및 비즈니스 관광 수요 탄탄
+SGP,TOUR_SVC,SSOC-3332,국제 컨벤션·MICE 매니저,International MICE & Event Manager,52400,37200,높음,SSOC 3332 기준. 아시아 대표 국제회의 개최지로 다국어 이벤트 기획 수요 우수
+GBR,IT_SW,ONS-SOC-2512,소프트웨어·클라우드 엔지니어,Software & Cloud Engineer,78700,54300,매우 높음,"영국(ONS-SOC) 기준 클라우드·백엔드·풀스택 개발 핵심 수요 직군. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심"
+GBR,IT_SW,ONS-SOC-2521,데이터·AI 머신러닝 엔지니어,Data & AI Machine Learning Engineer,82000,56500,매우 높음,"영국(ONS-SOC) 기준 기업 AI 전환 및 데이터 플랫폼 구축 수요 급증. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심"
+GBR,BIZ_FIN,ONS-SOC-2413,재무분석·투자 애널리스트,Financial & Investment Analyst,73100,51000,높음,"영국(ONS-SOC) 기준 기업 재무기획(FP&A)·투자분석·자산운용 핵심 직무. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심"
+GBR,BIZ_FIN,ONS-SOC-2411,국제 회계·감사 스페셜리스트,International Accountant & Auditor,68700,48800,높음,"영국(ONS-SOC) 기준 IFRS·세무·내부통제 및 다국적 법인 결산 담당. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심"
+GBR,ENG_MFG,ONS-SOC-2144,기계·친환경 에너지 엔지니어,Mechanical & Clean Energy Engineer,65400,46500,높음,"영국(ONS-SOC) 기준 신재생에너지·모빌리티·스마트 제조 설비 설계. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심"
+GBR,ENG_MFG,ONS-SOC-2151,전기·전자·자동화 엔지니어,Electrical & Automation Engineer,67600,47600,높음,"영국(ONS-SOC) 기준 반도체·전력망·산업 자동화 제어 시스템 담당. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심"
+GBR,HEALTH_MED,ONS-SOC-2221,공인 간호사·임상 케어 전문가,Registered Nurse & Clinical Specialist,59800,44300,매우 높음,"영국(ONS-SOC) 기준 고령화 및 의료인력 부족으로 해외 면허 전환 채용 활발. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심"
+GBR,HEALTH_MED,ONS-SOC-2131,바이오·제약 연구개발 스페셜리스트,Biopharma R&D Specialist,69800,48800,높음,"영국(ONS-SOC) 기준 임상시험·신약개발·바이오 공정 품질관리(QA/QC). Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심"
+GBR,MKT_SALES,ONS-SOC-2431,디지털·그로스 마케팅 매니저,Digital & Growth Marketing Manager,56500,41000,높음,"영국(ONS-SOC) 기준 데이터 기반 퍼포먼스 마케팅 및 글로벌 브랜드 확장. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심"
+GBR,MKT_SALES,ONS-SOC-2433,글로벌 B2B 어카운트 매니저,Global B2B Account Manager,62000,43200,높음,"영국(ONS-SOC) 기준 SaaS·제조 솔루션 법인영업 및 파트너십 개발. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심"
+GBR,DESIGN_MEDIA,ONS-SOC-2166,UX·UI 프로덕트 디자이너,UX/UI Product Designer,58700,42100,높음,"영국(ONS-SOC) 기준 디지털 서비스 사용자 경험 설계 및 디자인 시스템 구축. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심"
+GBR,DESIGN_MEDIA,ONS-SOC-2163,브랜드·디지털 콘텐츠 디자이너,Brand & Digital Content Designer,51000,37700,보통,"영국(ONS-SOC) 기준 글로벌 캠페인 비주얼·영상·인터랙티브 미디어 제작. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심"
+GBR,EDU_RES,ONS-SOC-2310,대학·연구소 R&D 연구원,University & Institute Researcher,59800,43200,보통,"영국(ONS-SOC) 기준 이공계·사회과학 국제 공동연구 및 박사후 연구직. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심"
+GBR,EDU_RES,ONS-SOC-2359,에듀테크·기업 교육(L&D) 전문가,EdTech & Corporate L&D Specialist,53200,38800,보통,"영국(ONS-SOC) 기준 디지털 학습 플랫폼 설계 및 글로벌 조직 역량 개발. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심"
+GBR,LOGI_TRADE,ONS-SOC-3331,글로벌 공급망(SCM) 애널리스트,Global Supply Chain Analyst,56500,41000,높음,"영국(ONS-SOC) 기준 다국적 조달·재고 최적화 및 수출입 통관 관리. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심"
+GBR,LOGI_TRADE,ONS-SOC-1324,국제 물류·물류센터 운영 매니저,International Logistics Operations Manager,59800,42100,높음,"영국(ONS-SOC) 기준 이커머스 풀필먼트 및 해상·항공 화물 운영 관리. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심"
+GBR,LAW_ADMIN,ONS-SOC-2619,기업 규제·컴플라이언스 담당자,Corporate Compliance & Risk Officer,67600,47600,높음,"영국(ONS-SOC) 기준 개인정보보호·금융규제·ESG 공시 대응 전문 인력. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심"
+GBR,LAW_ADMIN,ONS-SOC-2423,글로벌 인사(HRBP) 스페셜리스트,Global HRBP Specialist,57600,41000,보통,"영국(ONS-SOC) 기준 다국적 인재 채용·보상·노무 관리 및 조직문화 담당. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심"
+GBR,TOUR_SVC,ONS-SOC-1411,호텔·호스피탈리티 운영 매니저,Hotel & Hospitality Operations Manager,45400,33200,보통,"영국(ONS-SOC) 기준 글로벌 체인 호텔·리조트 고객경험 및 수익 관리. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심"
+GBR,TOUR_SVC,ONS-SOC-3332,국제 컨벤션·MICE 이벤트 플래너,International MICE & Event Planner,47600,34300,보통,"영국(ONS-SOC) 기준 글로벌 콘퍼런스·박람회 기획 및 다국어 운영. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심"
+CAN,IT_SW,NOC21-2512,소프트웨어·클라우드 엔지니어,Software & Cloud Engineer,83100,57300,매우 높음,캐나다(NOC21) 기준 클라우드·백엔드·풀스택 개발 핵심 수요 직군. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발
+CAN,IT_SW,NOC21-2521,데이터·AI 머신러닝 엔지니어,Data & AI Machine Learning Engineer,86600,59700,매우 높음,캐나다(NOC21) 기준 기업 AI 전환 및 데이터 플랫폼 구축 수요 급증. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발
+CAN,BIZ_FIN,NOC21-2413,재무분석·투자 애널리스트,Financial & Investment Analyst,77200,53800,높음,캐나다(NOC21) 기준 기업 재무기획(FP&A)·투자분석·자산운용 핵심 직무. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발
+CAN,BIZ_FIN,NOC21-2411,국제 회계·감사 스페셜리스트,International Accountant & Auditor,72500,51500,높음,캐나다(NOC21) 기준 IFRS·세무·내부통제 및 다국적 법인 결산 담당. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발
+CAN,ENG_MFG,NOC21-2144,기계·친환경 에너지 엔지니어,Mechanical & Clean Energy Engineer,69000,49100,높음,캐나다(NOC21) 기준 신재생에너지·모빌리티·스마트 제조 설비 설계. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발
+CAN,ENG_MFG,NOC21-2151,전기·전자·자동화 엔지니어,Electrical & Automation Engineer,71400,50300,높음,캐나다(NOC21) 기준 반도체·전력망·산업 자동화 제어 시스템 담당. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발
+CAN,HEALTH_MED,NOC21-2221,공인 간호사·임상 케어 전문가,Registered Nurse & Clinical Specialist,63200,46800,매우 높음,캐나다(NOC21) 기준 고령화 및 의료인력 부족으로 해외 면허 전환 채용 활발. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발
+CAN,HEALTH_MED,NOC21-2131,바이오·제약 연구개발 스페셜리스트,Biopharma R&D Specialist,73700,51500,높음,캐나다(NOC21) 기준 임상시험·신약개발·바이오 공정 품질관리(QA/QC). Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발
+CAN,MKT_SALES,NOC21-2431,디지털·그로스 마케팅 매니저,Digital & Growth Marketing Manager,59700,43300,높음,캐나다(NOC21) 기준 데이터 기반 퍼포먼스 마케팅 및 글로벌 브랜드 확장. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발
+CAN,MKT_SALES,NOC21-2433,글로벌 B2B 어카운트 매니저,Global B2B Account Manager,65500,45600,높음,캐나다(NOC21) 기준 SaaS·제조 솔루션 법인영업 및 파트너십 개발. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발
+CAN,DESIGN_MEDIA,NOC21-2166,UX·UI 프로덕트 디자이너,UX/UI Product Designer,62000,44500,높음,캐나다(NOC21) 기준 디지털 서비스 사용자 경험 설계 및 디자인 시스템 구축. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발
+CAN,DESIGN_MEDIA,NOC21-2163,브랜드·디지털 콘텐츠 디자이너,Brand & Digital Content Designer,53800,39800,보통,캐나다(NOC21) 기준 글로벌 캠페인 비주얼·영상·인터랙티브 미디어 제작. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발
+CAN,EDU_RES,NOC21-2310,대학·연구소 R&D 연구원,University & Institute Researcher,63200,45600,보통,캐나다(NOC21) 기준 이공계·사회과학 국제 공동연구 및 박사후 연구직. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발
+CAN,EDU_RES,NOC21-2359,에듀테크·기업 교육(L&D) 전문가,EdTech & Corporate L&D Specialist,56200,41000,보통,캐나다(NOC21) 기준 디지털 학습 플랫폼 설계 및 글로벌 조직 역량 개발. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발
+CAN,LOGI_TRADE,NOC21-3331,글로벌 공급망(SCM) 애널리스트,Global Supply Chain Analyst,59700,43300,높음,캐나다(NOC21) 기준 다국적 조달·재고 최적화 및 수출입 통관 관리. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발
+CAN,LOGI_TRADE,NOC21-1324,국제 물류·물류센터 운영 매니저,International Logistics Operations Manager,63200,44500,높음,캐나다(NOC21) 기준 이커머스 풀필먼트 및 해상·항공 화물 운영 관리. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발
+CAN,LAW_ADMIN,NOC21-2619,기업 규제·컴플라이언스 담당자,Corporate Compliance & Risk Officer,71400,50300,높음,캐나다(NOC21) 기준 개인정보보호·금융규제·ESG 공시 대응 전문 인력. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발
+CAN,LAW_ADMIN,NOC21-2423,글로벌 인사(HRBP) 스페셜리스트,Global HRBP Specialist,60800,43300,보통,캐나다(NOC21) 기준 다국적 인재 채용·보상·노무 관리 및 조직문화 담당. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발
+CAN,TOUR_SVC,NOC21-1411,호텔·호스피탈리티 운영 매니저,Hotel & Hospitality Operations Manager,48000,35100,보통,캐나다(NOC21) 기준 글로벌 체인 호텔·리조트 고객경험 및 수익 관리. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발
+CAN,TOUR_SVC,NOC21-3332,국제 컨벤션·MICE 이벤트 플래너,International MICE & Event Planner,50300,36300,보통,캐나다(NOC21) 기준 글로벌 콘퍼런스·박람회 기획 및 다국어 운영. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발
+AUS,IT_SW,ANZSCO-2512,소프트웨어·클라우드 엔지니어,Software & Cloud Engineer,92000,63500,매우 높음,호주(ANZSCO) 기준 클라우드·백엔드·풀스택 개발 핵심 수요 직군. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷
+AUS,IT_SW,ANZSCO-2521,데이터·AI 머신러닝 엔지니어,Data & AI Machine Learning Engineer,95900,66100,매우 높음,호주(ANZSCO) 기준 기업 AI 전환 및 데이터 플랫폼 구축 수요 급증. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷
+AUS,BIZ_FIN,ANZSCO-2413,재무분석·투자 애널리스트,Financial & Investment Analyst,85500,59600,높음,호주(ANZSCO) 기준 기업 재무기획(FP&A)·투자분석·자산운용 핵심 직무. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷
+AUS,BIZ_FIN,ANZSCO-2411,국제 회계·감사 스페셜리스트,International Accountant & Auditor,80400,57000,높음,호주(ANZSCO) 기준 IFRS·세무·내부통제 및 다국적 법인 결산 담당. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷
+AUS,ENG_MFG,ANZSCO-2144,기계·친환경 에너지 엔지니어,Mechanical & Clean Energy Engineer,76500,54400,높음,호주(ANZSCO) 기준 신재생에너지·모빌리티·스마트 제조 설비 설계. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷
+AUS,ENG_MFG,ANZSCO-2151,전기·전자·자동화 엔지니어,Electrical & Automation Engineer,79100,55700,높음,호주(ANZSCO) 기준 반도체·전력망·산업 자동화 제어 시스템 담당. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷
+AUS,HEALTH_MED,ANZSCO-2221,공인 간호사·임상 케어 전문가,Registered Nurse & Clinical Specialist,70000,51800,매우 높음,호주(ANZSCO) 기준 고령화 및 의료인력 부족으로 해외 면허 전환 채용 활발. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷
+AUS,HEALTH_MED,ANZSCO-2131,바이오·제약 연구개발 스페셜리스트,Biopharma R&D Specialist,81600,57000,높음,호주(ANZSCO) 기준 임상시험·신약개발·바이오 공정 품질관리(QA/QC). 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷
+AUS,MKT_SALES,ANZSCO-2431,디지털·그로스 마케팅 매니저,Digital & Growth Marketing Manager,66100,48000,높음,호주(ANZSCO) 기준 데이터 기반 퍼포먼스 마케팅 및 글로벌 브랜드 확장. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷
+AUS,MKT_SALES,ANZSCO-2433,글로벌 B2B 어카운트 매니저,Global B2B Account Manager,72600,50500,높음,호주(ANZSCO) 기준 SaaS·제조 솔루션 법인영업 및 파트너십 개발. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷
+AUS,DESIGN_MEDIA,ANZSCO-2166,UX·UI 프로덕트 디자이너,UX/UI Product Designer,68700,49200,높음,호주(ANZSCO) 기준 디지털 서비스 사용자 경험 설계 및 디자인 시스템 구축. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷
+AUS,DESIGN_MEDIA,ANZSCO-2163,브랜드·디지털 콘텐츠 디자이너,Brand & Digital Content Designer,59600,44100,보통,호주(ANZSCO) 기준 글로벌 캠페인 비주얼·영상·인터랙티브 미디어 제작. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷
+AUS,EDU_RES,ANZSCO-2310,대학·연구소 R&D 연구원,University & Institute Researcher,70000,50500,보통,호주(ANZSCO) 기준 이공계·사회과학 국제 공동연구 및 박사후 연구직. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷
+AUS,EDU_RES,ANZSCO-2359,에듀테크·기업 교육(L&D) 전문가,EdTech & Corporate L&D Specialist,62200,45400,보통,호주(ANZSCO) 기준 디지털 학습 플랫폼 설계 및 글로벌 조직 역량 개발. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷
+AUS,LOGI_TRADE,ANZSCO-3331,글로벌 공급망(SCM) 애널리스트,Global Supply Chain Analyst,66100,48000,높음,호주(ANZSCO) 기준 다국적 조달·재고 최적화 및 수출입 통관 관리. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷
+AUS,LOGI_TRADE,ANZSCO-1324,국제 물류·물류센터 운영 매니저,International Logistics Operations Manager,70000,49200,높음,호주(ANZSCO) 기준 이커머스 풀필먼트 및 해상·항공 화물 운영 관리. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷
+AUS,LAW_ADMIN,ANZSCO-2619,기업 규제·컴플라이언스 담당자,Corporate Compliance & Risk Officer,79100,55700,높음,호주(ANZSCO) 기준 개인정보보호·금융규제·ESG 공시 대응 전문 인력. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷
+AUS,LAW_ADMIN,ANZSCO-2423,글로벌 인사(HRBP) 스페셜리스트,Global HRBP Specialist,67400,48000,보통,호주(ANZSCO) 기준 다국적 인재 채용·보상·노무 관리 및 조직문화 담당. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷
+AUS,TOUR_SVC,ANZSCO-1411,호텔·호스피탈리티 운영 매니저,Hotel & Hospitality Operations Manager,53100,38900,보통,호주(ANZSCO) 기준 글로벌 체인 호텔·리조트 고객경험 및 수익 관리. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷
+AUS,TOUR_SVC,ANZSCO-3332,국제 컨벤션·MICE 이벤트 플래너,International MICE & Event Planner,55700,40200,보통,호주(ANZSCO) 기준 글로벌 콘퍼런스·박람회 기획 및 다국어 운영. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷
+FRA,IT_SW,ROME-2512,소프트웨어·클라우드 엔지니어,Software & Cloud Engineer,69900,48200,매우 높음,"프랑스(ROME) 기준 클라우드·백엔드·풀스택 개발 핵심 수요 직군. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점"
+FRA,IT_SW,ROME-2521,데이터·AI 머신러닝 엔지니어,Data & AI Machine Learning Engineer,72800,50200,매우 높음,"프랑스(ROME) 기준 기업 AI 전환 및 데이터 플랫폼 구축 수요 급증. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점"
+FRA,BIZ_FIN,ROME-2413,재무분석·투자 애널리스트,Financial & Investment Analyst,64900,45300,높음,"프랑스(ROME) 기준 기업 재무기획(FP&A)·투자분석·자산운용 핵심 직무. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점"
+FRA,BIZ_FIN,ROME-2411,국제 회계·감사 스페셜리스트,International Accountant & Auditor,61000,43300,높음,"프랑스(ROME) 기준 IFRS·세무·내부통제 및 다국적 법인 결산 담당. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점"
+FRA,ENG_MFG,ROME-2144,기계·친환경 에너지 엔지니어,Mechanical & Clean Energy Engineer,58100,41300,높음,"프랑스(ROME) 기준 신재생에너지·모빌리티·스마트 제조 설비 설계. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점"
+FRA,ENG_MFG,ROME-2151,전기·전자·자동화 엔지니어,Electrical & Automation Engineer,60000,42300,높음,"프랑스(ROME) 기준 반도체·전력망·산업 자동화 제어 시스템 담당. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점"
+FRA,HEALTH_MED,ROME-2221,공인 간호사·임상 케어 전문가,Registered Nurse & Clinical Specialist,53100,39400,매우 높음,"프랑스(ROME) 기준 고령화 및 의료인력 부족으로 해외 면허 전환 채용 활발. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점"
+FRA,HEALTH_MED,ROME-2131,바이오·제약 연구개발 스페셜리스트,Biopharma R&D Specialist,62000,43300,높음,"프랑스(ROME) 기준 임상시험·신약개발·바이오 공정 품질관리(QA/QC). Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점"
+FRA,MKT_SALES,ROME-2431,디지털·그로스 마케팅 매니저,Digital & Growth Marketing Manager,50200,36400,높음,"프랑스(ROME) 기준 데이터 기반 퍼포먼스 마케팅 및 글로벌 브랜드 확장. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점"
+FRA,MKT_SALES,ROME-2433,글로벌 B2B 어카운트 매니저,Global B2B Account Manager,55100,38400,높음,"프랑스(ROME) 기준 SaaS·제조 솔루션 법인영업 및 파트너십 개발. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점"
+FRA,DESIGN_MEDIA,ROME-2166,UX·UI 프로덕트 디자이너,UX/UI Product Designer,52200,37400,높음,"프랑스(ROME) 기준 디지털 서비스 사용자 경험 설계 및 디자인 시스템 구축. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점"
+FRA,DESIGN_MEDIA,ROME-2163,브랜드·디지털 콘텐츠 디자이너,Brand & Digital Content Designer,45300,33500,보통,"프랑스(ROME) 기준 글로벌 캠페인 비주얼·영상·인터랙티브 미디어 제작. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점"
+FRA,EDU_RES,ROME-2310,대학·연구소 R&D 연구원,University & Institute Researcher,53100,38400,보통,"프랑스(ROME) 기준 이공계·사회과학 국제 공동연구 및 박사후 연구직. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점"
+FRA,EDU_RES,ROME-2359,에듀테크·기업 교육(L&D) 전문가,EdTech & Corporate L&D Specialist,47200,34400,보통,"프랑스(ROME) 기준 디지털 학습 플랫폼 설계 및 글로벌 조직 역량 개발. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점"
+FRA,LOGI_TRADE,ROME-3331,글로벌 공급망(SCM) 애널리스트,Global Supply Chain Analyst,50200,36400,높음,"프랑스(ROME) 기준 다국적 조달·재고 최적화 및 수출입 통관 관리. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점"
+FRA,LOGI_TRADE,ROME-1324,국제 물류·물류센터 운영 매니저,International Logistics Operations Manager,53100,37400,높음,"프랑스(ROME) 기준 이커머스 풀필먼트 및 해상·항공 화물 운영 관리. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점"
+FRA,LAW_ADMIN,ROME-2619,기업 규제·컴플라이언스 담당자,Corporate Compliance & Risk Officer,60000,42300,높음,"프랑스(ROME) 기준 개인정보보호·금융규제·ESG 공시 대응 전문 인력. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점"
+FRA,LAW_ADMIN,ROME-2423,글로벌 인사(HRBP) 스페셜리스트,Global HRBP Specialist,51200,36400,보통,"프랑스(ROME) 기준 다국적 인재 채용·보상·노무 관리 및 조직문화 담당. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점"
+FRA,TOUR_SVC,ROME-1411,호텔·호스피탈리티 운영 매니저,Hotel & Hospitality Operations Manager,40300,29500,보통,"프랑스(ROME) 기준 글로벌 체인 호텔·리조트 고객경험 및 수익 관리. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점"
+FRA,TOUR_SVC,ROME-3332,국제 컨벤션·MICE 이벤트 플래너,International MICE & Event Planner,42300,30500,보통,"프랑스(ROME) 기준 글로벌 콘퍼런스·박람회 기획 및 다국어 운영. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점"
+NLD,IT_SW,ISCO-NL-2512,소프트웨어·클라우드 엔지니어,Software & Cloud Engineer,94000,64900,매우 높음,"네덜란드(ISCO-NL) 기준 클라우드·백엔드·풀스택 개발 핵심 수요 직군. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위"
+NLD,IT_SW,ISCO-NL-2521,데이터·AI 머신러닝 엔지니어,Data & AI Machine Learning Engineer,98000,67500,매우 높음,"네덜란드(ISCO-NL) 기준 기업 AI 전환 및 데이터 플랫폼 구축 수요 급증. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위"
+NLD,BIZ_FIN,ISCO-NL-2413,재무분석·투자 애널리스트,Financial & Investment Analyst,87400,60900,높음,"네덜란드(ISCO-NL) 기준 기업 재무기획(FP&A)·투자분석·자산운용 핵심 직무. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위"
+NLD,BIZ_FIN,ISCO-NL-2411,국제 회계·감사 스페셜리스트,International Accountant & Auditor,82100,58300,높음,"네덜란드(ISCO-NL) 기준 IFRS·세무·내부통제 및 다국적 법인 결산 담당. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위"
+NLD,ENG_MFG,ISCO-NL-2144,기계·친환경 에너지 엔지니어,Mechanical & Clean Energy Engineer,78100,55600,높음,"네덜란드(ISCO-NL) 기준 신재생에너지·모빌리티·스마트 제조 설비 설계. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위"
+NLD,ENG_MFG,ISCO-NL-2151,전기·전자·자동화 엔지니어,Electrical & Automation Engineer,80800,56900,높음,"네덜란드(ISCO-NL) 기준 반도체·전력망·산업 자동화 제어 시스템 담당. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위"
+NLD,HEALTH_MED,ISCO-NL-2221,공인 간호사·임상 케어 전문가,Registered Nurse & Clinical Specialist,71500,53000,매우 높음,"네덜란드(ISCO-NL) 기준 고령화 및 의료인력 부족으로 해외 면허 전환 채용 활발. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위"
+NLD,HEALTH_MED,ISCO-NL-2131,바이오·제약 연구개발 스페셜리스트,Biopharma R&D Specialist,83400,58300,높음,"네덜란드(ISCO-NL) 기준 임상시험·신약개발·바이오 공정 품질관리(QA/QC). Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위"
+NLD,MKT_SALES,ISCO-NL-2431,디지털·그로스 마케팅 매니저,Digital & Growth Marketing Manager,67500,49000,높음,"네덜란드(ISCO-NL) 기준 데이터 기반 퍼포먼스 마케팅 및 글로벌 브랜드 확장. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위"
+NLD,MKT_SALES,ISCO-NL-2433,글로벌 B2B 어카운트 매니저,Global B2B Account Manager,74100,51600,높음,"네덜란드(ISCO-NL) 기준 SaaS·제조 솔루션 법인영업 및 파트너십 개발. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위"
+NLD,DESIGN_MEDIA,ISCO-NL-2166,UX·UI 프로덕트 디자이너,UX/UI Product Designer,70200,50300,높음,"네덜란드(ISCO-NL) 기준 디지털 서비스 사용자 경험 설계 및 디자인 시스템 구축. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위"
+NLD,DESIGN_MEDIA,ISCO-NL-2163,브랜드·디지털 콘텐츠 디자이너,Brand & Digital Content Designer,60900,45000,보통,"네덜란드(ISCO-NL) 기준 글로벌 캠페인 비주얼·영상·인터랙티브 미디어 제작. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위"
+NLD,EDU_RES,ISCO-NL-2310,대학·연구소 R&D 연구원,University & Institute Researcher,71500,51600,보통,"네덜란드(ISCO-NL) 기준 이공계·사회과학 국제 공동연구 및 박사후 연구직. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위"
+NLD,EDU_RES,ISCO-NL-2359,에듀테크·기업 교육(L&D) 전문가,EdTech & Corporate L&D Specialist,63600,46300,보통,"네덜란드(ISCO-NL) 기준 디지털 학습 플랫폼 설계 및 글로벌 조직 역량 개발. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위"
+NLD,LOGI_TRADE,ISCO-NL-3331,글로벌 공급망(SCM) 애널리스트,Global Supply Chain Analyst,67500,49000,높음,"네덜란드(ISCO-NL) 기준 다국적 조달·재고 최적화 및 수출입 통관 관리. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위"
+NLD,LOGI_TRADE,ISCO-NL-1324,국제 물류·물류센터 운영 매니저,International Logistics Operations Manager,71500,50300,높음,"네덜란드(ISCO-NL) 기준 이커머스 풀필먼트 및 해상·항공 화물 운영 관리. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위"
+NLD,LAW_ADMIN,ISCO-NL-2619,기업 규제·컴플라이언스 담당자,Corporate Compliance & Risk Officer,80800,56900,높음,"네덜란드(ISCO-NL) 기준 개인정보보호·금융규제·ESG 공시 대응 전문 인력. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위"
+NLD,LAW_ADMIN,ISCO-NL-2423,글로벌 인사(HRBP) 스페셜리스트,Global HRBP Specialist,68800,49000,보통,"네덜란드(ISCO-NL) 기준 다국적 인재 채용·보상·노무 관리 및 조직문화 담당. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위"
+NLD,TOUR_SVC,ISCO-NL-1411,호텔·호스피탈리티 운영 매니저,Hotel & Hospitality Operations Manager,54300,39700,보통,"네덜란드(ISCO-NL) 기준 글로벌 체인 호텔·리조트 고객경험 및 수익 관리. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위"
+NLD,TOUR_SVC,ISCO-NL-3332,국제 컨벤션·MICE 이벤트 플래너,International MICE & Event Planner,56900,41000,보통,"네덜란드(ISCO-NL) 기준 글로벌 콘퍼런스·박람회 기획 및 다국어 운영. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위"
+CHE,IT_SW,CH-ISCO-2512,소프트웨어·클라우드 엔지니어,Software & Cloud Engineer,131200,90600,매우 높음,"스위스(CH-ISCO) 기준 클라우드·백엔드·풀스택 개발 핵심 수요 직군. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중"
+CHE,IT_SW,CH-ISCO-2521,데이터·AI 머신러닝 엔지니어,Data & AI Machine Learning Engineer,136800,94200,매우 높음,"스위스(CH-ISCO) 기준 기업 AI 전환 및 데이터 플랫폼 구축 수요 급증. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중"
+CHE,BIZ_FIN,CH-ISCO-2413,재무분석·투자 애널리스트,Financial & Investment Analyst,122000,85000,높음,"스위스(CH-ISCO) 기준 기업 재무기획(FP&A)·투자분석·자산운용 핵심 직무. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중"
+CHE,BIZ_FIN,CH-ISCO-2411,국제 회계·감사 스페셜리스트,International Accountant & Auditor,114600,81300,높음,"스위스(CH-ISCO) 기준 IFRS·세무·내부통제 및 다국적 법인 결산 담당. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중"
+CHE,ENG_MFG,CH-ISCO-2144,기계·친환경 에너지 엔지니어,Mechanical & Clean Energy Engineer,109000,77600,높음,"스위스(CH-ISCO) 기준 신재생에너지·모빌리티·스마트 제조 설비 설계. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중"
+CHE,ENG_MFG,CH-ISCO-2151,전기·전자·자동화 엔지니어,Electrical & Automation Engineer,112700,79500,높음,"스위스(CH-ISCO) 기준 반도체·전력망·산업 자동화 제어 시스템 담당. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중"
+CHE,HEALTH_MED,CH-ISCO-2221,공인 간호사·임상 케어 전문가,Registered Nurse & Clinical Specialist,99800,73900,매우 높음,"스위스(CH-ISCO) 기준 고령화 및 의료인력 부족으로 해외 면허 전환 채용 활발. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중"
+CHE,HEALTH_MED,CH-ISCO-2131,바이오·제약 연구개발 스페셜리스트,Biopharma R&D Specialist,116400,81300,높음,"스위스(CH-ISCO) 기준 임상시험·신약개발·바이오 공정 품질관리(QA/QC). 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중"
+CHE,MKT_SALES,CH-ISCO-2431,디지털·그로스 마케팅 매니저,Digital & Growth Marketing Manager,94200,68400,높음,"스위스(CH-ISCO) 기준 데이터 기반 퍼포먼스 마케팅 및 글로벌 브랜드 확장. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중"
+CHE,MKT_SALES,CH-ISCO-2433,글로벌 B2B 어카운트 매니저,Global B2B Account Manager,103500,72100,높음,"스위스(CH-ISCO) 기준 SaaS·제조 솔루션 법인영업 및 파트너십 개발. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중"
+CHE,DESIGN_MEDIA,CH-ISCO-2166,UX·UI 프로덕트 디자이너,UX/UI Product Designer,97900,70200,높음,"스위스(CH-ISCO) 기준 디지털 서비스 사용자 경험 설계 및 디자인 시스템 구축. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중"
+CHE,DESIGN_MEDIA,CH-ISCO-2163,브랜드·디지털 콘텐츠 디자이너,Brand & Digital Content Designer,85000,62800,보통,"스위스(CH-ISCO) 기준 글로벌 캠페인 비주얼·영상·인터랙티브 미디어 제작. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중"
+CHE,EDU_RES,CH-ISCO-2310,대학·연구소 R&D 연구원,University & Institute Researcher,99800,72100,보통,"스위스(CH-ISCO) 기준 이공계·사회과학 국제 공동연구 및 박사후 연구직. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중"
+CHE,EDU_RES,CH-ISCO-2359,에듀테크·기업 교육(L&D) 전문가,EdTech & Corporate L&D Specialist,88700,64700,보통,"스위스(CH-ISCO) 기준 디지털 학습 플랫폼 설계 및 글로벌 조직 역량 개발. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중"
+CHE,LOGI_TRADE,CH-ISCO-3331,글로벌 공급망(SCM) 애널리스트,Global Supply Chain Analyst,94200,68400,높음,"스위스(CH-ISCO) 기준 다국적 조달·재고 최적화 및 수출입 통관 관리. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중"
+CHE,LOGI_TRADE,CH-ISCO-1324,국제 물류·물류센터 운영 매니저,International Logistics Operations Manager,99800,70200,높음,"스위스(CH-ISCO) 기준 이커머스 풀필먼트 및 해상·항공 화물 운영 관리. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중"
+CHE,LAW_ADMIN,CH-ISCO-2619,기업 규제·컴플라이언스 담당자,Corporate Compliance & Risk Officer,112700,79500,높음,"스위스(CH-ISCO) 기준 개인정보보호·금융규제·ESG 공시 대응 전문 인력. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중"
+CHE,LAW_ADMIN,CH-ISCO-2423,글로벌 인사(HRBP) 스페셜리스트,Global HRBP Specialist,96100,68400,보통,"스위스(CH-ISCO) 기준 다국적 인재 채용·보상·노무 관리 및 조직문화 담당. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중"
+CHE,TOUR_SVC,CH-ISCO-1411,호텔·호스피탈리티 운영 매니저,Hotel & Hospitality Operations Manager,75800,55400,보통,"스위스(CH-ISCO) 기준 글로벌 체인 호텔·리조트 고객경험 및 수익 관리. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중"
+CHE,TOUR_SVC,CH-ISCO-3332,국제 컨벤션·MICE 이벤트 플래너,International MICE & Event Planner,79500,57300,보통,"스위스(CH-ISCO) 기준 글로벌 콘퍼런스·박람회 기획 및 다국어 운영. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중"
+IRL,IT_SW,CSO-SOC-2512,소프트웨어·클라우드 엔지니어,Software & Cloud Engineer,89700,61900,매우 높음,"아일랜드(CSO-SOC) 기준 클라우드·백엔드·풀스택 개발 핵심 수요 직군. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집"
+IRL,IT_SW,CSO-SOC-2521,데이터·AI 머신러닝 엔지니어,Data & AI Machine Learning Engineer,93500,64500,매우 높음,"아일랜드(CSO-SOC) 기준 기업 AI 전환 및 데이터 플랫폼 구축 수요 급증. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집"
+IRL,BIZ_FIN,CSO-SOC-2413,재무분석·투자 애널리스트,Financial & Investment Analyst,83400,58100,높음,"아일랜드(CSO-SOC) 기준 기업 재무기획(FP&A)·투자분석·자산운용 핵심 직무. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집"
+IRL,BIZ_FIN,CSO-SOC-2411,국제 회계·감사 스페셜리스트,International Accountant & Auditor,78400,55600,높음,"아일랜드(CSO-SOC) 기준 IFRS·세무·내부통제 및 다국적 법인 결산 담당. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집"
+IRL,ENG_MFG,CSO-SOC-2144,기계·친환경 에너지 엔지니어,Mechanical & Clean Energy Engineer,74600,53100,높음,"아일랜드(CSO-SOC) 기준 신재생에너지·모빌리티·스마트 제조 설비 설계. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집"
+IRL,ENG_MFG,CSO-SOC-2151,전기·전자·자동화 엔지니어,Electrical & Automation Engineer,77100,54400,높음,"아일랜드(CSO-SOC) 기준 반도체·전력망·산업 자동화 제어 시스템 담당. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집"
+IRL,HEALTH_MED,CSO-SOC-2221,공인 간호사·임상 케어 전문가,Registered Nurse & Clinical Specialist,68300,50600,매우 높음,"아일랜드(CSO-SOC) 기준 고령화 및 의료인력 부족으로 해외 면허 전환 채용 활발. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집"
+IRL,HEALTH_MED,CSO-SOC-2131,바이오·제약 연구개발 스페셜리스트,Biopharma R&D Specialist,79600,55600,높음,"아일랜드(CSO-SOC) 기준 임상시험·신약개발·바이오 공정 품질관리(QA/QC). Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집"
+IRL,MKT_SALES,CSO-SOC-2431,디지털·그로스 마케팅 매니저,Digital & Growth Marketing Manager,64500,46800,높음,"아일랜드(CSO-SOC) 기준 데이터 기반 퍼포먼스 마케팅 및 글로벌 브랜드 확장. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집"
+IRL,MKT_SALES,CSO-SOC-2433,글로벌 B2B 어카운트 매니저,Global B2B Account Manager,70800,49300,높음,"아일랜드(CSO-SOC) 기준 SaaS·제조 솔루션 법인영업 및 파트너십 개발. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집"
+IRL,DESIGN_MEDIA,CSO-SOC-2166,UX·UI 프로덕트 디자이너,UX/UI Product Designer,67000,48000,높음,"아일랜드(CSO-SOC) 기준 디지털 서비스 사용자 경험 설계 및 디자인 시스템 구축. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집"
+IRL,DESIGN_MEDIA,CSO-SOC-2163,브랜드·디지털 콘텐츠 디자이너,Brand & Digital Content Designer,58100,43000,보통,"아일랜드(CSO-SOC) 기준 글로벌 캠페인 비주얼·영상·인터랙티브 미디어 제작. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집"
+IRL,EDU_RES,CSO-SOC-2310,대학·연구소 R&D 연구원,University & Institute Researcher,68300,49300,보통,"아일랜드(CSO-SOC) 기준 이공계·사회과학 국제 공동연구 및 박사후 연구직. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집"
+IRL,EDU_RES,CSO-SOC-2359,에듀테크·기업 교육(L&D) 전문가,EdTech & Corporate L&D Specialist,60700,44200,보통,"아일랜드(CSO-SOC) 기준 디지털 학습 플랫폼 설계 및 글로벌 조직 역량 개발. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집"
+IRL,LOGI_TRADE,CSO-SOC-3331,글로벌 공급망(SCM) 애널리스트,Global Supply Chain Analyst,64500,46800,높음,"아일랜드(CSO-SOC) 기준 다국적 조달·재고 최적화 및 수출입 통관 관리. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집"
+IRL,LOGI_TRADE,CSO-SOC-1324,국제 물류·물류센터 운영 매니저,International Logistics Operations Manager,68300,48000,높음,"아일랜드(CSO-SOC) 기준 이커머스 풀필먼트 및 해상·항공 화물 운영 관리. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집"
+IRL,LAW_ADMIN,CSO-SOC-2619,기업 규제·컴플라이언스 담당자,Corporate Compliance & Risk Officer,77100,54400,높음,"아일랜드(CSO-SOC) 기준 개인정보보호·금융규제·ESG 공시 대응 전문 인력. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집"
+IRL,LAW_ADMIN,CSO-SOC-2423,글로벌 인사(HRBP) 스페셜리스트,Global HRBP Specialist,65700,46800,보통,"아일랜드(CSO-SOC) 기준 다국적 인재 채용·보상·노무 관리 및 조직문화 담당. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집"
+IRL,TOUR_SVC,CSO-SOC-1411,호텔·호스피탈리티 운영 매니저,Hotel & Hospitality Operations Manager,51800,37900,보통,"아일랜드(CSO-SOC) 기준 글로벌 체인 호텔·리조트 고객경험 및 수익 관리. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집"
+IRL,TOUR_SVC,CSO-SOC-3332,국제 컨벤션·MICE 이벤트 플래너,International MICE & Event Planner,54400,39200,보통,"아일랜드(CSO-SOC) 기준 글로벌 콘퍼런스·박람회 기획 및 다국어 운영. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집"
+SWE,IT_SW,SSYK-2512,소프트웨어·클라우드 엔지니어,Software & Cloud Engineer,76100,52500,매우 높음,"스웨덴(SSYK) 기준 클라우드·백엔드·풀스택 개발 핵심 수요 직군. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음"
+SWE,IT_SW,SSYK-2521,데이터·AI 머신러닝 엔지니어,Data & AI Machine Learning Engineer,79300,54700,매우 높음,"스웨덴(SSYK) 기준 기업 AI 전환 및 데이터 플랫폼 구축 수요 급증. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음"
+SWE,BIZ_FIN,SSYK-2413,재무분석·투자 애널리스트,Financial & Investment Analyst,70800,49300,높음,"스웨덴(SSYK) 기준 기업 재무기획(FP&A)·투자분석·자산운용 핵심 직무. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음"
+SWE,BIZ_FIN,SSYK-2411,국제 회계·감사 스페셜리스트,International Accountant & Auditor,66500,47200,높음,"스웨덴(SSYK) 기준 IFRS·세무·내부통제 및 다국적 법인 결산 담당. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음"
+SWE,ENG_MFG,SSYK-2144,기계·친환경 에너지 엔지니어,Mechanical & Clean Energy Engineer,63200,45000,높음,"스웨덴(SSYK) 기준 신재생에너지·모빌리티·스마트 제조 설비 설계. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음"
+SWE,ENG_MFG,SSYK-2151,전기·전자·자동화 엔지니어,Electrical & Automation Engineer,65400,46100,높음,"스웨덴(SSYK) 기준 반도체·전력망·산업 자동화 제어 시스템 담당. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음"
+SWE,HEALTH_MED,SSYK-2221,공인 간호사·임상 케어 전문가,Registered Nurse & Clinical Specialist,57900,42900,매우 높음,"스웨덴(SSYK) 기준 고령화 및 의료인력 부족으로 해외 면허 전환 채용 활발. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음"
+SWE,HEALTH_MED,SSYK-2131,바이오·제약 연구개발 스페셜리스트,Biopharma R&D Specialist,67500,47200,높음,"스웨덴(SSYK) 기준 임상시험·신약개발·바이오 공정 품질관리(QA/QC). 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음"
+SWE,MKT_SALES,SSYK-2431,디지털·그로스 마케팅 매니저,Digital & Growth Marketing Manager,54700,39700,높음,"스웨덴(SSYK) 기준 데이터 기반 퍼포먼스 마케팅 및 글로벌 브랜드 확장. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음"
+SWE,MKT_SALES,SSYK-2433,글로벌 B2B 어카운트 매니저,Global B2B Account Manager,60000,41800,높음,"스웨덴(SSYK) 기준 SaaS·제조 솔루션 법인영업 및 파트너십 개발. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음"
+SWE,DESIGN_MEDIA,SSYK-2166,UX·UI 프로덕트 디자이너,UX/UI Product Designer,56800,40700,높음,"스웨덴(SSYK) 기준 디지털 서비스 사용자 경험 설계 및 디자인 시스템 구축. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음"
+SWE,DESIGN_MEDIA,SSYK-2163,브랜드·디지털 콘텐츠 디자이너,Brand & Digital Content Designer,49300,36400,보통,"스웨덴(SSYK) 기준 글로벌 캠페인 비주얼·영상·인터랙티브 미디어 제작. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음"
+SWE,EDU_RES,SSYK-2310,대학·연구소 R&D 연구원,University & Institute Researcher,57900,41800,보통,"스웨덴(SSYK) 기준 이공계·사회과학 국제 공동연구 및 박사후 연구직. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음"
+SWE,EDU_RES,SSYK-2359,에듀테크·기업 교육(L&D) 전문가,EdTech & Corporate L&D Specialist,51500,37500,보통,"스웨덴(SSYK) 기준 디지털 학습 플랫폼 설계 및 글로벌 조직 역량 개발. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음"
+SWE,LOGI_TRADE,SSYK-3331,글로벌 공급망(SCM) 애널리스트,Global Supply Chain Analyst,54700,39700,높음,"스웨덴(SSYK) 기준 다국적 조달·재고 최적화 및 수출입 통관 관리. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음"
+SWE,LOGI_TRADE,SSYK-1324,국제 물류·물류센터 운영 매니저,International Logistics Operations Manager,57900,40700,높음,"스웨덴(SSYK) 기준 이커머스 풀필먼트 및 해상·항공 화물 운영 관리. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음"
+SWE,LAW_ADMIN,SSYK-2619,기업 규제·컴플라이언스 담당자,Corporate Compliance & Risk Officer,65400,46100,높음,"스웨덴(SSYK) 기준 개인정보보호·금융규제·ESG 공시 대응 전문 인력. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음"
+SWE,LAW_ADMIN,SSYK-2423,글로벌 인사(HRBP) 스페셜리스트,Global HRBP Specialist,55700,39700,보통,"스웨덴(SSYK) 기준 다국적 인재 채용·보상·노무 관리 및 조직문화 담당. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음"
+SWE,TOUR_SVC,SSYK-1411,호텔·호스피탈리티 운영 매니저,Hotel & Hospitality Operations Manager,44000,32200,보통,"스웨덴(SSYK) 기준 글로벌 체인 호텔·리조트 고객경험 및 수익 관리. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음"
+SWE,TOUR_SVC,SSYK-3332,국제 컨벤션·MICE 이벤트 플래너,International MICE & Event Planner,46100,33200,보통,"스웨덴(SSYK) 기준 글로벌 콘퍼런스·박람회 기획 및 다국어 운영. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음"
+ARE,IT_SW,UAE-ISCO-2512,소프트웨어·클라우드 엔지니어,Software & Cloud Engineer,74600,51400,매우 높음,"아랍에미리트(UAE-ISCO) 기준 클라우드·백엔드·풀스택 개발 핵심 수요 직군. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대"
+ARE,IT_SW,UAE-ISCO-2521,데이터·AI 머신러닝 엔지니어,Data & AI Machine Learning Engineer,77700,53600,매우 높음,"아랍에미리트(UAE-ISCO) 기준 기업 AI 전환 및 데이터 플랫폼 구축 수요 급증. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대"
+ARE,BIZ_FIN,UAE-ISCO-2413,재무분석·투자 애널리스트,Financial & Investment Analyst,69300,48300,높음,"아랍에미리트(UAE-ISCO) 기준 기업 재무기획(FP&A)·투자분석·자산운용 핵심 직무. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대"
+ARE,BIZ_FIN,UAE-ISCO-2411,국제 회계·감사 스페셜리스트,International Accountant & Auditor,65100,46200,높음,"아랍에미리트(UAE-ISCO) 기준 IFRS·세무·내부통제 및 다국적 법인 결산 담당. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대"
+ARE,ENG_MFG,UAE-ISCO-2144,기계·친환경 에너지 엔지니어,Mechanical & Clean Energy Engineer,62000,44100,높음,"아랍에미리트(UAE-ISCO) 기준 신재생에너지·모빌리티·스마트 제조 설비 설계. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대"
+ARE,ENG_MFG,UAE-ISCO-2151,전기·전자·자동화 엔지니어,Electrical & Automation Engineer,64000,45200,높음,"아랍에미리트(UAE-ISCO) 기준 반도체·전력망·산업 자동화 제어 시스템 담당. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대"
+ARE,HEALTH_MED,UAE-ISCO-2221,공인 간호사·임상 케어 전문가,Registered Nurse & Clinical Specialist,56700,42000,매우 높음,"아랍에미리트(UAE-ISCO) 기준 고령화 및 의료인력 부족으로 해외 면허 전환 채용 활발. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대"
+ARE,HEALTH_MED,UAE-ISCO-2131,바이오·제약 연구개발 스페셜리스트,Biopharma R&D Specialist,66200,46200,높음,"아랍에미리트(UAE-ISCO) 기준 임상시험·신약개발·바이오 공정 품질관리(QA/QC). 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대"
+ARE,MKT_SALES,UAE-ISCO-2431,디지털·그로스 마케팅 매니저,Digital & Growth Marketing Manager,53600,38800,높음,"아랍에미리트(UAE-ISCO) 기준 데이터 기반 퍼포먼스 마케팅 및 글로벌 브랜드 확장. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대"
+ARE,MKT_SALES,UAE-ISCO-2433,글로벌 B2B 어카운트 매니저,Global B2B Account Manager,58800,41000,높음,"아랍에미리트(UAE-ISCO) 기준 SaaS·제조 솔루션 법인영업 및 파트너십 개발. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대"
+ARE,DESIGN_MEDIA,UAE-ISCO-2166,UX·UI 프로덕트 디자이너,UX/UI Product Designer,55600,39900,높음,"아랍에미리트(UAE-ISCO) 기준 디지털 서비스 사용자 경험 설계 및 디자인 시스템 구축. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대"
+ARE,DESIGN_MEDIA,UAE-ISCO-2163,브랜드·디지털 콘텐츠 디자이너,Brand & Digital Content Designer,48300,35700,보통,"아랍에미리트(UAE-ISCO) 기준 글로벌 캠페인 비주얼·영상·인터랙티브 미디어 제작. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대"
+ARE,EDU_RES,UAE-ISCO-2310,대학·연구소 R&D 연구원,University & Institute Researcher,56700,41000,보통,"아랍에미리트(UAE-ISCO) 기준 이공계·사회과학 국제 공동연구 및 박사후 연구직. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대"
+ARE,EDU_RES,UAE-ISCO-2359,에듀테크·기업 교육(L&D) 전문가,EdTech & Corporate L&D Specialist,50400,36800,보통,"아랍에미리트(UAE-ISCO) 기준 디지털 학습 플랫폼 설계 및 글로벌 조직 역량 개발. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대"
+ARE,LOGI_TRADE,UAE-ISCO-3331,글로벌 공급망(SCM) 애널리스트,Global Supply Chain Analyst,53600,38800,높음,"아랍에미리트(UAE-ISCO) 기준 다국적 조달·재고 최적화 및 수출입 통관 관리. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대"
+ARE,LOGI_TRADE,UAE-ISCO-1324,국제 물류·물류센터 운영 매니저,International Logistics Operations Manager,56700,39900,높음,"아랍에미리트(UAE-ISCO) 기준 이커머스 풀필먼트 및 해상·항공 화물 운영 관리. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대"
+ARE,LAW_ADMIN,UAE-ISCO-2619,기업 규제·컴플라이언스 담당자,Corporate Compliance & Risk Officer,64000,45200,높음,"아랍에미리트(UAE-ISCO) 기준 개인정보보호·금융규제·ESG 공시 대응 전문 인력. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대"
+ARE,LAW_ADMIN,UAE-ISCO-2423,글로벌 인사(HRBP) 스페셜리스트,Global HRBP Specialist,54600,38800,보통,"아랍에미리트(UAE-ISCO) 기준 다국적 인재 채용·보상·노무 관리 및 조직문화 담당. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대"
+ARE,TOUR_SVC,UAE-ISCO-1411,호텔·호스피탈리티 운영 매니저,Hotel & Hospitality Operations Manager,43000,31500,보통,"아랍에미리트(UAE-ISCO) 기준 글로벌 체인 호텔·리조트 고객경험 및 수익 관리. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대"
+ARE,TOUR_SVC,UAE-ISCO-3332,국제 컨벤션·MICE 이벤트 플래너,International MICE & Event Planner,45200,32600,보통,"아랍에미리트(UAE-ISCO) 기준 글로벌 콘퍼런스·박람회 기획 및 다국어 운영. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대"
+VNM,IT_SW,VSCO-2512,소프트웨어·클라우드 엔지니어,Software & Cloud Engineer,6800,4700,매우 높음,"베트남(VSCO) 기준 클라우드·백엔드·풀스택 개발 핵심 수요 직군. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발"
+VNM,IT_SW,VSCO-2521,데이터·AI 머신러닝 엔지니어,Data & AI Machine Learning Engineer,7100,4900,매우 높음,"베트남(VSCO) 기준 기업 AI 전환 및 데이터 플랫폼 구축 수요 급증. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발"
+VNM,BIZ_FIN,VSCO-2413,재무분석·투자 애널리스트,Financial & Investment Analyst,6300,4400,높음,"베트남(VSCO) 기준 기업 재무기획(FP&A)·투자분석·자산운용 핵심 직무. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발"
+VNM,BIZ_FIN,VSCO-2411,국제 회계·감사 스페셜리스트,International Accountant & Auditor,6000,4200,높음,"베트남(VSCO) 기준 IFRS·세무·내부통제 및 다국적 법인 결산 담당. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발"
+VNM,ENG_MFG,VSCO-2144,기계·친환경 에너지 엔지니어,Mechanical & Clean Energy Engineer,5700,4000,높음,"베트남(VSCO) 기준 신재생에너지·모빌리티·스마트 제조 설비 설계. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발"
+VNM,ENG_MFG,VSCO-2151,전기·전자·자동화 엔지니어,Electrical & Automation Engineer,5900,4100,높음,"베트남(VSCO) 기준 반도체·전력망·산업 자동화 제어 시스템 담당. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발"
+VNM,HEALTH_MED,VSCO-2221,공인 간호사·임상 케어 전문가,Registered Nurse & Clinical Specialist,5200,3800,매우 높음,"베트남(VSCO) 기준 고령화 및 의료인력 부족으로 해외 면허 전환 채용 활발. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발"
+VNM,HEALTH_MED,VSCO-2131,바이오·제약 연구개발 스페셜리스트,Biopharma R&D Specialist,6000,4200,높음,"베트남(VSCO) 기준 임상시험·신약개발·바이오 공정 품질관리(QA/QC). 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발"
+VNM,MKT_SALES,VSCO-2431,디지털·그로스 마케팅 매니저,Digital & Growth Marketing Manager,4900,3600,높음,"베트남(VSCO) 기준 데이터 기반 퍼포먼스 마케팅 및 글로벌 브랜드 확장. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발"
+VNM,MKT_SALES,VSCO-2433,글로벌 B2B 어카운트 매니저,Global B2B Account Manager,5400,3700,높음,"베트남(VSCO) 기준 SaaS·제조 솔루션 법인영업 및 파트너십 개발. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발"
+VNM,DESIGN_MEDIA,VSCO-2166,UX·UI 프로덕트 디자이너,UX/UI Product Designer,5100,3600,높음,"베트남(VSCO) 기준 디지털 서비스 사용자 경험 설계 및 디자인 시스템 구축. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발"
+VNM,DESIGN_MEDIA,VSCO-2163,브랜드·디지털 콘텐츠 디자이너,Brand & Digital Content Designer,4400,3300,보통,"베트남(VSCO) 기준 글로벌 캠페인 비주얼·영상·인터랙티브 미디어 제작. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발"
+VNM,EDU_RES,VSCO-2310,대학·연구소 R&D 연구원,University & Institute Researcher,5200,3700,보통,"베트남(VSCO) 기준 이공계·사회과학 국제 공동연구 및 박사후 연구직. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발"
+VNM,EDU_RES,VSCO-2359,에듀테크·기업 교육(L&D) 전문가,EdTech & Corporate L&D Specialist,4600,3400,보통,"베트남(VSCO) 기준 디지털 학습 플랫폼 설계 및 글로벌 조직 역량 개발. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발"
+VNM,LOGI_TRADE,VSCO-3331,글로벌 공급망(SCM) 애널리스트,Global Supply Chain Analyst,4900,3600,높음,"베트남(VSCO) 기준 다국적 조달·재고 최적화 및 수출입 통관 관리. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발"
+VNM,LOGI_TRADE,VSCO-1324,국제 물류·물류센터 운영 매니저,International Logistics Operations Manager,5200,3600,높음,"베트남(VSCO) 기준 이커머스 풀필먼트 및 해상·항공 화물 운영 관리. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발"
+VNM,LAW_ADMIN,VSCO-2619,기업 규제·컴플라이언스 담당자,Corporate Compliance & Risk Officer,5900,4100,높음,"베트남(VSCO) 기준 개인정보보호·금융규제·ESG 공시 대응 전문 인력. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발"
+VNM,LAW_ADMIN,VSCO-2423,글로벌 인사(HRBP) 스페셜리스트,Global HRBP Specialist,5000,3600,보통,"베트남(VSCO) 기준 다국적 인재 채용·보상·노무 관리 및 조직문화 담당. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발"
+VNM,TOUR_SVC,VSCO-1411,호텔·호스피탈리티 운영 매니저,Hotel & Hospitality Operations Manager,3900,2900,보통,"베트남(VSCO) 기준 글로벌 체인 호텔·리조트 고객경험 및 수익 관리. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발"
+VNM,TOUR_SVC,VSCO-3332,국제 컨벤션·MICE 이벤트 플래너,International MICE & Event Planner,4100,3000,보통,"베트남(VSCO) 기준 글로벌 콘퍼런스·박람회 기획 및 다국어 운영. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발"
+CHN,IT_SW,CSCO-2512,소프트웨어·클라우드 엔지니어,Software & Cloud Engineer,21900,15100,매우 높음,"중국(CSCO) 기준 클라우드·백엔드·풀스택 개발 핵심 수요 직군. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요"
+CHN,IT_SW,CSCO-2521,데이터·AI 머신러닝 엔지니어,Data & AI Machine Learning Engineer,22800,15700,매우 높음,"중국(CSCO) 기준 기업 AI 전환 및 데이터 플랫폼 구축 수요 급증. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요"
+CHN,BIZ_FIN,CSCO-2413,재무분석·투자 애널리스트,Financial & Investment Analyst,20300,14200,높음,"중국(CSCO) 기준 기업 재무기획(FP&A)·투자분석·자산운용 핵심 직무. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요"
+CHN,BIZ_FIN,CSCO-2411,국제 회계·감사 스페셜리스트,International Accountant & Auditor,19100,13600,높음,"중국(CSCO) 기준 IFRS·세무·내부통제 및 다국적 법인 결산 담당. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요"
+CHN,ENG_MFG,CSCO-2144,기계·친환경 에너지 엔지니어,Mechanical & Clean Energy Engineer,18200,12900,높음,"중국(CSCO) 기준 신재생에너지·모빌리티·스마트 제조 설비 설계. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요"
+CHN,ENG_MFG,CSCO-2151,전기·전자·자동화 엔지니어,Electrical & Automation Engineer,18800,13200,높음,"중국(CSCO) 기준 반도체·전력망·산업 자동화 제어 시스템 담당. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요"
+CHN,HEALTH_MED,CSCO-2221,공인 간호사·임상 케어 전문가,Registered Nurse & Clinical Specialist,16600,12300,매우 높음,"중국(CSCO) 기준 고령화 및 의료인력 부족으로 해외 면허 전환 채용 활발. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요"
+CHN,HEALTH_MED,CSCO-2131,바이오·제약 연구개발 스페셜리스트,Biopharma R&D Specialist,19400,13600,높음,"중국(CSCO) 기준 임상시험·신약개발·바이오 공정 품질관리(QA/QC). 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요"
+CHN,MKT_SALES,CSCO-2431,디지털·그로스 마케팅 매니저,Digital & Growth Marketing Manager,15700,11400,높음,"중국(CSCO) 기준 데이터 기반 퍼포먼스 마케팅 및 글로벌 브랜드 확장. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요"
+CHN,MKT_SALES,CSCO-2433,글로벌 B2B 어카운트 매니저,Global B2B Account Manager,17200,12000,높음,"중국(CSCO) 기준 SaaS·제조 솔루션 법인영업 및 파트너십 개발. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요"
+CHN,DESIGN_MEDIA,CSCO-2166,UX·UI 프로덕트 디자이너,UX/UI Product Designer,16300,11700,높음,"중국(CSCO) 기준 디지털 서비스 사용자 경험 설계 및 디자인 시스템 구축. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요"
+CHN,DESIGN_MEDIA,CSCO-2163,브랜드·디지털 콘텐츠 디자이너,Brand & Digital Content Designer,14200,10500,보통,"중국(CSCO) 기준 글로벌 캠페인 비주얼·영상·인터랙티브 미디어 제작. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요"
+CHN,EDU_RES,CSCO-2310,대학·연구소 R&D 연구원,University & Institute Researcher,16600,12000,보통,"중국(CSCO) 기준 이공계·사회과학 국제 공동연구 및 박사후 연구직. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요"
+CHN,EDU_RES,CSCO-2359,에듀테크·기업 교육(L&D) 전문가,EdTech & Corporate L&D Specialist,14800,10800,보통,"중국(CSCO) 기준 디지털 학습 플랫폼 설계 및 글로벌 조직 역량 개발. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요"
+CHN,LOGI_TRADE,CSCO-3331,글로벌 공급망(SCM) 애널리스트,Global Supply Chain Analyst,15700,11400,높음,"중국(CSCO) 기준 다국적 조달·재고 최적화 및 수출입 통관 관리. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요"
+CHN,LOGI_TRADE,CSCO-1324,국제 물류·물류센터 운영 매니저,International Logistics Operations Manager,16600,11700,높음,"중국(CSCO) 기준 이커머스 풀필먼트 및 해상·항공 화물 운영 관리. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요"
+CHN,LAW_ADMIN,CSCO-2619,기업 규제·컴플라이언스 담당자,Corporate Compliance & Risk Officer,18800,13200,높음,"중국(CSCO) 기준 개인정보보호·금융규제·ESG 공시 대응 전문 인력. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요"
+CHN,LAW_ADMIN,CSCO-2423,글로벌 인사(HRBP) 스페셜리스트,Global HRBP Specialist,16000,11400,보통,"중국(CSCO) 기준 다국적 인재 채용·보상·노무 관리 및 조직문화 담당. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요"
+CHN,TOUR_SVC,CSCO-1411,호텔·호스피탈리티 운영 매니저,Hotel & Hospitality Operations Manager,12600,9200,보통,"중국(CSCO) 기준 글로벌 체인 호텔·리조트 고객경험 및 수익 관리. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요"
+CHN,TOUR_SVC,CSCO-3332,국제 컨벤션·MICE 이벤트 플래너,International MICE & Event Planner,13200,9500,보통,"중국(CSCO) 기준 글로벌 콘퍼런스·박람회 기획 및 다국어 운영. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요"

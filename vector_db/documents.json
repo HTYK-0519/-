@@ -1,0 +1,1596 @@
+[
+  {
+    "id": "KOR_country_macro",
+    "text": "[국가 거시 청년고용 요약] 대한민국(한국) (Korea, KOR) | OECD 회원국 (동아시아)\n- 청년 기준 연령(youth_age_range): 만 15~29세\n- 청년 고용률: 45.0% | 청년 실업률: 6.1% (조사 연령: 만 15~29세)\n- 평균 연봉: 명목 $35,800 USD (한국 대비 1.00배) / PPP $49,900 USD (한국 대비 1.00배)\n- 출처 연도·기관: 2025년, 통계청·고용노동부 / OECD·ILOSTAT (2025, 15~24세 고용률 23.3%·실업률 5.7% · 15~29세 평균월급 3,285천원(2025) · SDG시급 $19.30(2022) · 15~24세 월임금 $2,941 PPP(2025))",
+    "metadata": {
+      "iso_code": "KOR",
+      "doc_type": "country_macro",
+      "country_kr": "대한민국",
+      "youth_age_range": "만 15~29세",
+      "country_en": "Korea",
+      "data_year": 2025,
+      "source": "통계청·고용노동부 / OECD·ILOSTAT (2025, 15~24세 고용률 23.3%·실업률 5.7% · 15~29세 평균월급 3,285천원(2025) · SDG시급 $19.30(2022) · 15~24세 월임금 $2,941 PPP(2025))"
+    }
+  },
+  {
+    "id": "KOR_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 대한민국(한국) (Korea, KOR) | 청년 기준 연령: 만 15~29세 | 청년 고용률 45.0%, 실업률 6.1%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 9.8%, 명목 $46,000, PPP $64,100, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 10.2%, 명목 $42,600, PPP $59,300, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 27.4%, 명목 $39,500, PPP $55,000, 전망 매우 높음\n- 보건·의료(ISCO-22/32): 비중 10.3%, 명목 $39,900, PPP $55,600, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 9.7%, 명목 $33,300, PPP $46,400, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 4.2%, 명목 $36,800, PPP $51,200, 전망 높음\n- 교육·연구(ISCO-23): 비중 5.1%, 명목 $35,500, PPP $49,500, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 6.8%, 명목 $35,100, PPP $48,900, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 10.7%, 명목 $38,300, PPP $53,300, 전망 완만\n- 관광·서비스(ISCO-51): 비중 5.8%, 명목 $25,700, PPP $35,900, 전망 보통",
+    "metadata": {
+      "iso_code": "KOR",
+      "doc_type": "jobs_macro",
+      "country_kr": "대한민국",
+      "youth_age_range": "만 15~29세",
+      "country_en": "Korea",
+      "data_year": 2025,
+      "source": "통계청·고용노동부 / OECD·ILOSTAT (2025, 15~24세 고용률 23.3%·실업률 5.7% · 15~29세 평균월급 3,285천원(2025) · SDG시급 $19.30(2022) · 15~24세 월임금 $2,941 PPP(2025))"
+    }
+  },
+  {
+    "id": "KOR_jobs_detail_core",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 대한민국(한국) (Korea, KOR) - IT·소프트웨어 / 경영·금융·회계 / 엔지니어링·제조 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~29세 | 국가 청년 고용률: 45.0% (2025년, 통계청·고용노동부 / OECD·ILOSTAT (2025, 15~24세 고용률 23.3%·실업률 5.7% · 15~29세 평균월급 3,285천원(2025) · SDG시급 $19.30(2022) · 15~24세 월임금 $2,941 PPP(2025)))\n- [IT·소프트웨어] 백엔드·풀스택 소프트웨어 개발자 (Backend / Full-Stack Software Developer | KSCO-2223): 공식 평균 연봉 $49,500, 신입 초봉 $34,500, 수요 매우 높음 | 한국표준직업분류(KSCO) 2223 기준. 판교·강남 테크기업 및 금융 IT 부문 신입·주니어 수요 강세\n- [IT·소프트웨어] AI·데이터 엔지니어 (AI / Data Engineer | KSCO-2224): 공식 평균 연봉 $54,200, 신입 초봉 $37,800, 수요 매우 높음 | KSCO 2224 기준. 대기업 AX 전환 및 LLM 서비스 개발 확대에 따른 핵심 인재군\n- [IT·소프트웨어] 클라우드·정보보안 엔지니어 (Cloud & Security Engineer | KSCO-2228): 공식 평균 연봉 $47,800, 신입 초봉 $33,800, 수요 높음 | KSCO 2228 기준. 금융·공공 클라우드 네이티브 전환으로 중장기 수요 탄탄\n- [경영·금융·회계] 재무·회계·세무 전문가 (Financial & Accounting Specialist | KSCO-2721): 공식 평균 연봉 $46,800, 신입 초봉 $33,200, 수요 높음 | KSCO 2721 기준. 대기업 재무팀·회계법인(Big4)·금융공기업 청년 선호도 최상위\n- [경영·금융·회계] 증권·투자·자산운용 애널리스트 (Investment & Securities Analyst | KSCO-2723): 공식 평균 연봉 $56,500, 신입 초봉 $38,000, 수요 높음 | KSCO 2723 기준. 여의도 증권사·자산운용사·VC 중심 성과급 격차 큰 고임금 직군\n- [경영·금융·회계] 경영전략·사업기획 담당자 (Corporate Strategy & Business Planner | KSCO-2715): 공식 평균 연봉 $45,200, 신입 초봉 $32,500, 수요 보통 | KSCO 2715 기준. 대기업 공채·수시채용 경쟁률 높으나 데이터 분석 결합 시 우대\n- [엔지니어링·제조] 반도체 공정·설계 엔지니어 (Semiconductor Process & Design Engineer | KSCO-2351): 공식 평균 연봉 $58,500, 신입 초봉 $41,200, 수요 매우 높음 | KSCO 2351 기준. HBM·첨단 패키징 투자 확대로 국내 제조업 최고 수준 초봉 형성\n- [엔지니어링·제조] 이차전지·친환경 모빌리티 엔지니어 (Battery & EV Mobility Engineer | KSCO-2352): 공식 평균 연봉 $51,400, 신입 초봉 $36,800, 수요 높음 | KSCO 2352 기준. 국내 완성차·배터리 3사 및 해외 공장 파견 기회 풍부",
+    "metadata": {
+      "iso_code": "KOR",
+      "doc_type": "jobs_detail",
+      "country_kr": "대한민국",
+      "youth_age_range": "만 15~29세",
+      "country_en": "Korea",
+      "bundle": "core",
+      "data_year": 2025,
+      "source": "통계청·고용노동부 / OECD·ILOSTAT (2025, 15~24세 고용률 23.3%·실업률 5.7% · 15~29세 평균월급 3,285천원(2025) · SDG시급 $19.30(2022) · 15~24세 월임금 $2,941 PPP(2025))"
+    }
+  },
+  {
+    "id": "AUS_country_macro",
+    "text": "[국가 거시 청년고용 요약] 호주 (Australia, AUS) | OECD 회원국 (오세아니아)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 63.6% | 청년 실업률: 9.5% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $64,800 USD (한국 대비 1.81배) / PPP $64,200 USD (한국 대비 1.29배)\n- 출처 연도·기관: 2025년, 호주 통계청 ABS / OECD·ILOSTAT (2025, SDG시급 $30.86(2025) · 15~24세 월임금 $2,080 PPP(2025))",
+    "metadata": {
+      "iso_code": "AUS",
+      "doc_type": "country_macro",
+      "country_kr": "호주",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Australia",
+      "data_year": 2025,
+      "source": "호주 통계청 ABS / OECD·ILOSTAT (2025, SDG시급 $30.86(2025) · 15~24세 월임금 $2,080 PPP(2025))"
+    }
+  },
+  {
+    "id": "AUS_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 호주 (Australia, AUS) | 청년 기준 연령: 만 15~24세 | 청년 고용률 63.6%, 실업률 9.5%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 1.6%, 명목 $94,600, PPP $93,700, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 6.8%, 명목 $86,400, PPP $85,600, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 12.9%, 명목 $74,800, PPP $74,100, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 13.2%, 명목 $78,200, PPP $77,500, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 25.9%, 명목 $63,700, PPP $63,100, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 7.2%, 명목 $71,800, PPP $71,200, 전망 높음\n- 교육·연구(ISCO-23): 비중 3.8%, 명목 $73,800, PPP $73,100, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 4.8%, 명목 $59,200, PPP $58,600, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 7.4%, 명목 $70,100, PPP $69,500, 전망 완만\n- 관광·서비스(ISCO-51): 비중 16.5%, 명목 $46,400, PPP $46,000, 전망 보통",
+    "metadata": {
+      "iso_code": "AUS",
+      "doc_type": "jobs_macro",
+      "country_kr": "호주",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Australia",
+      "data_year": 2025,
+      "source": "호주 통계청 ABS / OECD·ILOSTAT (2025, SDG시급 $30.86(2025) · 15~24세 월임금 $2,080 PPP(2025))"
+    }
+  },
+  {
+    "id": "KOR_jobs_detail_extended",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 대한민국(한국) (Korea, KOR) - 보건·의료 / 마케팅·영업 / 디자인·미디어 / 교육·연구 / 물류·무역 / 법률·행정 / 관광·서비스 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~29세 | 국가 청년 고용률: 45.0% (2025년, 통계청·고용노동부 / OECD·ILOSTAT (2025, 15~24세 고용률 23.3%·실업률 5.7% · 15~29세 평균월급 3,285천원(2025) · SDG시급 $19.30(2022) · 15~24세 월임금 $2,941 PPP(2025)))\n- [보건·의료] 간호사(상급종합병원·임상) (Registered Nurse | KSCO-2430): 공식 평균 연봉 $41,200, 신입 초봉 $31,500, 수요 매우 높음 | KSCO 2430 기준. 고령화 및 의료 인력 확충 정책으로 취업률 최상위권 유지\n- [보건·의료] 바이오·제약 연구개발(R&D) 연구원 (Biopharma R&D Researcher | KSCO-2112): 공식 평균 연봉 $46,500, 신입 초봉 $33,800, 수요 높음 | KSCO 2112 기준. 송도·오송 바이오 클러스터 CDMO·신약개발 인력 수요 확대\n- [마케팅·영업] 퍼포먼스·디지털 마케터 (Digital & Performance Marketer | KSCO-2733): 공식 평균 연봉 $38,400, 신입 초봉 $27,800, 수요 높음 | KSCO 2733 기준. K-뷰티·이커머스 글로벌 D2C 확장으로 해외 마케팅 인재 선호\n- [마케팅·영업] 해외영업·글로벌 B2B 세일즈 (Global B2B Sales Representative | KSCO-2742): 공식 평균 연봉 $42,600, 신입 초봉 $30,500, 수요 높음 | KSCO 2742 기준. 수출 중심 산업 구조 특성상 영어·제2외국어 능통 청년 채용 활발\n- [디자인·미디어] UX·UI 프로덕트 디자이너 (UX/UI Product Designer | KSCO-2855): 공식 평균 연봉 $41,800, 신입 초봉 $29,600, 수요 높음 | KSCO 2855 기준. 플랫폼·핀테크·게임사 제품 고도화 수요 지속\n- [디자인·미디어] 영상·콘텐츠 PD 및 모션 디자이너 (Video Content Producer & Motion Designer | KSCO-2833): 공식 평균 연봉 $34,200, 신입 초봉 $25,200, 수요 보통 | KSCO 2833 기준. K-콘텐츠·OTT·숏폼 마케팅 성장으로 프리랜서 및 에이전시 수요 공존\n- [교육·연구] 중등·에듀테크 교육 전문가 (Secondary & EdTech Educator | KSCO-2520): 공식 평균 연봉 $36,500, 신입 초봉 $27,400, 수요 보통 | KSCO 2520 기준. 학령인구 감소로 전통 교원 경쟁 심화, AI 에듀테크 콘텐츠 기획으로 다변화\n- [교육·연구] 공공·민간 정책·데이터 연구원 (Policy & Data Researcher | KSCO-2122): 공식 평균 연봉 $43,500, 신입 초봉 $31,800, 수요 보통 | KSCO 2122 기준. 석·박사 학위 선호, 국책연구원·기업경제연구소 안정성 우수\n- [물류·무역] 수출입 무역·관세·SCM 담당자 (International Trade & SCM Specialist | KSCO-3126): 공식 평균 연봉 $39,200, 신입 초봉 $28,600, 수요 높음 | KSCO 3126 기준. 글로벌 공급망 다변화·해외법인 물류 관리 실무 수요 견조\n- [물류·무역] 스마트 물류·풀필먼트 운영 관리자 (Smart Logistics Operations Manager | KSCO-3125): 공식 평균 연봉 $37,400, 신입 초봉 $27,800, 수요 높음 | KSCO 3125 기준. 이커머스 자동화 물류센터 확산으로 데이터 기반 운영 직무 확대\n- [법률·행정] 기업 법무·컴플라이언스 담당자 (Corporate Legal & Compliance Officer | KSCO-2614): 공식 평균 연봉 $52,000, 신입 초봉 $36,200, 수요 보통 | KSCO 2614 기준. 개인정보·ESG·공정거래 규제 대응 수요 증가\n- [법률·행정] 공공기관·일반 행정 사무직 (Public & General Administrative Officer | KSCO-3111): 공식 평균 연봉 $38,600, 신입 초봉 $28,200, 수요 보통 | KSCO 3111 기준. 청년층 안정직 선호 높음, NCS 기반 블라인드 채용 경쟁 치열\n- [관광·서비스] 호텔리어·글로벌 호스피탈리티 매니저 (Hotel & Hospitality Manager | KSCO-4321): 공식 평균 연봉 $30,800, 신입 초봉 $23,800, 수요 보통 | KSCO 4321 기준. 방한 외래관광객 회복으로 특급호텔·카지노·리조트 채용 재개\n- [관광·서비스] MICE·국제회의 기획자 (MICE & Convention Planner | KSCO-2735): 공식 평균 연봉 $32,400, 신입 초봉 $24,500, 수요 보통 | KSCO 2735 기준. 서울·부산 국제 전시회 확대, 외국어 능통자 우대",
+    "metadata": {
+      "iso_code": "KOR",
+      "doc_type": "jobs_detail",
+      "country_kr": "대한민국",
+      "youth_age_range": "만 15~29세",
+      "country_en": "Korea",
+      "bundle": "extended",
+      "data_year": 2025,
+      "source": "통계청·고용노동부 / OECD·ILOSTAT (2025, 15~24세 고용률 23.3%·실업률 5.7% · 15~29세 평균월급 3,285천원(2025) · SDG시급 $19.30(2022) · 15~24세 월임금 $2,941 PPP(2025))"
+    }
+  },
+  {
+    "id": "AUT_country_macro",
+    "text": "[국가 거시 청년고용 요약] 오스트리아 (Austria, AUT) | OECD 회원국 (서유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 50.0% | 청년 실업률: 12.2% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $59,200 USD (한국 대비 1.65배) / PPP $64,900 USD (한국 대비 1.30배)\n- 출처 연도·기관: 2025년, Statistics Austria·Eurostat / OECD·ILOSTAT (2025, SDG시급 $21.10(2022) · 15~24세 월임금 $4,037 PPP(2025) · 30세미만 연 $52,195 PPP(2022))",
+    "metadata": {
+      "iso_code": "AUT",
+      "doc_type": "country_macro",
+      "country_kr": "오스트리아",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Austria",
+      "data_year": 2025,
+      "source": "Statistics Austria·Eurostat / OECD·ILOSTAT (2025, SDG시급 $21.10(2022) · 15~24세 월임금 $4,037 PPP(2025) · 30세미만 연 $52,195 PPP(2022))"
+    }
+  },
+  {
+    "id": "AUT_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 오스트리아 (Austria, AUT) | 청년 기준 연령: 만 15~24세 | 청년 고용률 50.0%, 실업률 12.2%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 3.7%, 명목 $83,900, PPP $92,000, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 10.4%, 명목 $77,800, PPP $85,300, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 25.3%, 명목 $67,900, PPP $74,500, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 9.3%, 명목 $71,700, PPP $78,600, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 15.0%, 명목 $58,000, PPP $63,600, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 3.9%, 명목 $66,300, PPP $72,700, 전망 높음\n- 교육·연구(ISCO-23): 비중 4.7%, 명목 $65,300, PPP $71,600, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 5.0%, 명목 $58,700, PPP $64,300, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 11.3%, 명목 $64,600, PPP $70,800, 전망 완만\n- 관광·서비스(ISCO-51): 비중 11.3%, 명목 $43,200, PPP $47,300, 전망 보통",
+    "metadata": {
+      "iso_code": "AUT",
+      "doc_type": "jobs_macro",
+      "country_kr": "오스트리아",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Austria",
+      "data_year": 2025,
+      "source": "Statistics Austria·Eurostat / OECD·ILOSTAT (2025, SDG시급 $21.10(2022) · 15~24세 월임금 $4,037 PPP(2025) · 30세미만 연 $52,195 PPP(2022))"
+    }
+  },
+  {
+    "id": "AUS_jobs_detail_core",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 호주 (Australia, AUS) - IT·소프트웨어 / 경영·금융·회계 / 엔지니어링·제조 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 63.6% (2025년, 호주 통계청 ABS / OECD·ILOSTAT (2025, SDG시급 $30.86(2025) · 15~24세 월임금 $2,080 PPP(2025)))\n- [IT·소프트웨어] 소프트웨어·클라우드 엔지니어 (Software & Cloud Engineer | ANZSCO-2512): 공식 평균 연봉 $92,000, 신입 초봉 $63,500, 수요 매우 높음 | 호주(ANZSCO) 기준 클라우드·백엔드·풀스택 개발 핵심 수요 직군. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷\n- [IT·소프트웨어] 데이터·AI 머신러닝 엔지니어 (Data & AI Machine Learning Engineer | ANZSCO-2521): 공식 평균 연봉 $95,900, 신입 초봉 $66,100, 수요 매우 높음 | 호주(ANZSCO) 기준 기업 AI 전환 및 데이터 플랫폼 구축 수요 급증. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷\n- [경영·금융·회계] 재무분석·투자 애널리스트 (Financial & Investment Analyst | ANZSCO-2413): 공식 평균 연봉 $85,500, 신입 초봉 $59,600, 수요 높음 | 호주(ANZSCO) 기준 기업 재무기획(FP&A)·투자분석·자산운용 핵심 직무. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷\n- [경영·금융·회계] 국제 회계·감사 스페셜리스트 (International Accountant & Auditor | ANZSCO-2411): 공식 평균 연봉 $80,400, 신입 초봉 $57,000, 수요 높음 | 호주(ANZSCO) 기준 IFRS·세무·내부통제 및 다국적 법인 결산 담당. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷\n- [엔지니어링·제조] 기계·친환경 에너지 엔지니어 (Mechanical & Clean Energy Engineer | ANZSCO-2144): 공식 평균 연봉 $76,500, 신입 초봉 $54,400, 수요 높음 | 호주(ANZSCO) 기준 신재생에너지·모빌리티·스마트 제조 설비 설계. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷\n- [엔지니어링·제조] 전기·전자·자동화 엔지니어 (Electrical & Automation Engineer | ANZSCO-2151): 공식 평균 연봉 $79,100, 신입 초봉 $55,700, 수요 높음 | 호주(ANZSCO) 기준 반도체·전력망·산업 자동화 제어 시스템 담당. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷",
+    "metadata": {
+      "iso_code": "AUS",
+      "doc_type": "jobs_detail",
+      "country_kr": "호주",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Australia",
+      "bundle": "core",
+      "data_year": 2025,
+      "source": "호주 통계청 ABS / OECD·ILOSTAT (2025, SDG시급 $30.86(2025) · 15~24세 월임금 $2,080 PPP(2025))"
+    }
+  },
+  {
+    "id": "BEL_country_macro",
+    "text": "[국가 거시 청년고용 요약] 벨기에 (Belgium, BEL) | OECD 회원국 (서유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 28.4% | 청년 실업률: 17.4% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $62,400 USD (한국 대비 1.74배) / PPP $66,800 USD (한국 대비 1.34배)\n- 출처 연도·기관: 2025년, Statbel·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $5,106 PPP(2025) · 30세미만 연 $48,925 PPP(2022))",
+    "metadata": {
+      "iso_code": "BEL",
+      "doc_type": "country_macro",
+      "country_kr": "벨기에",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Belgium",
+      "data_year": 2025,
+      "source": "Statbel·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $5,106 PPP(2025) · 30세미만 연 $48,925 PPP(2022))"
+    }
+  },
+  {
+    "id": "BEL_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 벨기에 (Belgium, BEL) | 청년 기준 연령: 만 15~24세 | 청년 고용률 28.4%, 실업률 17.4%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 3.0%, 명목 $92,000, PPP $98,500, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 9.4%, 명목 $83,800, PPP $89,700, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 13.6%, 명목 $69,000, PPP $73,800, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 10.8%, 명목 $76,800, PPP $82,200, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 19.6%, 명목 $59,400, PPP $63,600, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 7.6%, 명목 $70,800, PPP $75,800, 전망 높음\n- 교육·연구(ISCO-23): 비중 5.4%, 명목 $71,800, PPP $76,900, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 8.7%, 명목 $57,300, PPP $61,300, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 5.8%, 명목 $67,900, PPP $72,600, 전망 완만\n- 관광·서비스(ISCO-51): 비중 16.1%, 명목 $41,500, PPP $44,500, 전망 보통",
+    "metadata": {
+      "iso_code": "BEL",
+      "doc_type": "jobs_macro",
+      "country_kr": "벨기에",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Belgium",
+      "data_year": 2025,
+      "source": "Statbel·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $5,106 PPP(2025) · 30세미만 연 $48,925 PPP(2022))"
+    }
+  },
+  {
+    "id": "AUS_jobs_detail_extended",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 호주 (Australia, AUS) - 보건·의료 / 마케팅·영업 / 디자인·미디어 / 교육·연구 / 물류·무역 / 법률·행정 / 관광·서비스 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 63.6% (2025년, 호주 통계청 ABS / OECD·ILOSTAT (2025, SDG시급 $30.86(2025) · 15~24세 월임금 $2,080 PPP(2025)))\n- [보건·의료] 공인 간호사·임상 케어 전문가 (Registered Nurse & Clinical Specialist | ANZSCO-2221): 공식 평균 연봉 $70,000, 신입 초봉 $51,800, 수요 매우 높음 | 호주(ANZSCO) 기준 고령화 및 의료인력 부족으로 해외 면허 전환 채용 활발. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷\n- [보건·의료] 바이오·제약 연구개발 스페셜리스트 (Biopharma R&D Specialist | ANZSCO-2131): 공식 평균 연봉 $81,600, 신입 초봉 $57,000, 수요 높음 | 호주(ANZSCO) 기준 임상시험·신약개발·바이오 공정 품질관리(QA/QC). 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷\n- [마케팅·영업] 디지털·그로스 마케팅 매니저 (Digital & Growth Marketing Manager | ANZSCO-2431): 공식 평균 연봉 $66,100, 신입 초봉 $48,000, 수요 높음 | 호주(ANZSCO) 기준 데이터 기반 퍼포먼스 마케팅 및 글로벌 브랜드 확장. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷\n- [마케팅·영업] 글로벌 B2B 어카운트 매니저 (Global B2B Account Manager | ANZSCO-2433): 공식 평균 연봉 $72,600, 신입 초봉 $50,500, 수요 높음 | 호주(ANZSCO) 기준 SaaS·제조 솔루션 법인영업 및 파트너십 개발. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷\n- [디자인·미디어] UX·UI 프로덕트 디자이너 (UX/UI Product Designer | ANZSCO-2166): 공식 평균 연봉 $68,700, 신입 초봉 $49,200, 수요 높음 | 호주(ANZSCO) 기준 디지털 서비스 사용자 경험 설계 및 디자인 시스템 구축. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷\n- [디자인·미디어] 브랜드·디지털 콘텐츠 디자이너 (Brand & Digital Content Designer | ANZSCO-2163): 공식 평균 연봉 $59,600, 신입 초봉 $44,100, 수요 보통 | 호주(ANZSCO) 기준 글로벌 캠페인 비주얼·영상·인터랙티브 미디어 제작. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷\n- [교육·연구] 대학·연구소 R&D 연구원 (University & Institute Researcher | ANZSCO-2310): 공식 평균 연봉 $70,000, 신입 초봉 $50,500, 수요 보통 | 호주(ANZSCO) 기준 이공계·사회과학 국제 공동연구 및 박사후 연구직. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷\n- [교육·연구] 에듀테크·기업 교육(L&D) 전문가 (EdTech & Corporate L&D Specialist | ANZSCO-2359): 공식 평균 연봉 $62,200, 신입 초봉 $45,400, 수요 보통 | 호주(ANZSCO) 기준 디지털 학습 플랫폼 설계 및 글로벌 조직 역량 개발. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷\n- [물류·무역] 글로벌 공급망(SCM) 애널리스트 (Global Supply Chain Analyst | ANZSCO-3331): 공식 평균 연봉 $66,100, 신입 초봉 $48,000, 수요 높음 | 호주(ANZSCO) 기준 다국적 조달·재고 최적화 및 수출입 통관 관리. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷\n- [물류·무역] 국제 물류·물류센터 운영 매니저 (International Logistics Operations Manager | ANZSCO-1324): 공식 평균 연봉 $70,000, 신입 초봉 $49,200, 수요 높음 | 호주(ANZSCO) 기준 이커머스 풀필먼트 및 해상·항공 화물 운영 관리. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷\n- [법률·행정] 기업 규제·컴플라이언스 담당자 (Corporate Compliance & Risk Officer | ANZSCO-2619): 공식 평균 연봉 $79,100, 신입 초봉 $55,700, 수요 높음 | 호주(ANZSCO) 기준 개인정보보호·금융규제·ESG 공시 대응 전문 인력. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷\n- [법률·행정] 글로벌 인사(HRBP) 스페셜리스트 (Global HRBP Specialist | ANZSCO-2423): 공식 평균 연봉 $67,400, 신입 초봉 $48,000, 수요 보통 | 호주(ANZSCO) 기준 다국적 인재 채용·보상·노무 관리 및 조직문화 담당. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷\n- [관광·서비스] 호텔·호스피탈리티 운영 매니저 (Hotel & Hospitality Operations Manager | ANZSCO-1411): 공식 평균 연봉 $53,100, 신입 초봉 $38,900, 수요 보통 | 호주(ANZSCO) 기준 글로벌 체인 호텔·리조트 고객경험 및 수익 관리. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷\n- [관광·서비스] 국제 컨벤션·MICE 이벤트 플래너 (International MICE & Event Planner | ANZSCO-3332): 공식 평균 연봉 $55,700, 신입 초봉 $40,200, 수요 보통 | 호주(ANZSCO) 기준 글로벌 콘퍼런스·박람회 기획 및 다국어 운영. 부족직업군(Core Skills Occupation List) 연계 TSS/영주권 경로 뚜렷",
+    "metadata": {
+      "iso_code": "AUS",
+      "doc_type": "jobs_detail",
+      "country_kr": "호주",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Australia",
+      "bundle": "extended",
+      "data_year": 2025,
+      "source": "호주 통계청 ABS / OECD·ILOSTAT (2025, SDG시급 $30.86(2025) · 15~24세 월임금 $2,080 PPP(2025))"
+    }
+  },
+  {
+    "id": "CAN_country_macro",
+    "text": "[국가 거시 청년고용 요약] 캐나다 (Canada, CAN) | OECD 회원국 (북미)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 54.3% | 청년 실업률: 13.8% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $58,500 USD (한국 대비 1.63배) / PPP $63,900 USD (한국 대비 1.28배)\n- 출처 연도·기관: 2025년, Statistics Canada LFS / OECD·ILOSTAT (2025, SDG시급 $26.04(2025) · 15~24세 월임금 $2,113 PPP(2025))",
+    "metadata": {
+      "iso_code": "CAN",
+      "doc_type": "country_macro",
+      "country_kr": "캐나다",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Canada",
+      "data_year": 2025,
+      "source": "Statistics Canada LFS / OECD·ILOSTAT (2025, SDG시급 $26.04(2025) · 15~24세 월임금 $2,113 PPP(2025))"
+    }
+  },
+  {
+    "id": "CAN_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 캐나다 (Canada, CAN) | 청년 기준 연령: 만 15~24세 | 청년 고용률 54.3%, 실업률 13.8%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 2.8%, 명목 $85,000, PPP $92,800, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 6.7%, 명목 $79,100, PPP $86,400, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 15.1%, 명목 $66,100, PPP $72,200, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 10.7%, 명목 $71,200, PPP $77,800, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 20.4%, 명목 $54,000, PPP $59,000, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 3.6%, 명목 $65,700, PPP $71,800, 전망 높음\n- 교육·연구(ISCO-23): 비중 4.2%, 명목 $66,300, PPP $72,500, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 8.8%, 명목 $55,300, PPP $60,400, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 9.3%, 명목 $64,900, PPP $70,900, 전망 완만\n- 관광·서비스(ISCO-51): 비중 18.5%, 명목 $37,200, PPP $40,600, 전망 보통",
+    "metadata": {
+      "iso_code": "CAN",
+      "doc_type": "jobs_macro",
+      "country_kr": "캐나다",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Canada",
+      "data_year": 2025,
+      "source": "Statistics Canada LFS / OECD·ILOSTAT (2025, SDG시급 $26.04(2025) · 15~24세 월임금 $2,113 PPP(2025))"
+    }
+  },
+  {
+    "id": "CAN_jobs_detail_core",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 캐나다 (Canada, CAN) - IT·소프트웨어 / 경영·금융·회계 / 엔지니어링·제조 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 54.3% (2025년, Statistics Canada LFS / OECD·ILOSTAT (2025, SDG시급 $26.04(2025) · 15~24세 월임금 $2,113 PPP(2025)))\n- [IT·소프트웨어] 소프트웨어·클라우드 엔지니어 (Software & Cloud Engineer | NOC21-2512): 공식 평균 연봉 $83,100, 신입 초봉 $57,300, 수요 매우 높음 | 캐나다(NOC21) 기준 클라우드·백엔드·풀스택 개발 핵심 수요 직군. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발\n- [IT·소프트웨어] 데이터·AI 머신러닝 엔지니어 (Data & AI Machine Learning Engineer | NOC21-2521): 공식 평균 연봉 $86,600, 신입 초봉 $59,700, 수요 매우 높음 | 캐나다(NOC21) 기준 기업 AI 전환 및 데이터 플랫폼 구축 수요 급증. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발\n- [경영·금융·회계] 재무분석·투자 애널리스트 (Financial & Investment Analyst | NOC21-2413): 공식 평균 연봉 $77,200, 신입 초봉 $53,800, 수요 높음 | 캐나다(NOC21) 기준 기업 재무기획(FP&A)·투자분석·자산운용 핵심 직무. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발\n- [경영·금융·회계] 국제 회계·감사 스페셜리스트 (International Accountant & Auditor | NOC21-2411): 공식 평균 연봉 $72,500, 신입 초봉 $51,500, 수요 높음 | 캐나다(NOC21) 기준 IFRS·세무·내부통제 및 다국적 법인 결산 담당. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발\n- [엔지니어링·제조] 기계·친환경 에너지 엔지니어 (Mechanical & Clean Energy Engineer | NOC21-2144): 공식 평균 연봉 $69,000, 신입 초봉 $49,100, 수요 높음 | 캐나다(NOC21) 기준 신재생에너지·모빌리티·스마트 제조 설비 설계. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발\n- [엔지니어링·제조] 전기·전자·자동화 엔지니어 (Electrical & Automation Engineer | NOC21-2151): 공식 평균 연봉 $71,400, 신입 초봉 $50,300, 수요 높음 | 캐나다(NOC21) 기준 반도체·전력망·산업 자동화 제어 시스템 담당. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발",
+    "metadata": {
+      "iso_code": "CAN",
+      "doc_type": "jobs_detail",
+      "country_kr": "캐나다",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Canada",
+      "bundle": "core",
+      "data_year": 2025,
+      "source": "Statistics Canada LFS / OECD·ILOSTAT (2025, SDG시급 $26.04(2025) · 15~24세 월임금 $2,113 PPP(2025))"
+    }
+  },
+  {
+    "id": "CHE_country_macro",
+    "text": "[국가 거시 청년고용 요약] 스위스 (Switzerland, CHE) | OECD 회원국 (서유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 60.1% | 청년 실업률: 8.8% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $92,400 USD (한국 대비 2.58배) / PPP $76,900 USD (한국 대비 1.54배)\n- 출처 연도·기관: 2025년, FSO Switzerland·Eurostat / OECD·ILOSTAT (2025, SDG시급 $57.87(2025) · 15~24세 월임금 $2,496 PPP(2025) · 30세미만 연 $60,457 PPP(2022))",
+    "metadata": {
+      "iso_code": "CHE",
+      "doc_type": "country_macro",
+      "country_kr": "스위스",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Switzerland",
+      "data_year": 2025,
+      "source": "FSO Switzerland·Eurostat / OECD·ILOSTAT (2025, SDG시급 $57.87(2025) · 15~24세 월임금 $2,496 PPP(2025) · 30세미만 연 $60,457 PPP(2022))"
+    }
+  },
+  {
+    "id": "CHE_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 스위스 (Switzerland, CHE) | 청년 기준 연령: 만 15~24세 | 청년 고용률 60.1%, 실업률 8.8%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 4.7%, 명목 $125,400, PPP $104,400, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 5.2%, 명목 $114,000, PPP $94,900, 전망 매우 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 21.6%, 명목 $102,400, PPP $85,200, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 20.0%, 명목 $107,800, PPP $89,700, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 9.2%, 명목 $91,200, PPP $75,900, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 4.5%, 명목 $99,500, PPP $82,800, 전망 높음\n- 교육·연구(ISCO-23): 비중 2.9%, 명목 $97,300, PPP $81,000, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 7.0%, 명목 $89,200, PPP $74,300, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 14.7%, 명목 $99,400, PPP $82,700, 전망 완만\n- 관광·서비스(ISCO-51): 비중 10.3%, 명목 $70,800, PPP $58,900, 전망 보통",
+    "metadata": {
+      "iso_code": "CHE",
+      "doc_type": "jobs_macro",
+      "country_kr": "스위스",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Switzerland",
+      "data_year": 2025,
+      "source": "FSO Switzerland·Eurostat / OECD·ILOSTAT (2025, SDG시급 $57.87(2025) · 15~24세 월임금 $2,496 PPP(2025) · 30세미만 연 $60,457 PPP(2022))"
+    }
+  },
+  {
+    "id": "CAN_jobs_detail_extended",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 캐나다 (Canada, CAN) - 보건·의료 / 마케팅·영업 / 디자인·미디어 / 교육·연구 / 물류·무역 / 법률·행정 / 관광·서비스 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 54.3% (2025년, Statistics Canada LFS / OECD·ILOSTAT (2025, SDG시급 $26.04(2025) · 15~24세 월임금 $2,113 PPP(2025)))\n- [보건·의료] 공인 간호사·임상 케어 전문가 (Registered Nurse & Clinical Specialist | NOC21-2221): 공식 평균 연봉 $63,200, 신입 초봉 $46,800, 수요 매우 높음 | 캐나다(NOC21) 기준 고령화 및 의료인력 부족으로 해외 면허 전환 채용 활발. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발\n- [보건·의료] 바이오·제약 연구개발 스페셜리스트 (Biopharma R&D Specialist | NOC21-2131): 공식 평균 연봉 $73,700, 신입 초봉 $51,500, 수요 높음 | 캐나다(NOC21) 기준 임상시험·신약개발·바이오 공정 품질관리(QA/QC). Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발\n- [마케팅·영업] 디지털·그로스 마케팅 매니저 (Digital & Growth Marketing Manager | NOC21-2431): 공식 평균 연봉 $59,700, 신입 초봉 $43,300, 수요 높음 | 캐나다(NOC21) 기준 데이터 기반 퍼포먼스 마케팅 및 글로벌 브랜드 확장. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발\n- [마케팅·영업] 글로벌 B2B 어카운트 매니저 (Global B2B Account Manager | NOC21-2433): 공식 평균 연봉 $65,500, 신입 초봉 $45,600, 수요 높음 | 캐나다(NOC21) 기준 SaaS·제조 솔루션 법인영업 및 파트너십 개발. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발\n- [디자인·미디어] UX·UI 프로덕트 디자이너 (UX/UI Product Designer | NOC21-2166): 공식 평균 연봉 $62,000, 신입 초봉 $44,500, 수요 높음 | 캐나다(NOC21) 기준 디지털 서비스 사용자 경험 설계 및 디자인 시스템 구축. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발\n- [디자인·미디어] 브랜드·디지털 콘텐츠 디자이너 (Brand & Digital Content Designer | NOC21-2163): 공식 평균 연봉 $53,800, 신입 초봉 $39,800, 수요 보통 | 캐나다(NOC21) 기준 글로벌 캠페인 비주얼·영상·인터랙티브 미디어 제작. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발\n- [교육·연구] 대학·연구소 R&D 연구원 (University & Institute Researcher | NOC21-2310): 공식 평균 연봉 $63,200, 신입 초봉 $45,600, 수요 보통 | 캐나다(NOC21) 기준 이공계·사회과학 국제 공동연구 및 박사후 연구직. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발\n- [교육·연구] 에듀테크·기업 교육(L&D) 전문가 (EdTech & Corporate L&D Specialist | NOC21-2359): 공식 평균 연봉 $56,200, 신입 초봉 $41,000, 수요 보통 | 캐나다(NOC21) 기준 디지털 학습 플랫폼 설계 및 글로벌 조직 역량 개발. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발\n- [물류·무역] 글로벌 공급망(SCM) 애널리스트 (Global Supply Chain Analyst | NOC21-3331): 공식 평균 연봉 $59,700, 신입 초봉 $43,300, 수요 높음 | 캐나다(NOC21) 기준 다국적 조달·재고 최적화 및 수출입 통관 관리. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발\n- [물류·무역] 국제 물류·물류센터 운영 매니저 (International Logistics Operations Manager | NOC21-1324): 공식 평균 연봉 $63,200, 신입 초봉 $44,500, 수요 높음 | 캐나다(NOC21) 기준 이커머스 풀필먼트 및 해상·항공 화물 운영 관리. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발\n- [법률·행정] 기업 규제·컴플라이언스 담당자 (Corporate Compliance & Risk Officer | NOC21-2619): 공식 평균 연봉 $71,400, 신입 초봉 $50,300, 수요 높음 | 캐나다(NOC21) 기준 개인정보보호·금융규제·ESG 공시 대응 전문 인력. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발\n- [법률·행정] 글로벌 인사(HRBP) 스페셜리스트 (Global HRBP Specialist | NOC21-2423): 공식 평균 연봉 $60,800, 신입 초봉 $43,300, 수요 보통 | 캐나다(NOC21) 기준 다국적 인재 채용·보상·노무 관리 및 조직문화 담당. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발\n- [관광·서비스] 호텔·호스피탈리티 운영 매니저 (Hotel & Hospitality Operations Manager | NOC21-1411): 공식 평균 연봉 $48,000, 신입 초봉 $35,100, 수요 보통 | 캐나다(NOC21) 기준 글로벌 체인 호텔·리조트 고객경험 및 수익 관리. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발\n- [관광·서비스] 국제 컨벤션·MICE 이벤트 플래너 (International MICE & Event Planner | NOC21-3332): 공식 평균 연봉 $50,300, 신입 초봉 $36,300, 수요 보통 | 캐나다(NOC21) 기준 글로벌 콘퍼런스·박람회 기획 및 다국어 운영. Express Entry(STEM/헬스케어 우선 선발) 및 워킹홀리데이·PGWP 연계 활발",
+    "metadata": {
+      "iso_code": "CAN",
+      "doc_type": "jobs_detail",
+      "country_kr": "캐나다",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Canada",
+      "bundle": "extended",
+      "data_year": 2025,
+      "source": "Statistics Canada LFS / OECD·ILOSTAT (2025, SDG시급 $26.04(2025) · 15~24세 월임금 $2,113 PPP(2025))"
+    }
+  },
+  {
+    "id": "CHL_country_macro",
+    "text": "[국가 거시 청년고용 요약] 칠레 (Chile, CHL) | OECD 회원국 (중남미)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 23.0% | 청년 실업률: 22.0% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $18,400 USD (한국 대비 0.51배) / PPP $32,600 USD (한국 대비 0.65배)\n- 출처 연도·기관: 2025년, INE Chile / OECD·ILOSTAT (2025, SDG시급 $6.26(2024) · 15~24세 월임금 $1,150 PPP(2024))",
+    "metadata": {
+      "iso_code": "CHL",
+      "doc_type": "country_macro",
+      "country_kr": "칠레",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Chile",
+      "data_year": 2025,
+      "source": "INE Chile / OECD·ILOSTAT (2025, SDG시급 $6.26(2024) · 15~24세 월임금 $1,150 PPP(2024))"
+    }
+  },
+  {
+    "id": "CHL_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 칠레 (Chile, CHL) | 청년 기준 연령: 만 15~24세 | 청년 고용률 23.0%, 실업률 22.0%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 2.7%, 명목 $30,700, PPP $54,400, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 5.1%, 명목 $30,500, PPP $54,000, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 17.4%, 명목 $22,100, PPP $39,100, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 8.1%, 명목 $24,700, PPP $43,700, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 27.6%, 명목 $18,200, PPP $32,200, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 4.8%, 명목 $22,600, PPP $40,100, 전망 높음\n- 교육·연구(ISCO-23): 비중 2.5%, 명목 $24,100, PPP $42,700, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 11.9%, 명목 $16,200, PPP $28,700, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 5.2%, 명목 $20,500, PPP $36,300, 전망 완만\n- 관광·서비스(ISCO-51): 비중 14.9%, 명목 $11,600, PPP $20,500, 전망 보통",
+    "metadata": {
+      "iso_code": "CHL",
+      "doc_type": "jobs_macro",
+      "country_kr": "칠레",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Chile",
+      "data_year": 2025,
+      "source": "INE Chile / OECD·ILOSTAT (2025, SDG시급 $6.26(2024) · 15~24세 월임금 $1,150 PPP(2024))"
+    }
+  },
+  {
+    "id": "CHE_jobs_detail_core",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 스위스 (Switzerland, CHE) - IT·소프트웨어 / 경영·금융·회계 / 엔지니어링·제조 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 60.1% (2025년, FSO Switzerland·Eurostat / OECD·ILOSTAT (2025, SDG시급 $57.87(2025) · 15~24세 월임금 $2,496 PPP(2025) · 30세미만 연 $60,457 PPP(2022)))\n- [IT·소프트웨어] 소프트웨어·클라우드 엔지니어 (Software & Cloud Engineer | CH-ISCO-2512): 공식 평균 연봉 $131,200, 신입 초봉 $90,600, 수요 매우 높음 | 스위스(CH-ISCO) 기준 클라우드·백엔드·풀스택 개발 핵심 수요 직군. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중\n- [IT·소프트웨어] 데이터·AI 머신러닝 엔지니어 (Data & AI Machine Learning Engineer | CH-ISCO-2521): 공식 평균 연봉 $136,800, 신입 초봉 $94,200, 수요 매우 높음 | 스위스(CH-ISCO) 기준 기업 AI 전환 및 데이터 플랫폼 구축 수요 급증. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중\n- [경영·금융·회계] 재무분석·투자 애널리스트 (Financial & Investment Analyst | CH-ISCO-2413): 공식 평균 연봉 $122,000, 신입 초봉 $85,000, 수요 높음 | 스위스(CH-ISCO) 기준 기업 재무기획(FP&A)·투자분석·자산운용 핵심 직무. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중\n- [경영·금융·회계] 국제 회계·감사 스페셜리스트 (International Accountant & Auditor | CH-ISCO-2411): 공식 평균 연봉 $114,600, 신입 초봉 $81,300, 수요 높음 | 스위스(CH-ISCO) 기준 IFRS·세무·내부통제 및 다국적 법인 결산 담당. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중\n- [엔지니어링·제조] 기계·친환경 에너지 엔지니어 (Mechanical & Clean Energy Engineer | CH-ISCO-2144): 공식 평균 연봉 $109,000, 신입 초봉 $77,600, 수요 높음 | 스위스(CH-ISCO) 기준 신재생에너지·모빌리티·스마트 제조 설비 설계. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중\n- [엔지니어링·제조] 전기·전자·자동화 엔지니어 (Electrical & Automation Engineer | CH-ISCO-2151): 공식 평균 연봉 $112,700, 신입 초봉 $79,500, 수요 높음 | 스위스(CH-ISCO) 기준 반도체·전력망·산업 자동화 제어 시스템 담당. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중",
+    "metadata": {
+      "iso_code": "CHE",
+      "doc_type": "jobs_detail",
+      "country_kr": "스위스",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Switzerland",
+      "bundle": "core",
+      "data_year": 2025,
+      "source": "FSO Switzerland·Eurostat / OECD·ILOSTAT (2025, SDG시급 $57.87(2025) · 15~24세 월임금 $2,496 PPP(2025) · 30세미만 연 $60,457 PPP(2022))"
+    }
+  },
+  {
+    "id": "COL_country_macro",
+    "text": "[국가 거시 청년고용 요약] 콜롬비아 (Colombia, COL) | OECD 회원국 (중남미)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 36.2% | 청년 실업률: 17.5% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $10,200 USD (한국 대비 0.28배) / PPP $23,800 USD (한국 대비 0.48배)\n- 출처 연도·기관: 2025년, DANE GEIH / OECD·ILOSTAT (2025, SDG시급 $2.66(2025) · 15~24세 월임금 $845 PPP(2025))",
+    "metadata": {
+      "iso_code": "COL",
+      "doc_type": "country_macro",
+      "country_kr": "콜롬비아",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Colombia",
+      "data_year": 2025,
+      "source": "DANE GEIH / OECD·ILOSTAT (2025, SDG시급 $2.66(2025) · 15~24세 월임금 $845 PPP(2025))"
+    }
+  },
+  {
+    "id": "COL_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 콜롬비아 (Colombia, COL) | 청년 기준 연령: 만 15~24세 | 청년 고용률 36.2%, 실업률 17.5%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 2.3%, 명목 $17,100, PPP $40,000, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 6.6%, 명목 $17,100, PPP $40,000, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 12.9%, 명목 $13,900, PPP $32,500, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 6.0%, 명목 $16,300, PPP $38,000, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 24.8%, 명목 $11,500, PPP $26,900, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 2.8%, 명목 $15,100, PPP $35,200, 전망 높음\n- 교육·연구(ISCO-23): 비중 1.6%, 명목 $16,100, PPP $37,500, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 13.1%, 명목 $10,200, PPP $23,900, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 10.8%, 명목 $13,100, PPP $30,500, 전망 완만\n- 관광·서비스(ISCO-51): 비중 19.0%, 명목 $7,000, PPP $16,300, 전망 보통",
+    "metadata": {
+      "iso_code": "COL",
+      "doc_type": "jobs_macro",
+      "country_kr": "콜롬비아",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Colombia",
+      "data_year": 2025,
+      "source": "DANE GEIH / OECD·ILOSTAT (2025, SDG시급 $2.66(2025) · 15~24세 월임금 $845 PPP(2025))"
+    }
+  },
+  {
+    "id": "CHE_jobs_detail_extended",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 스위스 (Switzerland, CHE) - 보건·의료 / 마케팅·영업 / 디자인·미디어 / 교육·연구 / 물류·무역 / 법률·행정 / 관광·서비스 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 60.1% (2025년, FSO Switzerland·Eurostat / OECD·ILOSTAT (2025, SDG시급 $57.87(2025) · 15~24세 월임금 $2,496 PPP(2025) · 30세미만 연 $60,457 PPP(2022)))\n- [보건·의료] 공인 간호사·임상 케어 전문가 (Registered Nurse & Clinical Specialist | CH-ISCO-2221): 공식 평균 연봉 $99,800, 신입 초봉 $73,900, 수요 매우 높음 | 스위스(CH-ISCO) 기준 고령화 및 의료인력 부족으로 해외 면허 전환 채용 활발. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중\n- [보건·의료] 바이오·제약 연구개발 스페셜리스트 (Biopharma R&D Specialist | CH-ISCO-2131): 공식 평균 연봉 $116,400, 신입 초봉 $81,300, 수요 높음 | 스위스(CH-ISCO) 기준 임상시험·신약개발·바이오 공정 품질관리(QA/QC). 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중\n- [마케팅·영업] 디지털·그로스 마케팅 매니저 (Digital & Growth Marketing Manager | CH-ISCO-2431): 공식 평균 연봉 $94,200, 신입 초봉 $68,400, 수요 높음 | 스위스(CH-ISCO) 기준 데이터 기반 퍼포먼스 마케팅 및 글로벌 브랜드 확장. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중\n- [마케팅·영업] 글로벌 B2B 어카운트 매니저 (Global B2B Account Manager | CH-ISCO-2433): 공식 평균 연봉 $103,500, 신입 초봉 $72,100, 수요 높음 | 스위스(CH-ISCO) 기준 SaaS·제조 솔루션 법인영업 및 파트너십 개발. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중\n- [디자인·미디어] UX·UI 프로덕트 디자이너 (UX/UI Product Designer | CH-ISCO-2166): 공식 평균 연봉 $97,900, 신입 초봉 $70,200, 수요 높음 | 스위스(CH-ISCO) 기준 디지털 서비스 사용자 경험 설계 및 디자인 시스템 구축. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중\n- [디자인·미디어] 브랜드·디지털 콘텐츠 디자이너 (Brand & Digital Content Designer | CH-ISCO-2163): 공식 평균 연봉 $85,000, 신입 초봉 $62,800, 수요 보통 | 스위스(CH-ISCO) 기준 글로벌 캠페인 비주얼·영상·인터랙티브 미디어 제작. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중\n- [교육·연구] 대학·연구소 R&D 연구원 (University & Institute Researcher | CH-ISCO-2310): 공식 평균 연봉 $99,800, 신입 초봉 $72,100, 수요 보통 | 스위스(CH-ISCO) 기준 이공계·사회과학 국제 공동연구 및 박사후 연구직. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중\n- [교육·연구] 에듀테크·기업 교육(L&D) 전문가 (EdTech & Corporate L&D Specialist | CH-ISCO-2359): 공식 평균 연봉 $88,700, 신입 초봉 $64,700, 수요 보통 | 스위스(CH-ISCO) 기준 디지털 학습 플랫폼 설계 및 글로벌 조직 역량 개발. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중\n- [물류·무역] 글로벌 공급망(SCM) 애널리스트 (Global Supply Chain Analyst | CH-ISCO-3331): 공식 평균 연봉 $94,200, 신입 초봉 $68,400, 수요 높음 | 스위스(CH-ISCO) 기준 다국적 조달·재고 최적화 및 수출입 통관 관리. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중\n- [물류·무역] 국제 물류·물류센터 운영 매니저 (International Logistics Operations Manager | CH-ISCO-1324): 공식 평균 연봉 $99,800, 신입 초봉 $70,200, 수요 높음 | 스위스(CH-ISCO) 기준 이커머스 풀필먼트 및 해상·항공 화물 운영 관리. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중\n- [법률·행정] 기업 규제·컴플라이언스 담당자 (Corporate Compliance & Risk Officer | CH-ISCO-2619): 공식 평균 연봉 $112,700, 신입 초봉 $79,500, 수요 높음 | 스위스(CH-ISCO) 기준 개인정보보호·금융규제·ESG 공시 대응 전문 인력. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중\n- [법률·행정] 글로벌 인사(HRBP) 스페셜리스트 (Global HRBP Specialist | CH-ISCO-2423): 공식 평균 연봉 $96,100, 신입 초봉 $68,400, 수요 보통 | 스위스(CH-ISCO) 기준 다국적 인재 채용·보상·노무 관리 및 조직문화 담당. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중\n- [관광·서비스] 호텔·호스피탈리티 운영 매니저 (Hotel & Hospitality Operations Manager | CH-ISCO-1411): 공식 평균 연봉 $75,800, 신입 초봉 $55,400, 수요 보통 | 스위스(CH-ISCO) 기준 글로벌 체인 호텔·리조트 고객경험 및 수익 관리. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중\n- [관광·서비스] 국제 컨벤션·MICE 이벤트 플래너 (International MICE & Event Planner | CH-ISCO-3332): 공식 평균 연봉 $79,500, 신입 초봉 $57,300, 수요 보통 | 스위스(CH-ISCO) 기준 글로벌 콘퍼런스·박람회 기획 및 다국어 운영. 유럽 최고 수준 명목임금, 취리히·바젤 제약·금융·글로벌 테크 R&D 집중",
+    "metadata": {
+      "iso_code": "CHE",
+      "doc_type": "jobs_detail",
+      "country_kr": "스위스",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Switzerland",
+      "bundle": "extended",
+      "data_year": 2025,
+      "source": "FSO Switzerland·Eurostat / OECD·ILOSTAT (2025, SDG시급 $57.87(2025) · 15~24세 월임금 $2,496 PPP(2025) · 30세미만 연 $60,457 PPP(2022))"
+    }
+  },
+  {
+    "id": "CRI_country_macro",
+    "text": "[국가 거시 청년고용 요약] 코스타리카 (Costa Rica, CRI) | OECD 회원국 (중남미)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 28.7% | 청년 실업률: 20.1% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $17,600 USD (한국 대비 0.49배) / PPP $29,400 USD (한국 대비 0.59배)\n- 출처 연도·기관: 2025년, INEC ECE / OECD·ILOSTAT (2025, SDG시급 $6.32(2025) · 15~24세 월임금 $1,318 PPP(2025))",
+    "metadata": {
+      "iso_code": "CRI",
+      "doc_type": "country_macro",
+      "country_kr": "코스타리카",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Costa Rica",
+      "data_year": 2025,
+      "source": "INEC ECE / OECD·ILOSTAT (2025, SDG시급 $6.32(2025) · 15~24세 월임금 $1,318 PPP(2025))"
+    }
+  },
+  {
+    "id": "CRI_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 코스타리카 (Costa Rica, CRI) | 청년 기준 연령: 만 15~24세 | 청년 고용률 28.7%, 실업률 20.1%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 5.9%, 명목 $29,600, PPP $49,400, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 7.3%, 명목 $29,600, PPP $49,400, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 13.1%, 명목 $24,500, PPP $41,000, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 5.1%, 명목 $28,600, PPP $47,800, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 23.2%, 명목 $19,900, PPP $33,300, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 3.5%, 명목 $26,500, PPP $44,200, 전망 높음\n- 교육·연구(ISCO-23): 비중 1.3%, 명목 $28,900, PPP $48,300, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 13.8%, 명목 $16,700, PPP $27,900, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 18.6%, 명목 $22,500, PPP $37,500, 전망 완만\n- 관광·서비스(ISCO-51): 비중 8.2%, 명목 $11,500, PPP $19,300, 전망 보통",
+    "metadata": {
+      "iso_code": "CRI",
+      "doc_type": "jobs_macro",
+      "country_kr": "코스타리카",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Costa Rica",
+      "data_year": 2025,
+      "source": "INEC ECE / OECD·ILOSTAT (2025, SDG시급 $6.32(2025) · 15~24세 월임금 $1,318 PPP(2025))"
+    }
+  },
+  {
+    "id": "DEU_jobs_detail_core",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 독일 (Germany, DEU) - IT·소프트웨어 / 경영·금융·회계 / 엔지니어링·제조 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 50.8% (2025년, 독일 연방통계청 Destatis·Eurostat / OECD·ILOSTAT (2025, SDG시급 $26.24(2022) · 15~24세 월임금 $3,411 PPP(2022) · 30세미만 연 $47,697 PPP(2022)))\n- [IT·소프트웨어] 소프트웨어·클라우드 엔지니어 (Software & Cloud Engineer | KldB-4341): 공식 평균 연봉 $74,500, 신입 초봉 $54,200, 수요 매우 높음 | 독일 KldB 4341 기준. EU 블루카드(Blue Card) 연봉 기준 완화로 한국 IT 인력 진출 최적 직군\n- [IT·소프트웨어] 데이터·AI 머신러닝 엔지니어 (Data & AI Engineer | KldB-4315): 공식 평균 연봉 $78,200, 신입 초봉 $56,800, 수요 매우 높음 | KldB 4315 기준. 뮌헨·베를린 테크 허브 중심 영어로 근무 가능한 포지션 다수\n- [경영·금융·회계] 기업 재무 컨트롤러(Controlling) (Financial Controller | KldB-7211): 공식 평균 연봉 $69,800, 신입 초봉 $51,500, 수요 높음 | KldB 7211 기준. 프랑크푸르트 금융권·제조 대기업 핵심 직무, 독일어 B2+ 시 기회 대폭 확대\n- [경영·금융·회계] 회계·감사·세무 어소시에이트 (Audit & Tax Associate | KldB-7221): 공식 평균 연봉 $64,500, 신입 초봉 $48,600, 수요 높음 | KldB 7221 기준. Big4 독일 법인 및 한국계 유럽 법인 회계·IFRS 인력 수요 견조\n- [엔지니어링·제조] 자동차·기계 설계 엔지니어 (Automotive & Mechanical Engineer | KldB-2510): 공식 평균 연봉 $73,400, 신입 초봉 $54,500, 수요 매우 높음 | KldB 2510 기준. 독일 핵심 기간산업, 친환경 전동화·자율주행 전환 인력 부족 지속\n- [엔지니어링·제조] 산업 자동화·로보틱스 엔지니어 (Automation & Robotics Engineer | KldB-2631): 공식 평균 연봉 $75,600, 신입 초봉 $55,200, 수요 매우 높음 | KldB 2631 기준. 인더스트리 4.0·스마트팩토리 중견기업(Mittelstand) 채용 활발",
+    "metadata": {
+      "iso_code": "DEU",
+      "doc_type": "jobs_detail",
+      "country_kr": "독일",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Germany",
+      "bundle": "core",
+      "data_year": 2025,
+      "source": "독일 연방통계청 Destatis·Eurostat / OECD·ILOSTAT (2025, SDG시급 $26.24(2022) · 15~24세 월임금 $3,411 PPP(2022) · 30세미만 연 $47,697 PPP(2022))"
+    }
+  },
+  {
+    "id": "CZE_country_macro",
+    "text": "[국가 거시 청년고용 요약] 체코 (Czech Rep., CZE) | OECD 회원국 (동유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 24.9% | 청년 실업률: 10.4% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $23,800 USD (한국 대비 0.66배) / PPP $38,900 USD (한국 대비 0.78배)\n- 출처 연도·기관: 2025년, CZSO Czechia·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $3,098 PPP(2025) · 30세미만 연 $31,791 PPP(2022))",
+    "metadata": {
+      "iso_code": "CZE",
+      "doc_type": "country_macro",
+      "country_kr": "체코",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Czech Rep.",
+      "data_year": 2025,
+      "source": "CZSO Czechia·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $3,098 PPP(2025) · 30세미만 연 $31,791 PPP(2022))"
+    }
+  },
+  {
+    "id": "CZE_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 체코 (Czech Rep., CZE) | 청년 기준 연령: 만 15~24세 | 청년 고용률 24.9%, 실업률 10.4%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 4.7%, 명목 $33,800, PPP $55,200, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 7.1%, 명목 $30,800, PPP $50,300, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 27.2%, 명목 $27,000, PPP $44,200, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 7.6%, 명목 $28,800, PPP $47,100, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 13.3%, 명목 $23,400, PPP $38,300, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 5.3%, 명목 $26,700, PPP $43,600, 전망 높음\n- 교육·연구(ISCO-23): 비중 4.2%, 명목 $26,300, PPP $43,000, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 13.6%, 명목 $22,800, PPP $37,200, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 7.3%, 명목 $25,500, PPP $41,700, 전망 완만\n- 관광·서비스(ISCO-51): 비중 9.7%, 명목 $17,500, PPP $28,600, 전망 보통",
+    "metadata": {
+      "iso_code": "CZE",
+      "doc_type": "jobs_macro",
+      "country_kr": "체코",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Czech Rep.",
+      "data_year": 2025,
+      "source": "CZSO Czechia·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $3,098 PPP(2025) · 30세미만 연 $31,791 PPP(2022))"
+    }
+  },
+  {
+    "id": "DEU_jobs_detail_extended",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 독일 (Germany, DEU) - 보건·의료 / 마케팅·영업 / 디자인·미디어 / 교육·연구 / 물류·무역 / 법률·행정 / 관광·서비스 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 50.8% (2025년, 독일 연방통계청 Destatis·Eurostat / OECD·ILOSTAT (2025, SDG시급 $26.24(2022) · 15~24세 월임금 $3,411 PPP(2022) · 30세미만 연 $47,697 PPP(2022)))\n- [보건·의료] 전문 간호사(Pflegefachkraft) (Registered Nurse (Pflegefachkraft) | KldB-8130): 공식 평균 연봉 $48,500, 신입 초봉 $39,200, 수요 매우 높음 | KldB 8130 기준. 독일 만성 인력부족(Mangelberufe) 최우선 직군, 자격 인정 지원제도 완비\n- [보건·의료] 제약·바이오 공정 연구원 (Pharmaceutical & Biotech Researcher | KldB-4121): 공식 평균 연봉 $68,900, 신입 초봉 $50,400, 수요 높음 | KldB 4121 기준. 라인-마인·바이에른 제약 클러스터 중심 석·박사 채용 활발\n- [마케팅·영업] 디지털·퍼포먼스 마케팅 매니저 (Digital Marketing Manager | KldB-9211): 공식 평균 연봉 $56,400, 신입 초봉 $43,200, 수요 높음 | KldB 9211 기준. 베를린 스타트업·글로벌 이커머스 영어 포지션 비중 높음\n- [마케팅·영업] 유럽 B2B 기술영업(Key Account) (B2B Key Account Manager | KldB-6112): 공식 평균 연봉 $66,200, 신입 초봉 $47,800, 수요 높음 | KldB 6112 기준. 기계·화학·IT 솔루션 유럽 영업망 관리, 성과 인센티브 우수\n- [디자인·미디어] UX·UI 및 산업 프로덕트 디자이너 (UX/UI & Industrial Designer | KldB-2322): 공식 평균 연봉 $58,500, 신입 초봉 $44,500, 수요 높음 | KldB 2322 기준. 자동차 HMI·가전·SaaS 디자인 직무에서 한국 디자이너 평가 우수\n- [디자인·미디어] 미디어·브랜드 커뮤니케이션 디자이너 (Brand & Media Designer | KldB-9451): 공식 평균 연봉 $50,200, 신입 초봉 $38,800, 수요 보통 | KldB 9451 기준. 대도시 에이전시 및 글로벌 브랜드 인하우스 중심\n- [교육·연구] 대학·연구소(Fraunhofer 등) 연구원 (Academic & Institute Researcher | KldB-8430): 공식 평균 연봉 $61,800, 신입 초봉 $48,200, 수요 높음 | KldB 8430 기준. TVöD 공공 급여표 적용, 영어 연구 환경 및 박사과정 병행 용이\n- [교육·연구] 기업 직무교육·L&D 트레이너 (Corporate L&D Specialist | KldB-8451): 공식 평균 연봉 $54,800, 신입 초봉 $42,400, 수요 보통 | KldB 8451 기준. 아우스빌둥(이원화 직업교육) 연계 기업 교육 수요 안정적\n- [물류·무역] 유럽 공급망(SCM)·물류 플래너 (Supply Chain & Logistics Planner | KldB-5131): 공식 평균 연봉 $58,400, 신입 초봉 $44,600, 수요 높음 | KldB 5131 기준. 함부르크 항만·프랑크푸르트 항공물류 및 한국계 유럽 법인 채용 꾸준\n- [물류·무역] 글로벌 구매·조달 스페셜리스트 (Global Procurement Specialist | KldB-6111): 공식 평균 연봉 $62,100, 신입 초봉 $46,800, 수요 높음 | KldB 6111 기준. 제조업 글로벌 소싱 핵심 직무, SAP ERP 활용 능력 우대\n- [법률·행정] 기업 컴플라이언스·GDPR 담당자 (Corporate Compliance & Privacy Officer | KldB-7320): 공식 평균 연봉 $68,500, 신입 초봉 $49,800, 수요 높음 | KldB 7320 기준. EU AI Act·GDPR·공급망실사법 대응 인력 수요 증가\n- [법률·행정] 인사·총무(HR/Admin) 스페셜리스트 (HR & Administration Specialist | KldB-7140): 공식 평균 연봉 $54,200, 신입 초봉 $41,800, 수요 보통 | KldB 7140 기준. 독일 노동법 이해와 독일어 커뮤니케이션 역량 중요\n- [관광·서비스] 호텔·호스피탈리티 운영 매니저 (Hotel Operations Manager | KldB-6321): 공식 평균 연봉 $43,600, 신입 초봉 $34,500, 수요 높음 | KldB 6321 기준. 대도시 관광·전시회(Messe) 회복과 인력난으로 채용 문호 개방적\n- [관광·서비스] 국제 박람회·이벤트 코디네이터 (Trade Fair & Event Coordinator | KldB-6312): 공식 평균 연봉 $46,800, 신입 초봉 $36,200, 수요 보통 | KldB 6312 기준. 뮌헨·프랑크푸르트·하노버 대형 메쎄 중심 다국어 인재 선호",
+    "metadata": {
+      "iso_code": "DEU",
+      "doc_type": "jobs_detail",
+      "country_kr": "독일",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Germany",
+      "bundle": "extended",
+      "data_year": 2025,
+      "source": "독일 연방통계청 Destatis·Eurostat / OECD·ILOSTAT (2025, SDG시급 $26.24(2022) · 15~24세 월임금 $3,411 PPP(2022) · 30세미만 연 $47,697 PPP(2022))"
+    }
+  },
+  {
+    "id": "DEU_country_macro",
+    "text": "[국가 거시 청년고용 요약] 독일 (Germany, DEU) | OECD 회원국 (서유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 50.8% | 청년 실업률: 7.1% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $56,800 USD (한국 대비 1.59배) / PPP $62,500 USD (한국 대비 1.25배)\n- 출처 연도·기관: 2025년, 독일 연방통계청 Destatis·Eurostat / OECD·ILOSTAT (2025, SDG시급 $26.24(2022) · 15~24세 월임금 $3,411 PPP(2022) · 30세미만 연 $47,697 PPP(2022))",
+    "metadata": {
+      "iso_code": "DEU",
+      "doc_type": "country_macro",
+      "country_kr": "독일",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Germany",
+      "data_year": 2025,
+      "source": "독일 연방통계청 Destatis·Eurostat / OECD·ILOSTAT (2025, SDG시급 $26.24(2022) · 15~24세 월임금 $3,411 PPP(2022) · 30세미만 연 $47,697 PPP(2022))"
+    }
+  },
+  {
+    "id": "DEU_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 독일 (Germany, DEU) | 청년 기준 연령: 만 15~24세 | 청년 고용률 50.8%, 실업률 7.1%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 3.7%, 명목 $85,200, PPP $93,800, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 8.9%, 명목 $78,900, PPP $86,800, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 21.4%, 명목 $67,500, PPP $74,300, 전망 매우 높음\n- 보건·의료(ISCO-22/32): 비중 15.2%, 명목 $71,200, PPP $78,300, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 12.5%, 명목 $58,600, PPP $64,500, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 5.4%, 명목 $65,600, PPP $72,100, 전망 높음\n- 교육·연구(ISCO-23): 비중 6.2%, 명목 $66,500, PPP $73,200, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 7.4%, 명목 $55,800, PPP $61,400, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 10.2%, 명목 $64,200, PPP $70,700, 전망 완만\n- 관광·서비스(ISCO-51): 비중 9.1%, 명목 $43,500, PPP $47,900, 전망 보통",
+    "metadata": {
+      "iso_code": "DEU",
+      "doc_type": "jobs_macro",
+      "country_kr": "독일",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Germany",
+      "data_year": 2025,
+      "source": "독일 연방통계청 Destatis·Eurostat / OECD·ILOSTAT (2025, SDG시급 $26.24(2022) · 15~24세 월임금 $3,411 PPP(2022) · 30세미만 연 $47,697 PPP(2022))"
+    }
+  },
+  {
+    "id": "FRA_jobs_detail_core",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 프랑스 (France, FRA) - IT·소프트웨어 / 경영·금융·회계 / 엔지니어링·제조 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 32.6% (2025년, INSEE·Eurostat / OECD·ILOSTAT (2025, SDG시급 $18.64(2025) · 15~24세 월임금 $1,787 PPP(2025) · 30세미만 연 $37,067 PPP(2022)))\n- [IT·소프트웨어] 소프트웨어·클라우드 엔지니어 (Software & Cloud Engineer | ROME-2512): 공식 평균 연봉 $69,900, 신입 초봉 $48,200, 수요 매우 높음 | 프랑스(ROME) 기준 클라우드·백엔드·풀스택 개발 핵심 수요 직군. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점\n- [IT·소프트웨어] 데이터·AI 머신러닝 엔지니어 (Data & AI Machine Learning Engineer | ROME-2521): 공식 평균 연봉 $72,800, 신입 초봉 $50,200, 수요 매우 높음 | 프랑스(ROME) 기준 기업 AI 전환 및 데이터 플랫폼 구축 수요 급증. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점\n- [경영·금융·회계] 재무분석·투자 애널리스트 (Financial & Investment Analyst | ROME-2413): 공식 평균 연봉 $64,900, 신입 초봉 $45,300, 수요 높음 | 프랑스(ROME) 기준 기업 재무기획(FP&A)·투자분석·자산운용 핵심 직무. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점\n- [경영·금융·회계] 국제 회계·감사 스페셜리스트 (International Accountant & Auditor | ROME-2411): 공식 평균 연봉 $61,000, 신입 초봉 $43,300, 수요 높음 | 프랑스(ROME) 기준 IFRS·세무·내부통제 및 다국적 법인 결산 담당. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점\n- [엔지니어링·제조] 기계·친환경 에너지 엔지니어 (Mechanical & Clean Energy Engineer | ROME-2144): 공식 평균 연봉 $58,100, 신입 초봉 $41,300, 수요 높음 | 프랑스(ROME) 기준 신재생에너지·모빌리티·스마트 제조 설비 설계. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점\n- [엔지니어링·제조] 전기·전자·자동화 엔지니어 (Electrical & Automation Engineer | ROME-2151): 공식 평균 연봉 $60,000, 신입 초봉 $42,300, 수요 높음 | 프랑스(ROME) 기준 반도체·전력망·산업 자동화 제어 시스템 담당. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점",
+    "metadata": {
+      "iso_code": "FRA",
+      "doc_type": "jobs_detail",
+      "country_kr": "프랑스",
+      "youth_age_range": "만 15~24세",
+      "country_en": "France",
+      "bundle": "core",
+      "data_year": 2025,
+      "source": "INSEE·Eurostat / OECD·ILOSTAT (2025, SDG시급 $18.64(2025) · 15~24세 월임금 $1,787 PPP(2025) · 30세미만 연 $37,067 PPP(2022))"
+    }
+  },
+  {
+    "id": "DNK_country_macro",
+    "text": "[국가 거시 청년고용 요약] 덴마크 (Denmark, DNK) | OECD 회원국 (북유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 60.3% | 청년 실업률: 13.8% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $71,800 USD (한국 대비 2.01배) / PPP $67,900 USD (한국 대비 1.36배)\n- 출처 연도·기관: 2025년, Statistics Denmark·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,978 PPP(2025) · 30세미만 연 $45,724 PPP(2022))",
+    "metadata": {
+      "iso_code": "DNK",
+      "doc_type": "country_macro",
+      "country_kr": "덴마크",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Denmark",
+      "data_year": 2025,
+      "source": "Statistics Denmark·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,978 PPP(2025) · 30세미만 연 $45,724 PPP(2022))"
+    }
+  },
+  {
+    "id": "DNK_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 덴마크 (Denmark, DNK) | 청년 기준 연령: 만 15~24세 | 청년 고용률 60.3%, 실업률 13.8%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 2.6%, 명목 $103,700, PPP $98,100, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 4.5%, 명목 $94,600, PPP $89,400, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 9.2%, 명목 $86,400, PPP $81,700, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 19.3%, 명목 $89,600, PPP $84,700, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 35.7%, 명목 $71,700, PPP $67,800, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 5.5%, 명목 $83,100, PPP $78,600, 전망 높음\n- 교육·연구(ISCO-23): 비중 1.7%, 명목 $80,800, PPP $76,400, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 3.1%, 명목 $74,400, PPP $70,300, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 8.9%, 명목 $80,400, PPP $76,000, 전망 완만\n- 관광·서비스(ISCO-51): 비중 9.4%, 명목 $53,400, PPP $50,500, 전망 보통",
+    "metadata": {
+      "iso_code": "DNK",
+      "doc_type": "jobs_macro",
+      "country_kr": "덴마크",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Denmark",
+      "data_year": 2025,
+      "source": "Statistics Denmark·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,978 PPP(2025) · 30세미만 연 $45,724 PPP(2022))"
+    }
+  },
+  {
+    "id": "FRA_jobs_detail_extended",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 프랑스 (France, FRA) - 보건·의료 / 마케팅·영업 / 디자인·미디어 / 교육·연구 / 물류·무역 / 법률·행정 / 관광·서비스 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 32.6% (2025년, INSEE·Eurostat / OECD·ILOSTAT (2025, SDG시급 $18.64(2025) · 15~24세 월임금 $1,787 PPP(2025) · 30세미만 연 $37,067 PPP(2022)))\n- [보건·의료] 공인 간호사·임상 케어 전문가 (Registered Nurse & Clinical Specialist | ROME-2221): 공식 평균 연봉 $53,100, 신입 초봉 $39,400, 수요 매우 높음 | 프랑스(ROME) 기준 고령화 및 의료인력 부족으로 해외 면허 전환 채용 활발. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점\n- [보건·의료] 바이오·제약 연구개발 스페셜리스트 (Biopharma R&D Specialist | ROME-2131): 공식 평균 연봉 $62,000, 신입 초봉 $43,300, 수요 높음 | 프랑스(ROME) 기준 임상시험·신약개발·바이오 공정 품질관리(QA/QC). Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점\n- [마케팅·영업] 디지털·그로스 마케팅 매니저 (Digital & Growth Marketing Manager | ROME-2431): 공식 평균 연봉 $50,200, 신입 초봉 $36,400, 수요 높음 | 프랑스(ROME) 기준 데이터 기반 퍼포먼스 마케팅 및 글로벌 브랜드 확장. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점\n- [마케팅·영업] 글로벌 B2B 어카운트 매니저 (Global B2B Account Manager | ROME-2433): 공식 평균 연봉 $55,100, 신입 초봉 $38,400, 수요 높음 | 프랑스(ROME) 기준 SaaS·제조 솔루션 법인영업 및 파트너십 개발. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점\n- [디자인·미디어] UX·UI 프로덕트 디자이너 (UX/UI Product Designer | ROME-2166): 공식 평균 연봉 $52,200, 신입 초봉 $37,400, 수요 높음 | 프랑스(ROME) 기준 디지털 서비스 사용자 경험 설계 및 디자인 시스템 구축. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점\n- [디자인·미디어] 브랜드·디지털 콘텐츠 디자이너 (Brand & Digital Content Designer | ROME-2163): 공식 평균 연봉 $45,300, 신입 초봉 $33,500, 수요 보통 | 프랑스(ROME) 기준 글로벌 캠페인 비주얼·영상·인터랙티브 미디어 제작. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점\n- [교육·연구] 대학·연구소 R&D 연구원 (University & Institute Researcher | ROME-2310): 공식 평균 연봉 $53,100, 신입 초봉 $38,400, 수요 보통 | 프랑스(ROME) 기준 이공계·사회과학 국제 공동연구 및 박사후 연구직. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점\n- [교육·연구] 에듀테크·기업 교육(L&D) 전문가 (EdTech & Corporate L&D Specialist | ROME-2359): 공식 평균 연봉 $47,200, 신입 초봉 $34,400, 수요 보통 | 프랑스(ROME) 기준 디지털 학습 플랫폼 설계 및 글로벌 조직 역량 개발. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점\n- [물류·무역] 글로벌 공급망(SCM) 애널리스트 (Global Supply Chain Analyst | ROME-3331): 공식 평균 연봉 $50,200, 신입 초봉 $36,400, 수요 높음 | 프랑스(ROME) 기준 다국적 조달·재고 최적화 및 수출입 통관 관리. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점\n- [물류·무역] 국제 물류·물류센터 운영 매니저 (International Logistics Operations Manager | ROME-1324): 공식 평균 연봉 $53,100, 신입 초봉 $37,400, 수요 높음 | 프랑스(ROME) 기준 이커머스 풀필먼트 및 해상·항공 화물 운영 관리. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점\n- [법률·행정] 기업 규제·컴플라이언스 담당자 (Corporate Compliance & Risk Officer | ROME-2619): 공식 평균 연봉 $60,000, 신입 초봉 $42,300, 수요 높음 | 프랑스(ROME) 기준 개인정보보호·금융규제·ESG 공시 대응 전문 인력. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점\n- [법률·행정] 글로벌 인사(HRBP) 스페셜리스트 (Global HRBP Specialist | ROME-2423): 공식 평균 연봉 $51,200, 신입 초봉 $36,400, 수요 보통 | 프랑스(ROME) 기준 다국적 인재 채용·보상·노무 관리 및 조직문화 담당. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점\n- [관광·서비스] 호텔·호스피탈리티 운영 매니저 (Hotel & Hospitality Operations Manager | ROME-1411): 공식 평균 연봉 $40,300, 신입 초봉 $29,500, 수요 보통 | 프랑스(ROME) 기준 글로벌 체인 호텔·리조트 고객경험 및 수익 관리. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점\n- [관광·서비스] 국제 컨벤션·MICE 이벤트 플래너 (International MICE & Event Planner | ROME-3332): 공식 평균 연봉 $42,300, 신입 초봉 $30,500, 수요 보통 | 프랑스(ROME) 기준 글로벌 콘퍼런스·박람회 기획 및 다국어 운영. Passeport Talent(고급인력 비자) 적용 가능, 파리 테크·럭셔리·항공우주 거점",
+    "metadata": {
+      "iso_code": "FRA",
+      "doc_type": "jobs_detail",
+      "country_kr": "프랑스",
+      "youth_age_range": "만 15~24세",
+      "country_en": "France",
+      "bundle": "extended",
+      "data_year": 2025,
+      "source": "INSEE·Eurostat / OECD·ILOSTAT (2025, SDG시급 $18.64(2025) · 15~24세 월임금 $1,787 PPP(2025) · 30세미만 연 $37,067 PPP(2022))"
+    }
+  },
+  {
+    "id": "ESP_country_macro",
+    "text": "[국가 거시 청년고용 요약] 스페인 (Spain, ESP) | OECD 회원국 (남유럽)\n- 청년 기준 연령(youth_age_range): 만 16~24세\n- 청년 고용률: 25.4% | 청년 실업률: 24.9% (조사 연령: 만 16~24세)\n- 평균 연봉: 명목 $36,900 USD (한국 대비 1.03배) / PPP $47,600 USD (한국 대비 0.95배)\n- 출처 연도·기관: 2025년, INE Spain·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,926 PPP(2025) · 30세미만 연 $36,872 PPP(2022))",
+    "metadata": {
+      "iso_code": "ESP",
+      "doc_type": "country_macro",
+      "country_kr": "스페인",
+      "youth_age_range": "만 16~24세",
+      "country_en": "Spain",
+      "data_year": 2025,
+      "source": "INE Spain·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,926 PPP(2025) · 30세미만 연 $36,872 PPP(2022))"
+    }
+  },
+  {
+    "id": "ESP_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 스페인 (Spain, ESP) | 청년 기준 연령: 만 16~24세 | 청년 고용률 25.4%, 실업률 24.9%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 4.6%, 명목 $52,700, PPP $68,000, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 4.3%, 명목 $48,600, PPP $62,700, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 13.6%, 명목 $42,100, PPP $54,300, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 11.9%, 명목 $44,400, PPP $57,300, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 31.1%, 명목 $36,900, PPP $47,600, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 10.9%, 명목 $41,000, PPP $52,900, 전망 높음\n- 교육·연구(ISCO-23): 비중 4.0%, 명목 $41,100, PPP $53,000, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 6.1%, 명목 $34,800, PPP $44,800, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 7.4%, 명목 $39,600, PPP $51,100, 전망 완만\n- 관광·서비스(ISCO-51): 비중 6.0%, 명목 $27,800, PPP $35,900, 전망 높음",
+    "metadata": {
+      "iso_code": "ESP",
+      "doc_type": "jobs_macro",
+      "country_kr": "스페인",
+      "youth_age_range": "만 16~24세",
+      "country_en": "Spain",
+      "data_year": 2025,
+      "source": "INE Spain·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,926 PPP(2025) · 30세미만 연 $36,872 PPP(2022))"
+    }
+  },
+  {
+    "id": "GBR_jobs_detail_core",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 영국(UK) (United Kingdom, GBR) - IT·소프트웨어 / 경영·금융·회계 / 엔지니어링·제조 세부 직무\n- 청년 기준 연령(youth_age_range): 만 16~24세 | 국가 청년 고용률: 46.2% (2025년, 영국 통계청 ONS LFS / OECD·ILOSTAT (2025, SDG시급 $28.53(2025) · 15~24세 월임금 $2,377 PPP(2025)))\n- [IT·소프트웨어] 소프트웨어·클라우드 엔지니어 (Software & Cloud Engineer | ONS-SOC-2512): 공식 평균 연봉 $78,700, 신입 초봉 $54,300, 수요 매우 높음 | 영국(ONS-SOC) 기준 클라우드·백엔드·풀스택 개발 핵심 수요 직군. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심\n- [IT·소프트웨어] 데이터·AI 머신러닝 엔지니어 (Data & AI Machine Learning Engineer | ONS-SOC-2521): 공식 평균 연봉 $82,000, 신입 초봉 $56,500, 수요 매우 높음 | 영국(ONS-SOC) 기준 기업 AI 전환 및 데이터 플랫폼 구축 수요 급증. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심\n- [경영·금융·회계] 재무분석·투자 애널리스트 (Financial & Investment Analyst | ONS-SOC-2413): 공식 평균 연봉 $73,100, 신입 초봉 $51,000, 수요 높음 | 영국(ONS-SOC) 기준 기업 재무기획(FP&A)·투자분석·자산운용 핵심 직무. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심\n- [경영·금융·회계] 국제 회계·감사 스페셜리스트 (International Accountant & Auditor | ONS-SOC-2411): 공식 평균 연봉 $68,700, 신입 초봉 $48,800, 수요 높음 | 영국(ONS-SOC) 기준 IFRS·세무·내부통제 및 다국적 법인 결산 담당. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심\n- [엔지니어링·제조] 기계·친환경 에너지 엔지니어 (Mechanical & Clean Energy Engineer | ONS-SOC-2144): 공식 평균 연봉 $65,400, 신입 초봉 $46,500, 수요 높음 | 영국(ONS-SOC) 기준 신재생에너지·모빌리티·스마트 제조 설비 설계. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심\n- [엔지니어링·제조] 전기·전자·자동화 엔지니어 (Electrical & Automation Engineer | ONS-SOC-2151): 공식 평균 연봉 $67,600, 신입 초봉 $47,600, 수요 높음 | 영국(ONS-SOC) 기준 반도체·전력망·산업 자동화 제어 시스템 담당. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심",
+    "metadata": {
+      "iso_code": "GBR",
+      "doc_type": "jobs_detail",
+      "country_kr": "영국",
+      "youth_age_range": "만 16~24세",
+      "country_en": "United Kingdom",
+      "bundle": "core",
+      "data_year": 2025,
+      "source": "영국 통계청 ONS LFS / OECD·ILOSTAT (2025, SDG시급 $28.53(2025) · 15~24세 월임금 $2,377 PPP(2025))"
+    }
+  },
+  {
+    "id": "EST_country_macro",
+    "text": "[국가 거시 청년고용 요약] 에스토니아 (Estonia, EST) | OECD 회원국 (북유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 34.2% | 청년 실업률: 20.7% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $24,600 USD (한국 대비 0.69배) / PPP $36,800 USD (한국 대비 0.74배)\n- 출처 연도·기관: 2025년, Statistics Estonia·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,645 PPP(2025) · 30세미만 연 $32,595 PPP(2022))",
+    "metadata": {
+      "iso_code": "EST",
+      "doc_type": "country_macro",
+      "country_kr": "에스토니아",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Estonia",
+      "data_year": 2025,
+      "source": "Statistics Estonia·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,645 PPP(2025) · 30세미만 연 $32,595 PPP(2022))"
+    }
+  },
+  {
+    "id": "EST_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 에스토니아 (Estonia, EST) | 청년 기준 연령: 만 15~24세 | 청년 고용률 34.2%, 실업률 20.7%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 6.4%, 명목 $36,500, PPP $54,600, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 6.2%, 명목 $32,700, PPP $48,900, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 20.1%, 명목 $28,300, PPP $42,300, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 11.0%, 명목 $30,900, PPP $46,200, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 11.5%, 명목 $23,700, PPP $35,400, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 7.3%, 명목 $28,600, PPP $42,800, 전망 높음\n- 교육·연구(ISCO-23): 비중 5.6%, 명목 $28,500, PPP $42,600, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 7.9%, 명목 $23,800, PPP $35,600, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 8.0%, 명목 $27,200, PPP $40,700, 전망 완만\n- 관광·서비스(ISCO-51): 비중 16.0%, 명목 $16,600, PPP $24,800, 전망 보통",
+    "metadata": {
+      "iso_code": "EST",
+      "doc_type": "jobs_macro",
+      "country_kr": "에스토니아",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Estonia",
+      "data_year": 2025,
+      "source": "Statistics Estonia·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,645 PPP(2025) · 30세미만 연 $32,595 PPP(2022))"
+    }
+  },
+  {
+    "id": "GBR_jobs_detail_extended",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 영국(UK) (United Kingdom, GBR) - 보건·의료 / 마케팅·영업 / 디자인·미디어 / 교육·연구 / 물류·무역 / 법률·행정 / 관광·서비스 세부 직무\n- 청년 기준 연령(youth_age_range): 만 16~24세 | 국가 청년 고용률: 46.2% (2025년, 영국 통계청 ONS LFS / OECD·ILOSTAT (2025, SDG시급 $28.53(2025) · 15~24세 월임금 $2,377 PPP(2025)))\n- [보건·의료] 공인 간호사·임상 케어 전문가 (Registered Nurse & Clinical Specialist | ONS-SOC-2221): 공식 평균 연봉 $59,800, 신입 초봉 $44,300, 수요 매우 높음 | 영국(ONS-SOC) 기준 고령화 및 의료인력 부족으로 해외 면허 전환 채용 활발. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심\n- [보건·의료] 바이오·제약 연구개발 스페셜리스트 (Biopharma R&D Specialist | ONS-SOC-2131): 공식 평균 연봉 $69,800, 신입 초봉 $48,800, 수요 높음 | 영국(ONS-SOC) 기준 임상시험·신약개발·바이오 공정 품질관리(QA/QC). Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심\n- [마케팅·영업] 디지털·그로스 마케팅 매니저 (Digital & Growth Marketing Manager | ONS-SOC-2431): 공식 평균 연봉 $56,500, 신입 초봉 $41,000, 수요 높음 | 영국(ONS-SOC) 기준 데이터 기반 퍼포먼스 마케팅 및 글로벌 브랜드 확장. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심\n- [마케팅·영업] 글로벌 B2B 어카운트 매니저 (Global B2B Account Manager | ONS-SOC-2433): 공식 평균 연봉 $62,000, 신입 초봉 $43,200, 수요 높음 | 영국(ONS-SOC) 기준 SaaS·제조 솔루션 법인영업 및 파트너십 개발. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심\n- [디자인·미디어] UX·UI 프로덕트 디자이너 (UX/UI Product Designer | ONS-SOC-2166): 공식 평균 연봉 $58,700, 신입 초봉 $42,100, 수요 높음 | 영국(ONS-SOC) 기준 디지털 서비스 사용자 경험 설계 및 디자인 시스템 구축. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심\n- [디자인·미디어] 브랜드·디지털 콘텐츠 디자이너 (Brand & Digital Content Designer | ONS-SOC-2163): 공식 평균 연봉 $51,000, 신입 초봉 $37,700, 수요 보통 | 영국(ONS-SOC) 기준 글로벌 캠페인 비주얼·영상·인터랙티브 미디어 제작. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심\n- [교육·연구] 대학·연구소 R&D 연구원 (University & Institute Researcher | ONS-SOC-2310): 공식 평균 연봉 $59,800, 신입 초봉 $43,200, 수요 보통 | 영국(ONS-SOC) 기준 이공계·사회과학 국제 공동연구 및 박사후 연구직. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심\n- [교육·연구] 에듀테크·기업 교육(L&D) 전문가 (EdTech & Corporate L&D Specialist | ONS-SOC-2359): 공식 평균 연봉 $53,200, 신입 초봉 $38,800, 수요 보통 | 영국(ONS-SOC) 기준 디지털 학습 플랫폼 설계 및 글로벌 조직 역량 개발. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심\n- [물류·무역] 글로벌 공급망(SCM) 애널리스트 (Global Supply Chain Analyst | ONS-SOC-3331): 공식 평균 연봉 $56,500, 신입 초봉 $41,000, 수요 높음 | 영국(ONS-SOC) 기준 다국적 조달·재고 최적화 및 수출입 통관 관리. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심\n- [물류·무역] 국제 물류·물류센터 운영 매니저 (International Logistics Operations Manager | ONS-SOC-1324): 공식 평균 연봉 $59,800, 신입 초봉 $42,100, 수요 높음 | 영국(ONS-SOC) 기준 이커머스 풀필먼트 및 해상·항공 화물 운영 관리. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심\n- [법률·행정] 기업 규제·컴플라이언스 담당자 (Corporate Compliance & Risk Officer | ONS-SOC-2619): 공식 평균 연봉 $67,600, 신입 초봉 $47,600, 수요 높음 | 영국(ONS-SOC) 기준 개인정보보호·금융규제·ESG 공시 대응 전문 인력. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심\n- [법률·행정] 글로벌 인사(HRBP) 스페셜리스트 (Global HRBP Specialist | ONS-SOC-2423): 공식 평균 연봉 $57,600, 신입 초봉 $41,000, 수요 보통 | 영국(ONS-SOC) 기준 다국적 인재 채용·보상·노무 관리 및 조직문화 담당. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심\n- [관광·서비스] 호텔·호스피탈리티 운영 매니저 (Hotel & Hospitality Operations Manager | ONS-SOC-1411): 공식 평균 연봉 $45,400, 신입 초봉 $33,200, 수요 보통 | 영국(ONS-SOC) 기준 글로벌 체인 호텔·리조트 고객경험 및 수익 관리. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심\n- [관광·서비스] 국제 컨벤션·MICE 이벤트 플래너 (International MICE & Event Planner | ONS-SOC-3332): 공식 평균 연봉 $47,600, 신입 초봉 $34,300, 수요 보통 | 영국(ONS-SOC) 기준 글로벌 콘퍼런스·박람회 기획 및 다국어 운영. Skilled Worker Visa 스폰서 가능, 런던 금융·테크 허브 중심",
+    "metadata": {
+      "iso_code": "GBR",
+      "doc_type": "jobs_detail",
+      "country_kr": "영국",
+      "youth_age_range": "만 16~24세",
+      "country_en": "United Kingdom",
+      "bundle": "extended",
+      "data_year": 2025,
+      "source": "영국 통계청 ONS LFS / OECD·ILOSTAT (2025, SDG시급 $28.53(2025) · 15~24세 월임금 $2,377 PPP(2025))"
+    }
+  },
+  {
+    "id": "FIN_country_macro",
+    "text": "[국가 거시 청년고용 요약] 핀란드 (Finland, FIN) | OECD 회원국 (북유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 42.2% | 청년 실업률: 21.8% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $54,900 USD (한국 대비 1.53배) / PPP $54,200 USD (한국 대비 1.09배)\n- 출처 연도·기관: 2025년, Statistics Finland·Eurostat / OECD·ILOSTAT (2025, SDG시급 $22.75(2022) · 15~24세 월임금 $4,341 PPP(2025) · 30세미만 연 $45,075 PPP(2022))",
+    "metadata": {
+      "iso_code": "FIN",
+      "doc_type": "country_macro",
+      "country_kr": "핀란드",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Finland",
+      "data_year": 2025,
+      "source": "Statistics Finland·Eurostat / OECD·ILOSTAT (2025, SDG시급 $22.75(2022) · 15~24세 월임금 $4,341 PPP(2025) · 30세미만 연 $45,075 PPP(2022))"
+    }
+  },
+  {
+    "id": "FIN_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 핀란드 (Finland, FIN) | 청년 기준 연령: 만 15~24세 | 청년 고용률 42.2%, 실업률 21.8%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 2.9%, 명목 $75,400, PPP $74,500, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 6.4%, 명목 $71,100, PPP $70,200, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 17.1%, 명목 $63,400, PPP $62,600, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 16.7%, 명목 $64,700, PPP $63,900, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 22.7%, 명목 $55,000, PPP $54,300, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 8.7%, 명목 $59,700, PPP $59,000, 전망 높음\n- 교육·연구(ISCO-23): 비중 2.1%, 명목 $58,600, PPP $57,800, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 9.8%, 명목 $53,300, PPP $52,600, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 6.2%, 명목 $58,300, PPP $57,500, 전망 완만\n- 관광·서비스(ISCO-51): 비중 7.4%, 명목 $42,800, PPP $42,200, 전망 보통",
+    "metadata": {
+      "iso_code": "FIN",
+      "doc_type": "jobs_macro",
+      "country_kr": "핀란드",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Finland",
+      "data_year": 2025,
+      "source": "Statistics Finland·Eurostat / OECD·ILOSTAT (2025, SDG시급 $22.75(2022) · 15~24세 월임금 $4,341 PPP(2025) · 30세미만 연 $45,075 PPP(2022))"
+    }
+  },
+  {
+    "id": "IRL_jobs_detail_core",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 아일랜드 (Ireland, IRL) - IT·소프트웨어 / 경영·금융·회계 / 엔지니어링·제조 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 46.4% (2025년, CSO Ireland·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,630 PPP(2025) · 30세미만 연 $40,709 PPP(2022)))\n- [IT·소프트웨어] 소프트웨어·클라우드 엔지니어 (Software & Cloud Engineer | CSO-SOC-2512): 공식 평균 연봉 $89,700, 신입 초봉 $61,900, 수요 매우 높음 | 아일랜드(CSO-SOC) 기준 클라우드·백엔드·풀스택 개발 핵심 수요 직군. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집\n- [IT·소프트웨어] 데이터·AI 머신러닝 엔지니어 (Data & AI Machine Learning Engineer | CSO-SOC-2521): 공식 평균 연봉 $93,500, 신입 초봉 $64,500, 수요 매우 높음 | 아일랜드(CSO-SOC) 기준 기업 AI 전환 및 데이터 플랫폼 구축 수요 급증. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집\n- [경영·금융·회계] 재무분석·투자 애널리스트 (Financial & Investment Analyst | CSO-SOC-2413): 공식 평균 연봉 $83,400, 신입 초봉 $58,100, 수요 높음 | 아일랜드(CSO-SOC) 기준 기업 재무기획(FP&A)·투자분석·자산운용 핵심 직무. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집\n- [경영·금융·회계] 국제 회계·감사 스페셜리스트 (International Accountant & Auditor | CSO-SOC-2411): 공식 평균 연봉 $78,400, 신입 초봉 $55,600, 수요 높음 | 아일랜드(CSO-SOC) 기준 IFRS·세무·내부통제 및 다국적 법인 결산 담당. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집\n- [엔지니어링·제조] 기계·친환경 에너지 엔지니어 (Mechanical & Clean Energy Engineer | CSO-SOC-2144): 공식 평균 연봉 $74,600, 신입 초봉 $53,100, 수요 높음 | 아일랜드(CSO-SOC) 기준 신재생에너지·모빌리티·스마트 제조 설비 설계. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집\n- [엔지니어링·제조] 전기·전자·자동화 엔지니어 (Electrical & Automation Engineer | CSO-SOC-2151): 공식 평균 연봉 $77,100, 신입 초봉 $54,400, 수요 높음 | 아일랜드(CSO-SOC) 기준 반도체·전력망·산업 자동화 제어 시스템 담당. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집",
+    "metadata": {
+      "iso_code": "IRL",
+      "doc_type": "jobs_detail",
+      "country_kr": "아일랜드",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Ireland",
+      "bundle": "core",
+      "data_year": 2025,
+      "source": "CSO Ireland·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,630 PPP(2025) · 30세미만 연 $40,709 PPP(2022))"
+    }
+  },
+  {
+    "id": "FRA_country_macro",
+    "text": "[국가 거시 청년고용 요약] 프랑스 (France, FRA) | OECD 회원국 (서유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 32.6% | 청년 실업률: 20.4% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $49,200 USD (한국 대비 1.37배) / PPP $56,400 USD (한국 대비 1.13배)\n- 출처 연도·기관: 2025년, INSEE·Eurostat / OECD·ILOSTAT (2025, SDG시급 $18.64(2025) · 15~24세 월임금 $1,787 PPP(2025) · 30세미만 연 $37,067 PPP(2022))",
+    "metadata": {
+      "iso_code": "FRA",
+      "doc_type": "country_macro",
+      "country_kr": "프랑스",
+      "youth_age_range": "만 15~24세",
+      "country_en": "France",
+      "data_year": 2025,
+      "source": "INSEE·Eurostat / OECD·ILOSTAT (2025, SDG시급 $18.64(2025) · 15~24세 월임금 $1,787 PPP(2025) · 30세미만 연 $37,067 PPP(2022))"
+    }
+  },
+  {
+    "id": "FRA_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 프랑스 (France, FRA) | 청년 기준 연령: 만 15~24세 | 청년 고용률 32.6%, 실업률 20.4%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 3.3%, 명목 $65,800, PPP $75,400, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 14.2%, 명목 $62,300, PPP $71,500, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 20.4%, 명목 $52,400, PPP $60,100, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 13.9%, 명목 $56,600, PPP $64,900, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 15.0%, 명목 $49,400, PPP $56,600, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 7.1%, 명목 $52,300, PPP $60,000, 전망 높음\n- 교육·연구(ISCO-23): 비중 2.1%, 명목 $51,100, PPP $58,600, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 6.5%, 명목 $45,500, PPP $52,200, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 7.1%, 명목 $50,200, PPP $57,500, 전망 완만\n- 관광·서비스(ISCO-51): 비중 10.5%, 명목 $39,400, PPP $45,200, 전망 보통",
+    "metadata": {
+      "iso_code": "FRA",
+      "doc_type": "jobs_macro",
+      "country_kr": "프랑스",
+      "youth_age_range": "만 15~24세",
+      "country_en": "France",
+      "data_year": 2025,
+      "source": "INSEE·Eurostat / OECD·ILOSTAT (2025, SDG시급 $18.64(2025) · 15~24세 월임금 $1,787 PPP(2025) · 30세미만 연 $37,067 PPP(2022))"
+    }
+  },
+  {
+    "id": "IRL_jobs_detail_extended",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 아일랜드 (Ireland, IRL) - 보건·의료 / 마케팅·영업 / 디자인·미디어 / 교육·연구 / 물류·무역 / 법률·행정 / 관광·서비스 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 46.4% (2025년, CSO Ireland·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,630 PPP(2025) · 30세미만 연 $40,709 PPP(2022)))\n- [보건·의료] 공인 간호사·임상 케어 전문가 (Registered Nurse & Clinical Specialist | CSO-SOC-2221): 공식 평균 연봉 $68,300, 신입 초봉 $50,600, 수요 매우 높음 | 아일랜드(CSO-SOC) 기준 고령화 및 의료인력 부족으로 해외 면허 전환 채용 활발. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집\n- [보건·의료] 바이오·제약 연구개발 스페셜리스트 (Biopharma R&D Specialist | CSO-SOC-2131): 공식 평균 연봉 $79,600, 신입 초봉 $55,600, 수요 높음 | 아일랜드(CSO-SOC) 기준 임상시험·신약개발·바이오 공정 품질관리(QA/QC). Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집\n- [마케팅·영업] 디지털·그로스 마케팅 매니저 (Digital & Growth Marketing Manager | CSO-SOC-2431): 공식 평균 연봉 $64,500, 신입 초봉 $46,800, 수요 높음 | 아일랜드(CSO-SOC) 기준 데이터 기반 퍼포먼스 마케팅 및 글로벌 브랜드 확장. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집\n- [마케팅·영업] 글로벌 B2B 어카운트 매니저 (Global B2B Account Manager | CSO-SOC-2433): 공식 평균 연봉 $70,800, 신입 초봉 $49,300, 수요 높음 | 아일랜드(CSO-SOC) 기준 SaaS·제조 솔루션 법인영업 및 파트너십 개발. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집\n- [디자인·미디어] UX·UI 프로덕트 디자이너 (UX/UI Product Designer | CSO-SOC-2166): 공식 평균 연봉 $67,000, 신입 초봉 $48,000, 수요 높음 | 아일랜드(CSO-SOC) 기준 디지털 서비스 사용자 경험 설계 및 디자인 시스템 구축. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집\n- [디자인·미디어] 브랜드·디지털 콘텐츠 디자이너 (Brand & Digital Content Designer | CSO-SOC-2163): 공식 평균 연봉 $58,100, 신입 초봉 $43,000, 수요 보통 | 아일랜드(CSO-SOC) 기준 글로벌 캠페인 비주얼·영상·인터랙티브 미디어 제작. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집\n- [교육·연구] 대학·연구소 R&D 연구원 (University & Institute Researcher | CSO-SOC-2310): 공식 평균 연봉 $68,300, 신입 초봉 $49,300, 수요 보통 | 아일랜드(CSO-SOC) 기준 이공계·사회과학 국제 공동연구 및 박사후 연구직. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집\n- [교육·연구] 에듀테크·기업 교육(L&D) 전문가 (EdTech & Corporate L&D Specialist | CSO-SOC-2359): 공식 평균 연봉 $60,700, 신입 초봉 $44,200, 수요 보통 | 아일랜드(CSO-SOC) 기준 디지털 학습 플랫폼 설계 및 글로벌 조직 역량 개발. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집\n- [물류·무역] 글로벌 공급망(SCM) 애널리스트 (Global Supply Chain Analyst | CSO-SOC-3331): 공식 평균 연봉 $64,500, 신입 초봉 $46,800, 수요 높음 | 아일랜드(CSO-SOC) 기준 다국적 조달·재고 최적화 및 수출입 통관 관리. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집\n- [물류·무역] 국제 물류·물류센터 운영 매니저 (International Logistics Operations Manager | CSO-SOC-1324): 공식 평균 연봉 $68,300, 신입 초봉 $48,000, 수요 높음 | 아일랜드(CSO-SOC) 기준 이커머스 풀필먼트 및 해상·항공 화물 운영 관리. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집\n- [법률·행정] 기업 규제·컴플라이언스 담당자 (Corporate Compliance & Risk Officer | CSO-SOC-2619): 공식 평균 연봉 $77,100, 신입 초봉 $54,400, 수요 높음 | 아일랜드(CSO-SOC) 기준 개인정보보호·금융규제·ESG 공시 대응 전문 인력. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집\n- [법률·행정] 글로벌 인사(HRBP) 스페셜리스트 (Global HRBP Specialist | CSO-SOC-2423): 공식 평균 연봉 $65,700, 신입 초봉 $46,800, 수요 보통 | 아일랜드(CSO-SOC) 기준 다국적 인재 채용·보상·노무 관리 및 조직문화 담당. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집\n- [관광·서비스] 호텔·호스피탈리티 운영 매니저 (Hotel & Hospitality Operations Manager | CSO-SOC-1411): 공식 평균 연봉 $51,800, 신입 초봉 $37,900, 수요 보통 | 아일랜드(CSO-SOC) 기준 글로벌 체인 호텔·리조트 고객경험 및 수익 관리. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집\n- [관광·서비스] 국제 컨벤션·MICE 이벤트 플래너 (International MICE & Event Planner | CSO-SOC-3332): 공식 평균 연봉 $54,400, 신입 초봉 $39,200, 수요 보통 | 아일랜드(CSO-SOC) 기준 글로벌 콘퍼런스·박람회 기획 및 다국어 운영. Critical Skills Employment Permit 우대, 더블린 글로벌 빅테크·제약 유럽 본부 밀집",
+    "metadata": {
+      "iso_code": "IRL",
+      "doc_type": "jobs_detail",
+      "country_kr": "아일랜드",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Ireland",
+      "bundle": "extended",
+      "data_year": 2025,
+      "source": "CSO Ireland·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,630 PPP(2025) · 30세미만 연 $40,709 PPP(2022))"
+    }
+  },
+  {
+    "id": "GBR_country_macro",
+    "text": "[국가 거시 청년고용 요약] 영국(UK) (United Kingdom, GBR) | OECD 회원국 (서유럽)\n- 청년 기준 연령(youth_age_range): 만 16~24세\n- 청년 고용률: 46.2% | 청년 실업률: 15.2% (조사 연령: 만 16~24세)\n- 평균 연봉: 명목 $55,400 USD (한국 대비 1.55배) / PPP $56,800 USD (한국 대비 1.14배)\n- 출처 연도·기관: 2025년, 영국 통계청 ONS LFS / OECD·ILOSTAT (2025, SDG시급 $28.53(2025) · 15~24세 월임금 $2,377 PPP(2025))",
+    "metadata": {
+      "iso_code": "GBR",
+      "doc_type": "country_macro",
+      "country_kr": "영국",
+      "youth_age_range": "만 16~24세",
+      "country_en": "United Kingdom",
+      "data_year": 2025,
+      "source": "영국 통계청 ONS LFS / OECD·ILOSTAT (2025, SDG시급 $28.53(2025) · 15~24세 월임금 $2,377 PPP(2025))"
+    }
+  },
+  {
+    "id": "GBR_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 영국(UK) (United Kingdom, GBR) | 청년 기준 연령: 만 16~24세 | 청년 고용률 46.2%, 실업률 15.2%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 3.6%, 명목 $75,100, PPP $77,000, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 12.6%, 명목 $69,100, PPP $70,800, 전망 매우 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 11.3%, 명목 $58,800, PPP $60,200, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 14.9%, 명목 $63,700, PPP $65,300, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 18.0%, 명목 $50,500, PPP $51,800, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 8.2%, 명목 $58,600, PPP $60,100, 전망 높음\n- 교육·연구(ISCO-23): 비중 4.6%, 명목 $58,300, PPP $59,800, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 4.7%, 명목 $48,900, PPP $50,100, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 15.4%, 명목 $55,800, PPP $57,200, 전망 완만\n- 관광·서비스(ISCO-51): 비중 6.7%, 명목 $36,600, PPP $37,600, 전망 보통",
+    "metadata": {
+      "iso_code": "GBR",
+      "doc_type": "jobs_macro",
+      "country_kr": "영국",
+      "youth_age_range": "만 16~24세",
+      "country_en": "United Kingdom",
+      "data_year": 2025,
+      "source": "영국 통계청 ONS LFS / OECD·ILOSTAT (2025, SDG시급 $28.53(2025) · 15~24세 월임금 $2,377 PPP(2025))"
+    }
+  },
+  {
+    "id": "JPN_jobs_detail_core",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 일본 (Japan, JPN) - IT·소프트웨어 / 경영·금융·회계 / 엔지니어링·제조 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 49.6% (2025년, 일본 총무성 e-Stat·후생노동성 / OECD·ILOSTAT (2025, SDG시급 $17.60(2025) · 15~24세 월임금 $1,590 PPP(2025)))\n- [IT·소프트웨어] 시스템·웹 애플리케이션 엔지니어(SE) (Systems & Web Application Engineer | JSOC-104): 공식 평균 연봉 $44,800, 신입 초봉 $30,500, 수요 매우 높음 | 일본표준직업분류(JSOC) 104 기준. 극심한 IT 인력난으로 한국 신졸·경력자 채용 가장 활발, 기술·인문지식·국제업무 비자 발급 원활\n- [IT·소프트웨어] 클라우드·AI 데이터 엔지니어 (Cloud & AI Data Engineer | JSOC-103): 공식 평균 연봉 $51,200, 신입 초봉 $34,200, 수요 매우 높음 | JSOC 103 기준. 일본 기업 DX 가속으로 도쿄 외자계·메가벤처 중심 연봉 상승세 뚜렷\n- [경영·금융·회계] 기업 재무·경리 스페셜리스트 (Corporate Finance & Accounting Specialist | JSOC-263): 공식 평균 연봉 $42,500, 신입 초봉 $28,800, 수요 높음 | JSOC 263 기준. 도쿄 금융권 및 글로벌 일본 대기업 신졸 종합직 채용 안정적\n- [경영·금융·회계] 경영컨설팅·전략 애널리스트 (Management Consulting Analyst | JSOC-261): 공식 평균 연봉 $54,800, 신입 초봉 $36,500, 수요 높음 | JSOC 261 기준. DX 컨설팅 수요 급증, JLPT N1 + 영어 가능 시 외자계 컨설팅 펌 진입 유리\n- [엔지니어링·제조] 반도체·정밀기계 설계 엔지니어 (Semiconductor & Precision Machinery Engineer | JSOC-082): 공식 평균 연봉 $46,200, 신입 초봉 $31,800, 수요 매우 높음 | JSOC 082 기준. 구마모토·홋카이도 반도체 투자 및 로보틱스·소부장 기업 채용 강세\n- [엔지니어링·제조] 전기·자동차 전장 엔지니어 (Electrical & Automotive Systems Engineer | JSOC-083): 공식 평균 연봉 $45,400, 신입 초봉 $31,200, 수요 높음 | JSOC 083 기준. 완성차·전장부품사 소프트웨어 정의 차량(SDV) 전환 인력 수요 확대",
+    "metadata": {
+      "iso_code": "JPN",
+      "doc_type": "jobs_detail",
+      "country_kr": "일본",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Japan",
+      "bundle": "core",
+      "data_year": 2025,
+      "source": "일본 총무성 e-Stat·후생노동성 / OECD·ILOSTAT (2025, SDG시급 $17.60(2025) · 15~24세 월임금 $1,590 PPP(2025))"
+    }
+  },
+  {
+    "id": "GRC_country_macro",
+    "text": "[국가 거시 청년고용 요약] 그리스 (Greece, GRC) | OECD 회원국 (남유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 19.7% | 청년 실업률: 19.0% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $21,400 USD (한국 대비 0.60배) / PPP $31,900 USD (한국 대비 0.64배)\n- 출처 연도·기관: 2025년, ELSTAT·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,592 PPP(2025) · 30세미만 연 $28,861 PPP(2022))",
+    "metadata": {
+      "iso_code": "GRC",
+      "doc_type": "country_macro",
+      "country_kr": "그리스",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Greece",
+      "data_year": 2025,
+      "source": "ELSTAT·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,592 PPP(2025) · 30세미만 연 $28,861 PPP(2022))"
+    }
+  },
+  {
+    "id": "GRC_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 그리스 (Greece, GRC) | 청년 기준 연령: 만 15~24세 | 청년 고용률 19.7%, 실업률 19.0%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 1.6%, 명목 $28,400, PPP $42,300, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 3.1%, 명목 $25,500, PPP $38,000, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 12.1%, 명목 $23,700, PPP $35,300, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 5.3%, 명목 $24,200, PPP $36,000, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 23.2%, 명목 $21,900, PPP $32,600, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 4.2%, 명목 $22,200, PPP $33,100, 전망 높음\n- 교육·연구(ISCO-23): 비중 4.1%, 명목 $22,000, PPP $32,800, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 8.3%, 명목 $20,200, PPP $30,200, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 11.4%, 명목 $23,000, PPP $34,300, 전망 완만\n- 관광·서비스(ISCO-51): 비중 26.7%, 명목 $17,800, PPP $26,500, 전망 높음",
+    "metadata": {
+      "iso_code": "GRC",
+      "doc_type": "jobs_macro",
+      "country_kr": "그리스",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Greece",
+      "data_year": 2025,
+      "source": "ELSTAT·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,592 PPP(2025) · 30세미만 연 $28,861 PPP(2022))"
+    }
+  },
+  {
+    "id": "JPN_jobs_detail_extended",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 일본 (Japan, JPN) - 보건·의료 / 마케팅·영업 / 디자인·미디어 / 교육·연구 / 물류·무역 / 법률·행정 / 관광·서비스 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 49.6% (2025년, 일본 총무성 e-Stat·후생노동성 / OECD·ILOSTAT (2025, SDG시급 $17.60(2025) · 15~24세 월임금 $1,590 PPP(2025)))\n- [보건·의료] 임상간호사·개호복지 전문가 (Clinical Nurse & Care Specialist | JSOC-133): 공식 평균 연봉 $36,200, 신입 초봉 $27,500, 수요 매우 높음 | JSOC 133 기준. 초고령사회 진입으로 의료·헬스케어 전 분야 만성 구인난 지속\n- [보건·의료] 제약·임상시험(CRA) 스페셜리스트 (Clinical Research Associate (CRA) | JSOC-052): 공식 평균 연봉 $44,600, 신입 초봉 $31,000, 수요 높음 | JSOC 052 기준. 글로벌 제약사 일본 법인 중심 신약 임상 인력 수요 꾸준\n- [마케팅·영업] 글로벌 B2B 법인영업(해외영업) (Global B2B Corporate Sales | JSOC-321): 공식 평균 연봉 $40,800, 신입 초봉 $28,200, 수요 높음 | JSOC 321 기준. 한·일·영 다국어 강점을 살린 무역상사·IT 솔루션 영업 채용 활발\n- [마케팅·영업] 디지털·SNS 크로스보더 마케터 (Cross-Border Digital Marketer | JSOC-262): 공식 평균 연봉 $39,200, 신입 초봉 $27,600, 수요 높음 | JSOC 262 기준. K-뷰티·콘텐츠·이커머스 일본 진출 기업 중심 한국인 마케터 수요 높음\n- [디자인·미디어] UI·UX 및 게임·웹 디자이너 (UI/UX & Game Designer | JSOC-224): 공식 평균 연봉 $40,500, 신입 초봉 $27,800, 수요 높음 | JSOC 224 기준. 일본 게임·엔터·SaaS 기업 중심 한국 디자이너 선호도 높음\n- [디자인·미디어] 캐릭터·영상 3D 크리에이터 (3D & Visual Content Creator | JSOC-222): 공식 평균 연봉 $35,800, 신입 초봉 $25,400, 수요 보통 | JSOC 222 기준. 애니메이션·게임·버추얼 IP 산업 성장으로 포트폴리오 기반 채용 활발\n- [교육·연구] 대학·기업 R&D 연구원 (University & Corporate R&D Researcher | JSOC-161): 공식 평균 연봉 $46,800, 신입 초봉 $32,500, 수요 보통 | JSOC 161 기준. 이공계 석·박사 우대, 고도인재 포인트 비자 취득에 유리\n- [교육·연구] 외국어·에듀테크 교육 기획자 (Language & EdTech Curriculum Planner | JSOC-169): 공식 평균 연봉 $34,200, 신입 초봉 $24,800, 수요 보통 | JSOC 169 기준. 한국어·영어 교육 및 온라인 학습 플랫폼 수요 유지\n- [물류·무역] 종합상사·무역 실무 담당자 (Trading House & Export-Import Coordinator | JSOC-273): 공식 평균 연봉 $43,200, 신입 초봉 $29,400, 수요 높음 | JSOC 273 기준. 한·일 교역 및 아세안 거점 물류 실무 인재 수요 꾸준\n- [물류·무역] 물류·공급망(SCM) 코디네이터 (Logistics & SCM Coordinator | JSOC-274): 공식 평균 연봉 $38,400, 신입 초봉 $26,800, 수요 높음 | JSOC 274 기준. 물류 2024년 문제 대응 위한 효율화·자동화 기획 직무 수요 확대\n- [법률·행정] 기업 법무·인사(HR) 담당자 (Corporate Legal & HR Specialist | JSOC-251): 공식 평균 연봉 $42,200, 신입 초봉 $28,600, 수요 보통 | JSOC 251 기준. 외국인 채용 확대 기업 중심으로 글로벌 HRBP 직무 수요 증가\n- [법률·행정] 일반 경영지원·어드민 (Business Administration Specialist | JSOC-252): 공식 평균 연봉 $34,800, 신입 초봉 $25,200, 수요 보통 | JSOC 252 기준. 대기업 사무직 안정성 높으나 JLPT N1 비즈니스 일본어 필수\n- [관광·서비스] 특급호텔·리조트 프런트/매니저 (Luxury Hotel Front & Operations Manager | JSOC-361): 공식 평균 연봉 $31,200, 신입 초봉 $23,800, 수요 매우 높음 | JSOC 361 기준. 방일 외국인 관광객 사상 최대치 경신으로 다국어 호텔리어 구인 급증\n- [관광·서비스] 인바운드 여행·항공 지상직 (Inbound Travel & Aviation Ground Staff | JSOC-362): 공식 평균 연봉 $30,400, 신입 초봉 $23,200, 수요 높음 | JSOC 362 기준. 하네다·나리타·간사이 공항 및 여행사 한국어 가능 인력 채용 활발",
+    "metadata": {
+      "iso_code": "JPN",
+      "doc_type": "jobs_detail",
+      "country_kr": "일본",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Japan",
+      "bundle": "extended",
+      "data_year": 2025,
+      "source": "일본 총무성 e-Stat·후생노동성 / OECD·ILOSTAT (2025, SDG시급 $17.60(2025) · 15~24세 월임금 $1,590 PPP(2025))"
+    }
+  },
+  {
+    "id": "HUN_country_macro",
+    "text": "[국가 거시 청년고용 요약] 헝가리 (Hungary, HUN) | OECD 회원국 (동유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 26.3% | 청년 실업률: 13.9% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $19,800 USD (한국 대비 0.55배) / PPP $33,700 USD (한국 대비 0.68배)\n- 출처 연도·기관: 2025년, KSH Hungary·Eurostat / OECD·ILOSTAT (2025, SDG시급 $8.57(2022) · 15~24세 월임금 $1,980 PPP(2025) · 30세미만 연 $32,056 PPP(2022))",
+    "metadata": {
+      "iso_code": "HUN",
+      "doc_type": "country_macro",
+      "country_kr": "헝가리",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Hungary",
+      "data_year": 2025,
+      "source": "KSH Hungary·Eurostat / OECD·ILOSTAT (2025, SDG시급 $8.57(2022) · 15~24세 월임금 $1,980 PPP(2025) · 30세미만 연 $32,056 PPP(2022))"
+    }
+  },
+  {
+    "id": "HUN_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 헝가리 (Hungary, HUN) | 청년 기준 연령: 만 15~24세 | 청년 고용률 26.3%, 실업률 13.9%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 5.5%, 명목 $29,400, PPP $50,100, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 10.6%, 명목 $26,500, PPP $45,000, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 29.6%, 명목 $23,300, PPP $39,700, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 5.1%, 명목 $24,900, PPP $42,400, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 15.3%, 명목 $19,600, PPP $33,400, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 3.8%, 명목 $23,000, PPP $39,200, 전망 높음\n- 교육·연구(ISCO-23): 비중 2.2%, 명목 $23,000, PPP $39,100, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 8.2%, 명목 $19,700, PPP $33,500, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 8.7%, 명목 $22,300, PPP $37,900, 전망 완만\n- 관광·서비스(ISCO-51): 비중 11.1%, 명목 $14,200, PPP $24,100, 전망 보통",
+    "metadata": {
+      "iso_code": "HUN",
+      "doc_type": "jobs_macro",
+      "country_kr": "헝가리",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Hungary",
+      "data_year": 2025,
+      "source": "KSH Hungary·Eurostat / OECD·ILOSTAT (2025, SDG시급 $8.57(2022) · 15~24세 월임금 $1,980 PPP(2025) · 30세미만 연 $32,056 PPP(2022))"
+    }
+  },
+  {
+    "id": "NLD_jobs_detail_core",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 네덜란드 (Netherlands, NLD) - IT·소프트웨어 / 경영·금융·회계 / 엔지니어링·제조 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 76.0% (2025년, CBS Netherlands·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $3,796 PPP(2025) · 30세미만 연 $45,019 PPP(2022)))\n- [IT·소프트웨어] 소프트웨어·클라우드 엔지니어 (Software & Cloud Engineer | ISCO-NL-2512): 공식 평균 연봉 $94,000, 신입 초봉 $64,900, 수요 매우 높음 | 네덜란드(ISCO-NL) 기준 클라우드·백엔드·풀스택 개발 핵심 수요 직군. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위\n- [IT·소프트웨어] 데이터·AI 머신러닝 엔지니어 (Data & AI Machine Learning Engineer | ISCO-NL-2521): 공식 평균 연봉 $98,000, 신입 초봉 $67,500, 수요 매우 높음 | 네덜란드(ISCO-NL) 기준 기업 AI 전환 및 데이터 플랫폼 구축 수요 급증. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위\n- [경영·금융·회계] 재무분석·투자 애널리스트 (Financial & Investment Analyst | ISCO-NL-2413): 공식 평균 연봉 $87,400, 신입 초봉 $60,900, 수요 높음 | 네덜란드(ISCO-NL) 기준 기업 재무기획(FP&A)·투자분석·자산운용 핵심 직무. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위\n- [경영·금융·회계] 국제 회계·감사 스페셜리스트 (International Accountant & Auditor | ISCO-NL-2411): 공식 평균 연봉 $82,100, 신입 초봉 $58,300, 수요 높음 | 네덜란드(ISCO-NL) 기준 IFRS·세무·내부통제 및 다국적 법인 결산 담당. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위\n- [엔지니어링·제조] 기계·친환경 에너지 엔지니어 (Mechanical & Clean Energy Engineer | ISCO-NL-2144): 공식 평균 연봉 $78,100, 신입 초봉 $55,600, 수요 높음 | 네덜란드(ISCO-NL) 기준 신재생에너지·모빌리티·스마트 제조 설비 설계. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위\n- [엔지니어링·제조] 전기·전자·자동화 엔지니어 (Electrical & Automation Engineer | ISCO-NL-2151): 공식 평균 연봉 $80,800, 신입 초봉 $56,900, 수요 높음 | 네덜란드(ISCO-NL) 기준 반도체·전력망·산업 자동화 제어 시스템 담당. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위",
+    "metadata": {
+      "iso_code": "NLD",
+      "doc_type": "jobs_detail",
+      "country_kr": "네덜란드",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Netherlands",
+      "bundle": "core",
+      "data_year": 2025,
+      "source": "CBS Netherlands·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $3,796 PPP(2025) · 30세미만 연 $45,019 PPP(2022))"
+    }
+  },
+  {
+    "id": "IRL_country_macro",
+    "text": "[국가 거시 청년고용 요약] 아일랜드 (Ireland, IRL) | OECD 회원국 (서유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 46.4% | 청년 실업률: 11.8% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $63,200 USD (한국 대비 1.77배) / PPP $58,600 USD (한국 대비 1.17배)\n- 출처 연도·기관: 2025년, CSO Ireland·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,630 PPP(2025) · 30세미만 연 $40,709 PPP(2022))",
+    "metadata": {
+      "iso_code": "IRL",
+      "doc_type": "country_macro",
+      "country_kr": "아일랜드",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Ireland",
+      "data_year": 2025,
+      "source": "CSO Ireland·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,630 PPP(2025) · 30세미만 연 $40,709 PPP(2022))"
+    }
+  },
+  {
+    "id": "IRL_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 아일랜드 (Ireland, IRL) | 청년 기준 연령: 만 15~24세 | 청년 고용률 46.4%, 실업률 11.8%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 1.7%, 명목 $90,300, PPP $83,700, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 7.6%, 명목 $79,900, PPP $74,100, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 14.8%, 명목 $69,900, PPP $64,800, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 9.8%, 명목 $77,000, PPP $71,400, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 25.0%, 명목 $65,300, PPP $60,600, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 5.4%, 명목 $71,400, PPP $66,200, 전망 높음\n- 교육·연구(ISCO-23): 비중 2.7%, 명목 $70,400, PPP $65,300, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 4.5%, 명목 $61,300, PPP $56,900, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 10.1%, 명목 $68,500, PPP $63,500, 전망 완만\n- 관광·서비스(ISCO-51): 비중 18.4%, 명목 $50,700, PPP $47,000, 전망 보통",
+    "metadata": {
+      "iso_code": "IRL",
+      "doc_type": "jobs_macro",
+      "country_kr": "아일랜드",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Ireland",
+      "data_year": 2025,
+      "source": "CSO Ireland·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,630 PPP(2025) · 30세미만 연 $40,709 PPP(2022))"
+    }
+  },
+  {
+    "id": "NLD_jobs_detail_extended",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 네덜란드 (Netherlands, NLD) - 보건·의료 / 마케팅·영업 / 디자인·미디어 / 교육·연구 / 물류·무역 / 법률·행정 / 관광·서비스 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 76.0% (2025년, CBS Netherlands·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $3,796 PPP(2025) · 30세미만 연 $45,019 PPP(2022)))\n- [보건·의료] 공인 간호사·임상 케어 전문가 (Registered Nurse & Clinical Specialist | ISCO-NL-2221): 공식 평균 연봉 $71,500, 신입 초봉 $53,000, 수요 매우 높음 | 네덜란드(ISCO-NL) 기준 고령화 및 의료인력 부족으로 해외 면허 전환 채용 활발. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위\n- [보건·의료] 바이오·제약 연구개발 스페셜리스트 (Biopharma R&D Specialist | ISCO-NL-2131): 공식 평균 연봉 $83,400, 신입 초봉 $58,300, 수요 높음 | 네덜란드(ISCO-NL) 기준 임상시험·신약개발·바이오 공정 품질관리(QA/QC). Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위\n- [마케팅·영업] 디지털·그로스 마케팅 매니저 (Digital & Growth Marketing Manager | ISCO-NL-2431): 공식 평균 연봉 $67,500, 신입 초봉 $49,000, 수요 높음 | 네덜란드(ISCO-NL) 기준 데이터 기반 퍼포먼스 마케팅 및 글로벌 브랜드 확장. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위\n- [마케팅·영업] 글로벌 B2B 어카운트 매니저 (Global B2B Account Manager | ISCO-NL-2433): 공식 평균 연봉 $74,100, 신입 초봉 $51,600, 수요 높음 | 네덜란드(ISCO-NL) 기준 SaaS·제조 솔루션 법인영업 및 파트너십 개발. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위\n- [디자인·미디어] UX·UI 프로덕트 디자이너 (UX/UI Product Designer | ISCO-NL-2166): 공식 평균 연봉 $70,200, 신입 초봉 $50,300, 수요 높음 | 네덜란드(ISCO-NL) 기준 디지털 서비스 사용자 경험 설계 및 디자인 시스템 구축. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위\n- [디자인·미디어] 브랜드·디지털 콘텐츠 디자이너 (Brand & Digital Content Designer | ISCO-NL-2163): 공식 평균 연봉 $60,900, 신입 초봉 $45,000, 수요 보통 | 네덜란드(ISCO-NL) 기준 글로벌 캠페인 비주얼·영상·인터랙티브 미디어 제작. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위\n- [교육·연구] 대학·연구소 R&D 연구원 (University & Institute Researcher | ISCO-NL-2310): 공식 평균 연봉 $71,500, 신입 초봉 $51,600, 수요 보통 | 네덜란드(ISCO-NL) 기준 이공계·사회과학 국제 공동연구 및 박사후 연구직. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위\n- [교육·연구] 에듀테크·기업 교육(L&D) 전문가 (EdTech & Corporate L&D Specialist | ISCO-NL-2359): 공식 평균 연봉 $63,600, 신입 초봉 $46,300, 수요 보통 | 네덜란드(ISCO-NL) 기준 디지털 학습 플랫폼 설계 및 글로벌 조직 역량 개발. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위\n- [물류·무역] 글로벌 공급망(SCM) 애널리스트 (Global Supply Chain Analyst | ISCO-NL-3331): 공식 평균 연봉 $67,500, 신입 초봉 $49,000, 수요 높음 | 네덜란드(ISCO-NL) 기준 다국적 조달·재고 최적화 및 수출입 통관 관리. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위\n- [물류·무역] 국제 물류·물류센터 운영 매니저 (International Logistics Operations Manager | ISCO-NL-1324): 공식 평균 연봉 $71,500, 신입 초봉 $50,300, 수요 높음 | 네덜란드(ISCO-NL) 기준 이커머스 풀필먼트 및 해상·항공 화물 운영 관리. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위\n- [법률·행정] 기업 규제·컴플라이언스 담당자 (Corporate Compliance & Risk Officer | ISCO-NL-2619): 공식 평균 연봉 $80,800, 신입 초봉 $56,900, 수요 높음 | 네덜란드(ISCO-NL) 기준 개인정보보호·금융규제·ESG 공시 대응 전문 인력. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위\n- [법률·행정] 글로벌 인사(HRBP) 스페셜리스트 (Global HRBP Specialist | ISCO-NL-2423): 공식 평균 연봉 $68,800, 신입 초봉 $49,000, 수요 보통 | 네덜란드(ISCO-NL) 기준 다국적 인재 채용·보상·노무 관리 및 조직문화 담당. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위\n- [관광·서비스] 호텔·호스피탈리티 운영 매니저 (Hotel & Hospitality Operations Manager | ISCO-NL-1411): 공식 평균 연봉 $54,300, 신입 초봉 $39,700, 수요 보통 | 네덜란드(ISCO-NL) 기준 글로벌 체인 호텔·리조트 고객경험 및 수익 관리. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위\n- [관광·서비스] 국제 컨벤션·MICE 이벤트 플래너 (International MICE & Event Planner | ISCO-NL-3332): 공식 평균 연봉 $56,900, 신입 초봉 $41,000, 수요 보통 | 네덜란드(ISCO-NL) 기준 글로벌 콘퍼런스·박람회 기획 및 다국어 운영. Highly Skilled Migrant(KM) 비자 및 30% 세제 혜택, 영어 근무 환경 최상위",
+    "metadata": {
+      "iso_code": "NLD",
+      "doc_type": "jobs_detail",
+      "country_kr": "네덜란드",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Netherlands",
+      "bundle": "extended",
+      "data_year": 2025,
+      "source": "CBS Netherlands·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $3,796 PPP(2025) · 30세미만 연 $45,019 PPP(2022))"
+    }
+  },
+  {
+    "id": "ISL_country_macro",
+    "text": "[국가 거시 청년고용 요약] 아이슬란드 (Iceland, ISL) | OECD 회원국 (북유럽)\n- 청년 기준 연령(youth_age_range): 만 16~24세\n- 청년 고용률: 74.8% | 청년 실업률: 9.5% (조사 연령: 만 16~24세)\n- 평균 연봉: 명목 $82,600 USD (한국 대비 2.31배) / PPP $74,500 USD (한국 대비 1.49배)\n- 출처 연도·기관: 2025년, Statistics Iceland·Eurostat / OECD·ILOSTAT (2025, SDG시급 $31.27(2022) · 30세미만 연임금 $68,247 PPP(Eurostat 2022))",
+    "metadata": {
+      "iso_code": "ISL",
+      "doc_type": "country_macro",
+      "country_kr": "아이슬란드",
+      "youth_age_range": "만 16~24세",
+      "country_en": "Iceland",
+      "data_year": 2025,
+      "source": "Statistics Iceland·Eurostat / OECD·ILOSTAT (2025, SDG시급 $31.27(2022) · 30세미만 연임금 $68,247 PPP(Eurostat 2022))"
+    }
+  },
+  {
+    "id": "ISL_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 아이슬란드 (Iceland, ISL) | 청년 기준 연령: 만 16~24세 | 청년 고용률 74.8%, 실업률 9.5%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 1.3%, 명목 $111,600, PPP $100,700, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 5.7%, 명목 $99,100, PPP $89,400, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 7.8%, 명목 $92,900, PPP $83,800, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 18.3%, 명목 $94,000, PPP $84,800, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 34.5%, 명목 $85,200, PPP $76,800, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 5.2%, 명목 $86,400, PPP $77,900, 전망 높음\n- 교육·연구(ISCO-23): 비중 5.2%, 명목 $86,800, PPP $78,200, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 4.4%, 명목 $78,500, PPP $70,800, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 5.2%, 명목 $90,500, PPP $81,600, 전망 완만\n- 관광·서비스(ISCO-51): 비중 12.4%, 명목 $68,700, PPP $62,000, 전망 보통",
+    "metadata": {
+      "iso_code": "ISL",
+      "doc_type": "jobs_macro",
+      "country_kr": "아이슬란드",
+      "youth_age_range": "만 16~24세",
+      "country_en": "Iceland",
+      "data_year": 2025,
+      "source": "Statistics Iceland·Eurostat / OECD·ILOSTAT (2025, SDG시급 $31.27(2022) · 30세미만 연임금 $68,247 PPP(Eurostat 2022))"
+    }
+  },
+  {
+    "id": "SWE_jobs_detail_core",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 스웨덴 (Sweden, SWE) - IT·소프트웨어 / 경영·금융·회계 / 엔지니어링·제조 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 43.3% (2025년, SCB Sweden·Eurostat / OECD·ILOSTAT (2025, SDG시급 $21.74(2022) · 15~24세 월임금 $3,442 PPP(2025) · 30세미만 연 $49,336 PPP(2022)))\n- [IT·소프트웨어] 소프트웨어·클라우드 엔지니어 (Software & Cloud Engineer | SSYK-2512): 공식 평균 연봉 $76,100, 신입 초봉 $52,500, 수요 매우 높음 | 스웨덴(SSYK) 기준 클라우드·백엔드·풀스택 개발 핵심 수요 직군. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음\n- [IT·소프트웨어] 데이터·AI 머신러닝 엔지니어 (Data & AI Machine Learning Engineer | SSYK-2521): 공식 평균 연봉 $79,300, 신입 초봉 $54,700, 수요 매우 높음 | 스웨덴(SSYK) 기준 기업 AI 전환 및 데이터 플랫폼 구축 수요 급증. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음\n- [경영·금융·회계] 재무분석·투자 애널리스트 (Financial & Investment Analyst | SSYK-2413): 공식 평균 연봉 $70,800, 신입 초봉 $49,300, 수요 높음 | 스웨덴(SSYK) 기준 기업 재무기획(FP&A)·투자분석·자산운용 핵심 직무. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음\n- [경영·금융·회계] 국제 회계·감사 스페셜리스트 (International Accountant & Auditor | SSYK-2411): 공식 평균 연봉 $66,500, 신입 초봉 $47,200, 수요 높음 | 스웨덴(SSYK) 기준 IFRS·세무·내부통제 및 다국적 법인 결산 담당. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음\n- [엔지니어링·제조] 기계·친환경 에너지 엔지니어 (Mechanical & Clean Energy Engineer | SSYK-2144): 공식 평균 연봉 $63,200, 신입 초봉 $45,000, 수요 높음 | 스웨덴(SSYK) 기준 신재생에너지·모빌리티·스마트 제조 설비 설계. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음\n- [엔지니어링·제조] 전기·전자·자동화 엔지니어 (Electrical & Automation Engineer | SSYK-2151): 공식 평균 연봉 $65,400, 신입 초봉 $46,100, 수요 높음 | 스웨덴(SSYK) 기준 반도체·전력망·산업 자동화 제어 시스템 담당. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음",
+    "metadata": {
+      "iso_code": "SWE",
+      "doc_type": "jobs_detail",
+      "country_kr": "스웨덴",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Sweden",
+      "bundle": "core",
+      "data_year": 2025,
+      "source": "SCB Sweden·Eurostat / OECD·ILOSTAT (2025, SDG시급 $21.74(2022) · 15~24세 월임금 $3,442 PPP(2025) · 30세미만 연 $49,336 PPP(2022))"
+    }
+  },
+  {
+    "id": "ISR_country_macro",
+    "text": "[국가 거시 청년고용 요약] 이스라엘 (Israel, ISR) | OECD 회원국 (중동)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 42.5% | 청년 실업률: 4.7% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $45,600 USD (한국 대비 1.27배) / PPP $46,400 USD (한국 대비 0.93배)\n- 출처 연도·기관: 2025년, CBS Israel / OECD·ILOSTAT (2025, 15~24세 월임금 $2,924 PPP(2025))",
+    "metadata": {
+      "iso_code": "ISR",
+      "doc_type": "country_macro",
+      "country_kr": "이스라엘",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Israel",
+      "data_year": 2025,
+      "source": "CBS Israel / OECD·ILOSTAT (2025, 15~24세 월임금 $2,924 PPP(2025))"
+    }
+  },
+  {
+    "id": "ISR_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 이스라엘 (Israel, ISR) | 청년 기준 연령: 만 15~24세 | 청년 고용률 42.5%, 실업률 4.7%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 2.9%, 명목 $61,400, PPP $62,500, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 6.1%, 명목 $57,000, PPP $58,000, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 8.2%, 명목 $50,700, PPP $51,600, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 13.0%, 명목 $52,500, PPP $53,400, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 19.8%, 명목 $44,500, PPP $45,300, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 6.3%, 명목 $41,800, PPP $42,600, 전망 높음\n- 교육·연구(ISCO-23): 비중 6.0%, 명목 $42,700, PPP $43,500, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 7.4%, 명목 $39,600, PPP $40,300, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 16.2%, 명목 $49,800, PPP $50,700, 전망 완만\n- 관광·서비스(ISCO-51): 비중 14.1%, 명목 $32,000, PPP $32,600, 전망 보통",
+    "metadata": {
+      "iso_code": "ISR",
+      "doc_type": "jobs_macro",
+      "country_kr": "이스라엘",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Israel",
+      "data_year": 2025,
+      "source": "CBS Israel / OECD·ILOSTAT (2025, 15~24세 월임금 $2,924 PPP(2025))"
+    }
+  },
+  {
+    "id": "SWE_jobs_detail_extended",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 스웨덴 (Sweden, SWE) - 보건·의료 / 마케팅·영업 / 디자인·미디어 / 교육·연구 / 물류·무역 / 법률·행정 / 관광·서비스 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 43.3% (2025년, SCB Sweden·Eurostat / OECD·ILOSTAT (2025, SDG시급 $21.74(2022) · 15~24세 월임금 $3,442 PPP(2025) · 30세미만 연 $49,336 PPP(2022)))\n- [보건·의료] 공인 간호사·임상 케어 전문가 (Registered Nurse & Clinical Specialist | SSYK-2221): 공식 평균 연봉 $57,900, 신입 초봉 $42,900, 수요 매우 높음 | 스웨덴(SSYK) 기준 고령화 및 의료인력 부족으로 해외 면허 전환 채용 활발. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음\n- [보건·의료] 바이오·제약 연구개발 스페셜리스트 (Biopharma R&D Specialist | SSYK-2131): 공식 평균 연봉 $67,500, 신입 초봉 $47,200, 수요 높음 | 스웨덴(SSYK) 기준 임상시험·신약개발·바이오 공정 품질관리(QA/QC). 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음\n- [마케팅·영업] 디지털·그로스 마케팅 매니저 (Digital & Growth Marketing Manager | SSYK-2431): 공식 평균 연봉 $54,700, 신입 초봉 $39,700, 수요 높음 | 스웨덴(SSYK) 기준 데이터 기반 퍼포먼스 마케팅 및 글로벌 브랜드 확장. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음\n- [마케팅·영업] 글로벌 B2B 어카운트 매니저 (Global B2B Account Manager | SSYK-2433): 공식 평균 연봉 $60,000, 신입 초봉 $41,800, 수요 높음 | 스웨덴(SSYK) 기준 SaaS·제조 솔루션 법인영업 및 파트너십 개발. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음\n- [디자인·미디어] UX·UI 프로덕트 디자이너 (UX/UI Product Designer | SSYK-2166): 공식 평균 연봉 $56,800, 신입 초봉 $40,700, 수요 높음 | 스웨덴(SSYK) 기준 디지털 서비스 사용자 경험 설계 및 디자인 시스템 구축. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음\n- [디자인·미디어] 브랜드·디지털 콘텐츠 디자이너 (Brand & Digital Content Designer | SSYK-2163): 공식 평균 연봉 $49,300, 신입 초봉 $36,400, 수요 보통 | 스웨덴(SSYK) 기준 글로벌 캠페인 비주얼·영상·인터랙티브 미디어 제작. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음\n- [교육·연구] 대학·연구소 R&D 연구원 (University & Institute Researcher | SSYK-2310): 공식 평균 연봉 $57,900, 신입 초봉 $41,800, 수요 보통 | 스웨덴(SSYK) 기준 이공계·사회과학 국제 공동연구 및 박사후 연구직. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음\n- [교육·연구] 에듀테크·기업 교육(L&D) 전문가 (EdTech & Corporate L&D Specialist | SSYK-2359): 공식 평균 연봉 $51,500, 신입 초봉 $37,500, 수요 보통 | 스웨덴(SSYK) 기준 디지털 학습 플랫폼 설계 및 글로벌 조직 역량 개발. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음\n- [물류·무역] 글로벌 공급망(SCM) 애널리스트 (Global Supply Chain Analyst | SSYK-3331): 공식 평균 연봉 $54,700, 신입 초봉 $39,700, 수요 높음 | 스웨덴(SSYK) 기준 다국적 조달·재고 최적화 및 수출입 통관 관리. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음\n- [물류·무역] 국제 물류·물류센터 운영 매니저 (International Logistics Operations Manager | SSYK-1324): 공식 평균 연봉 $57,900, 신입 초봉 $40,700, 수요 높음 | 스웨덴(SSYK) 기준 이커머스 풀필먼트 및 해상·항공 화물 운영 관리. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음\n- [법률·행정] 기업 규제·컴플라이언스 담당자 (Corporate Compliance & Risk Officer | SSYK-2619): 공식 평균 연봉 $65,400, 신입 초봉 $46,100, 수요 높음 | 스웨덴(SSYK) 기준 개인정보보호·금융규제·ESG 공시 대응 전문 인력. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음\n- [법률·행정] 글로벌 인사(HRBP) 스페셜리스트 (Global HRBP Specialist | SSYK-2423): 공식 평균 연봉 $55,700, 신입 초봉 $39,700, 수요 보통 | 스웨덴(SSYK) 기준 다국적 인재 채용·보상·노무 관리 및 조직문화 담당. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음\n- [관광·서비스] 호텔·호스피탈리티 운영 매니저 (Hotel & Hospitality Operations Manager | SSYK-1411): 공식 평균 연봉 $44,000, 신입 초봉 $32,200, 수요 보통 | 스웨덴(SSYK) 기준 글로벌 체인 호텔·리조트 고객경험 및 수익 관리. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음\n- [관광·서비스] 국제 컨벤션·MICE 이벤트 플래너 (International MICE & Event Planner | SSYK-3332): 공식 평균 연봉 $46,100, 신입 초봉 $33,200, 수요 보통 | 스웨덴(SSYK) 기준 글로벌 콘퍼런스·박람회 기획 및 다국어 운영. 스톡홀름 스타트업·유니콘 생태계 및 친환경 제조 허브, 영어 업무 수용도 높음",
+    "metadata": {
+      "iso_code": "SWE",
+      "doc_type": "jobs_detail",
+      "country_kr": "스웨덴",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Sweden",
+      "bundle": "extended",
+      "data_year": 2025,
+      "source": "SCB Sweden·Eurostat / OECD·ILOSTAT (2025, SDG시급 $21.74(2022) · 15~24세 월임금 $3,442 PPP(2025) · 30세미만 연 $49,336 PPP(2022))"
+    }
+  },
+  {
+    "id": "ITA_country_macro",
+    "text": "[국가 거시 청년고용 요약] 이탈리아 (Italy, ITA) | OECD 회원국 (남유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 17.9% | 청년 실업률: 20.6% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $39,800 USD (한국 대비 1.11배) / PPP $48,200 USD (한국 대비 0.97배)\n- 출처 연도·기관: 2025년, ISTAT·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $3,186 PPP(2025) · 30세미만 연 $40,975 PPP(2022))",
+    "metadata": {
+      "iso_code": "ITA",
+      "doc_type": "country_macro",
+      "country_kr": "이탈리아",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Italy",
+      "data_year": 2025,
+      "source": "ISTAT·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $3,186 PPP(2025) · 30세미만 연 $40,975 PPP(2022))"
+    }
+  },
+  {
+    "id": "ITA_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 이탈리아 (Italy, ITA) | 청년 기준 연령: 만 15~24세 | 청년 고용률 17.9%, 실업률 20.6%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 3.2%, 명목 $51,700, PPP $62,600, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 5.4%, 명목 $48,000, PPP $58,100, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 26.1%, 명목 $43,200, PPP $52,300, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 5.3%, 명목 $45,700, PPP $55,300, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 16.4%, 명목 $39,500, PPP $47,900, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 3.2%, 명목 $42,300, PPP $51,300, 전망 높음\n- 교육·연구(ISCO-23): 비중 2.0%, 명목 $40,000, PPP $48,400, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 6.3%, 명목 $40,000, PPP $48,400, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 11.5%, 명목 $42,300, PPP $51,200, 전망 완만\n- 관광·서비스(ISCO-51): 비중 20.6%, 명목 $31,900, PPP $38,600, 전망 높음",
+    "metadata": {
+      "iso_code": "ITA",
+      "doc_type": "jobs_macro",
+      "country_kr": "이탈리아",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Italy",
+      "data_year": 2025,
+      "source": "ISTAT·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $3,186 PPP(2025) · 30세미만 연 $40,975 PPP(2022))"
+    }
+  },
+  {
+    "id": "USA_jobs_detail_core",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 미국(미합중국) (United States, USA) - IT·소프트웨어 / 경영·금융·회계 / 엔지니어링·제조 세부 직무\n- 청년 기준 연령(youth_age_range): 만 16~24세 | 국가 청년 고용률: 50.0% (2025년, 미 노동통계국 BLS CPS·OES / OECD·ILOSTAT (2025, SDG시급 $43.49(2025) · 15~24세 월임금 $2,743 PPP(2025)))\n- [IT·소프트웨어] 소프트웨어 개발자 (Software Developers | SOC-15-1252): 공식 평균 연봉 $132,270, 신입 초봉 $88,500, 수요 매우 높음 | BLS SOC 15-1252 기준. 빅테크·스타트업 전반 수요 최상위, STEM OPT 및 H-1B 스폰서 비중 높음\n- [IT·소프트웨어] 데이터 사이언티스트 (Data Scientists | SOC-15-2051): 공식 평균 연봉 $108,020, 신입 초봉 $76,000, 수요 매우 높음 | BLS SOC 15-2051 기준. 생성형 AI·머신러닝 도입 가속으로 10년 성장률 최상위 직군\n- [IT·소프트웨어] 정보보안 분석가 (Information Security Analysts | SOC-15-1212): 공식 평균 연봉 $120,360, 신입 초봉 $79,500, 수요 매우 높음 | BLS SOC 15-1212 기준. 클라우드 보안·금융·국방 분야 인력 부족 지속\n- [경영·금융·회계] 증권·금융상품 세일즈 (Securities, Commodities, and Financial Services Sales Agents | SOC-41-3031): 공식 평균 연봉 $104,740, 신입 초봉 $62,500, 수요 높음 | BLS SOC 41-3031 기준. 월스트리트·자산운용·IB 프런트오피스 핵심 직무, 성과급 비중 높음\n- [경영·금융·회계] 재무분석가 (Financial Analysts | SOC-13-2051): 공식 평균 연봉 $99,890, 신입 초봉 $68,400, 수요 높음 | BLS SOC 13-2051 기준. 기업 재무·PE·VC·투자은행 분석 직무, CFA 자격 보유 시 우대\n- [경영·금융·회계] 경영 컨설턴트 (Management Analysts | SOC-13-1111): 공식 평균 연봉 $99,410, 신입 초봉 $71,000, 수요 높음 | BLS SOC 13-1111 기준. MBB·Big4 및 기업 전략실 수요 꾸준, MBA·STEM 분석 역량 선호\n- [엔지니어링·제조] 전기·반도체 엔지니어 (Electrical Engineers | SOC-17-2071): 공식 평균 연봉 $109,010, 신입 초봉 $77,800, 수요 매우 높음 | BLS SOC 17-2071 기준. CHIPS Act 반도체·전력망 투자 확대에 따른 채용 급증\n- [엔지니어링·제조] 기계·배터리 엔지니어 (Mechanical Engineers | SOC-17-2141): 공식 평균 연봉 $99,510, 신입 초봉 $72,600, 수요 높음 | BLS SOC 17-2141 기준. 전기차·로보틱스·항공우주 제조 리쇼어링 수혜",
+    "metadata": {
+      "iso_code": "USA",
+      "doc_type": "jobs_detail",
+      "country_kr": "미국",
+      "youth_age_range": "만 16~24세",
+      "country_en": "United States",
+      "bundle": "core",
+      "data_year": 2025,
+      "source": "미 노동통계국 BLS CPS·OES / OECD·ILOSTAT (2025, SDG시급 $43.49(2025) · 15~24세 월임금 $2,743 PPP(2025))"
+    }
+  },
+  {
+    "id": "JPN_country_macro",
+    "text": "[국가 거시 청년고용 요약] 일본 (Japan, JPN) | OECD 회원국 (동아시아)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 49.6% | 청년 실업률: 3.8% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $33,400 USD (한국 대비 0.93배) / PPP $46,200 USD (한국 대비 0.93배)\n- 출처 연도·기관: 2025년, 일본 총무성 e-Stat·후생노동성 / OECD·ILOSTAT (2025, SDG시급 $17.60(2025) · 15~24세 월임금 $1,590 PPP(2025))",
+    "metadata": {
+      "iso_code": "JPN",
+      "doc_type": "country_macro",
+      "country_kr": "일본",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Japan",
+      "data_year": 2025,
+      "source": "일본 총무성 e-Stat·후생노동성 / OECD·ILOSTAT (2025, SDG시급 $17.60(2025) · 15~24세 월임금 $1,590 PPP(2025))"
+    }
+  },
+  {
+    "id": "JPN_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 일본 (Japan, JPN) | 청년 기준 연령: 만 15~24세 | 청년 고용률 49.6%, 실업률 3.8%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 2.2%, 명목 $45,400, PPP $62,700, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 1.9%, 명목 $42,100, PPP $58,200, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 22.5%, 명목 $37,500, PPP $51,800, 전망 매우 높음\n- 보건·의료(ISCO-22/32): 비중 9.6%, 명목 $38,800, PPP $53,600, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 19.2%, 명목 $32,900, PPP $45,500, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 0.8%, 명목 $30,900, PPP $42,700, 전망 높음\n- 교육·연구(ISCO-23): 비중 5.4%, 명목 $31,600, PPP $43,600, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 7.2%, 명목 $33,800, PPP $46,800, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 12.1%, 명목 $36,800, PPP $50,900, 전망 완만\n- 관광·서비스(ISCO-51): 비중 19.1%, 명목 $23,700, PPP $32,700, 전망 높음",
+    "metadata": {
+      "iso_code": "JPN",
+      "doc_type": "jobs_macro",
+      "country_kr": "일본",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Japan",
+      "data_year": 2025,
+      "source": "일본 총무성 e-Stat·후생노동성 / OECD·ILOSTAT (2025, SDG시급 $17.60(2025) · 15~24세 월임금 $1,590 PPP(2025))"
+    }
+  },
+  {
+    "id": "USA_jobs_detail_extended",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 미국(미합중국) (United States, USA) - 보건·의료 / 마케팅·영업 / 디자인·미디어 / 교육·연구 / 물류·무역 / 법률·행정 / 관광·서비스 세부 직무\n- 청년 기준 연령(youth_age_range): 만 16~24세 | 국가 청년 고용률: 50.0% (2025년, 미 노동통계국 BLS CPS·OES / OECD·ILOSTAT (2025, SDG시급 $43.49(2025) · 15~24세 월임금 $2,743 PPP(2025)))\n- [보건·의료] 공인 간호사(RN) (Registered Nurses | SOC-29-1141): 공식 평균 연봉 $86,070, 신입 초봉 $66,500, 수요 매우 높음 | BLS SOC 29-1141 기준. NCLEX 취득 외국인 간호사 영주권(EB-3) 경로 활발\n- [보건·의료] 바이오·의학 연구원 (Medical Scientists | SOC-19-1042): 공식 평균 연봉 $100,890, 신입 초봉 $64,200, 수요 높음 | BLS SOC 19-1042 기준. 보스턴·샌디에이고 바이오 클러스터 중심 연구개발 수요 강세\n- [마케팅·영업] 시장조사·디지털마케팅 분석가 (Market Research Analysts and Marketing Specialists | SOC-13-1161): 공식 평균 연봉 $74,680, 신입 초봉 $52,400, 수요 높음 | BLS SOC 13-1161 기준. 이커머스·SaaS 그로스 마케팅 및 데이터 기반 캠페인 역량 중시\n- [마케팅·영업] B2B 테크니컬 세일즈 (Sales Representatives, Wholesale and Manufacturing, Technical | SOC-41-4011): 공식 평균 연봉 $99,710, 신입 초봉 $64,000, 수요 높음 | BLS SOC 41-4011 기준. SaaS·클라우드·반도체 장비 B2B 영업 인센티브 구조 우수\n- [디자인·미디어] UX·UI 프로덕트 디자이너 (Web and Digital Interface Designers | SOC-15-1255): 공식 평균 연봉 $92,750, 신입 초봉 $63,500, 수요 높음 | BLS SOC 15-1255 기준. 테크 기업 제품팀 핵심 직군, 포트폴리오·디자인시스템 경험 중시\n- [디자인·미디어] 그래픽·브랜드 디자이너 (Graphic Designers | SOC-27-1024): 공식 평균 연봉 $58,910, 신입 초봉 $44,200, 수요 보통 | BLS SOC 27-1024 기준. 모션그래픽·AI 크리에이티브 툴 활용 역량 결합 시 경쟁력 상승\n- [교육·연구] 대학 강사·포닥 연구원 (Postsecondary Teachers and Academic Researchers | SOC-25-1000): 공식 평균 연봉 $84,380, 신입 초봉 $58,000, 수요 보통 | BLS SOC 25-1000 기준. STEM·AI 분야 연구직은 J-1/H-1B Cap-exempt 비자 활용 가능\n- [교육·연구] 에듀테크 교육과정 설계자 (Instructional Coordinators | SOC-25-9031): 공식 평균 연봉 $74,620, 신입 초봉 $52,800, 수요 보통 | BLS SOC 25-9031 기준. 기업 L&D 및 온라인 교육 플랫폼 확산으로 수요 유지\n- [물류·무역] 공급망·물류 애널리스트 (Logisticians | SOC-13-1081): 공식 평균 연봉 $79,400, 신입 초봉 $56,500, 수요 높음 | BLS SOC 13-1081 기준. 글로벌 SCM 재편 및 한국계 제조법인 미국 진출에 따른 이중언어 인재 수요\n- [물류·무역] 물류·유통 운영 매니저 (Transportation, Storage, and Distribution Managers | SOC-11-3071): 공식 평균 연봉 $99,200, 신입 초봉 $65,000, 수요 높음 | BLS SOC 11-3071 기준. 북미 풀필먼트·항만 물류 자동화 관리 역량 우대\n- [법률·행정] 법률 보조·컴플라이언스 스페셜리스트 (Paralegals and Legal Assistants | SOC-23-2011): 공식 평균 연봉 $60,970, 신입 초봉 $46,800, 수요 보통 | BLS SOC 23-2011 기준. 기업 법무·지식재산·규제 준수(Compliance) 수요 안정적\n- [법률·행정] 규제·리스크 컴플라이언스 담당자 (Compliance Officers | SOC-13-1041): 공식 평균 연봉 $75,670, 신입 초봉 $55,200, 수요 높음 | BLS SOC 13-1041 기준. 핀테크·헬스케어·데이터 프라이버시 규제 강화로 채용 증가\n- [관광·서비스] 글로벌 호텔·리조트 매니저 (Lodging Managers | SOC-11-9081): 공식 평균 연봉 $65,360, 신입 초봉 $46,500, 수요 보통 | BLS SOC 11-9081 기준. 주요 관광지·컨벤션 센터 중심으로 J-1 인턴십 후 경력 전환 사례 다수\n- [관광·서비스] 컨벤션·MICE 이벤트 플래너 (Meeting, Convention, and Event Planners | SOC-13-1121): 공식 평균 연봉 $56,920, 신입 초봉 $42,500, 수요 보통 | BLS SOC 13-1121 기준. 대도시 기업 행사·국제 박람회 회복으로 수요 안정",
+    "metadata": {
+      "iso_code": "USA",
+      "doc_type": "jobs_detail",
+      "country_kr": "미국",
+      "youth_age_range": "만 16~24세",
+      "country_en": "United States",
+      "bundle": "extended",
+      "data_year": 2025,
+      "source": "미 노동통계국 BLS CPS·OES / OECD·ILOSTAT (2025, SDG시급 $43.49(2025) · 15~24세 월임금 $2,743 PPP(2025))"
+    }
+  },
+  {
+    "id": "LTU_country_macro",
+    "text": "[국가 거시 청년고용 요약] 리투아니아 (Lithuania, LTU) | OECD 회원국 (북유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 30.6% | 청년 실업률: 14.1% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $24,900 USD (한국 대비 0.70배) / PPP $41,200 USD (한국 대비 0.83배)\n- 출처 연도·기관: 2025년, State Data Agency·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,332 PPP(2025) · 30세미만 연 $42,621 PPP(2022))",
+    "metadata": {
+      "iso_code": "LTU",
+      "doc_type": "country_macro",
+      "country_kr": "리투아니아",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Lithuania",
+      "data_year": 2025,
+      "source": "State Data Agency·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,332 PPP(2025) · 30세미만 연 $42,621 PPP(2022))"
+    }
+  },
+  {
+    "id": "LTU_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 리투아니아 (Lithuania, LTU) | 청년 기준 연령: 만 15~24세 | 청년 고용률 30.6%, 실업률 14.1%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 10.0%, 명목 $34,800, PPP $57,600, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 14.9%, 명목 $32,500, PPP $53,700, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 13.1%, 명목 $27,300, PPP $45,200, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 5.8%, 명목 $29,200, PPP $48,300, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 23.6%, 명목 $23,100, PPP $38,100, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 4.7%, 명목 $26,900, PPP $44,500, 전망 높음\n- 교육·연구(ISCO-23): 비중 3.2%, 명목 $27,100, PPP $44,900, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 8.1%, 명목 $22,700, PPP $37,500, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 3.5%, 명목 $26,300, PPP $43,500, 전망 완만\n- 관광·서비스(ISCO-51): 비중 13.1%, 명목 $16,500, PPP $27,300, 전망 보통",
+    "metadata": {
+      "iso_code": "LTU",
+      "doc_type": "jobs_macro",
+      "country_kr": "리투아니아",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Lithuania",
+      "data_year": 2025,
+      "source": "State Data Agency·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,332 PPP(2025) · 30세미만 연 $42,621 PPP(2022))"
+    }
+  },
+  {
+    "id": "ARE_jobs_detail_core",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 아랍에미리트(UAE·두바이) (United Arab Emirates, ARE) - IT·소프트웨어 / 경영·금융·회계 / 엔지니어링·제조 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 50.8% (2025년, UAE 연방경쟁력통계청 FCSC / ILOSTAT (2025))\n- [IT·소프트웨어] 소프트웨어·클라우드 엔지니어 (Software & Cloud Engineer | UAE-ISCO-2512): 공식 평균 연봉 $74,600, 신입 초봉 $51,400, 수요 매우 높음 | 아랍에미리트(UAE-ISCO) 기준 클라우드·백엔드·풀스택 개발 핵심 수요 직군. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대\n- [IT·소프트웨어] 데이터·AI 머신러닝 엔지니어 (Data & AI Machine Learning Engineer | UAE-ISCO-2521): 공식 평균 연봉 $77,700, 신입 초봉 $53,600, 수요 매우 높음 | 아랍에미리트(UAE-ISCO) 기준 기업 AI 전환 및 데이터 플랫폼 구축 수요 급증. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대\n- [경영·금융·회계] 재무분석·투자 애널리스트 (Financial & Investment Analyst | UAE-ISCO-2413): 공식 평균 연봉 $69,300, 신입 초봉 $48,300, 수요 높음 | 아랍에미리트(UAE-ISCO) 기준 기업 재무기획(FP&A)·투자분석·자산운용 핵심 직무. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대\n- [경영·금융·회계] 국제 회계·감사 스페셜리스트 (International Accountant & Auditor | UAE-ISCO-2411): 공식 평균 연봉 $65,100, 신입 초봉 $46,200, 수요 높음 | 아랍에미리트(UAE-ISCO) 기준 IFRS·세무·내부통제 및 다국적 법인 결산 담당. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대\n- [엔지니어링·제조] 기계·친환경 에너지 엔지니어 (Mechanical & Clean Energy Engineer | UAE-ISCO-2144): 공식 평균 연봉 $62,000, 신입 초봉 $44,100, 수요 높음 | 아랍에미리트(UAE-ISCO) 기준 신재생에너지·모빌리티·스마트 제조 설비 설계. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대\n- [엔지니어링·제조] 전기·전자·자동화 엔지니어 (Electrical & Automation Engineer | UAE-ISCO-2151): 공식 평균 연봉 $64,000, 신입 초봉 $45,200, 수요 높음 | 아랍에미리트(UAE-ISCO) 기준 반도체·전력망·산업 자동화 제어 시스템 담당. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대",
+    "metadata": {
+      "iso_code": "ARE",
+      "doc_type": "jobs_detail",
+      "country_kr": "아랍에미리트",
+      "youth_age_range": "만 15~24세",
+      "country_en": "United Arab Emirates",
+      "bundle": "core",
+      "data_year": 2025,
+      "source": "UAE 연방경쟁력통계청 FCSC / ILOSTAT (2025)"
+    }
+  },
+  {
+    "id": "LUX_country_macro",
+    "text": "[국가 거시 청년고용 요약] 룩셈부르크 (Luxembourg, LUX) | OECD 회원국 (서유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 27.0% | 청년 실업률: 21.6% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $88,500 USD (한국 대비 2.47배) / PPP $85,600 USD (한국 대비 1.72배)\n- 출처 연도·기관: 2025년, STATEC·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $3,512 PPP(2025) · 30세미만 연 $54,122 PPP(2022))",
+    "metadata": {
+      "iso_code": "LUX",
+      "doc_type": "country_macro",
+      "country_kr": "룩셈부르크",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Luxembourg",
+      "data_year": 2025,
+      "source": "STATEC·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $3,512 PPP(2025) · 30세미만 연 $54,122 PPP(2022))"
+    }
+  },
+  {
+    "id": "LUX_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 룩셈부르크 (Luxembourg, LUX) | 청년 기준 연령: 만 15~24세 | 청년 고용률 27.0%, 실업률 21.6%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 3.6%, 명목 $124,000, PPP $119,900, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 15.8%, 명목 $114,700, PPP $110,900, 전망 매우 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 9.1%, 명목 $95,900, PPP $92,700, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 16.9%, 명목 $106,600, PPP $103,100, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 11.9%, 명목 $85,200, PPP $82,400, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 17.0%, 명목 $98,700, PPP $95,500, 전망 높음\n- 교육·연구(ISCO-23): 비중 6.9%, 명목 $96,400, PPP $93,200, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 2.3%, 명목 $84,300, PPP $81,500, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 3.5%, 명목 $93,800, PPP $90,700, 전망 완만\n- 관광·서비스(ISCO-51): 비중 13.0%, 명목 $63,000, PPP $61,000, 전망 보통",
+    "metadata": {
+      "iso_code": "LUX",
+      "doc_type": "jobs_macro",
+      "country_kr": "룩셈부르크",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Luxembourg",
+      "data_year": 2025,
+      "source": "STATEC·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $3,512 PPP(2025) · 30세미만 연 $54,122 PPP(2022))"
+    }
+  },
+  {
+    "id": "ARE_jobs_detail_extended",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 아랍에미리트(UAE·두바이) (United Arab Emirates, ARE) - 보건·의료 / 마케팅·영업 / 디자인·미디어 / 교육·연구 / 물류·무역 / 법률·행정 / 관광·서비스 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 50.8% (2025년, UAE 연방경쟁력통계청 FCSC / ILOSTAT (2025))\n- [보건·의료] 공인 간호사·임상 케어 전문가 (Registered Nurse & Clinical Specialist | UAE-ISCO-2221): 공식 평균 연봉 $56,700, 신입 초봉 $42,000, 수요 매우 높음 | 아랍에미리트(UAE-ISCO) 기준 고령화 및 의료인력 부족으로 해외 면허 전환 채용 활발. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대\n- [보건·의료] 바이오·제약 연구개발 스페셜리스트 (Biopharma R&D Specialist | UAE-ISCO-2131): 공식 평균 연봉 $66,200, 신입 초봉 $46,200, 수요 높음 | 아랍에미리트(UAE-ISCO) 기준 임상시험·신약개발·바이오 공정 품질관리(QA/QC). 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대\n- [마케팅·영업] 디지털·그로스 마케팅 매니저 (Digital & Growth Marketing Manager | UAE-ISCO-2431): 공식 평균 연봉 $53,600, 신입 초봉 $38,800, 수요 높음 | 아랍에미리트(UAE-ISCO) 기준 데이터 기반 퍼포먼스 마케팅 및 글로벌 브랜드 확장. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대\n- [마케팅·영업] 글로벌 B2B 어카운트 매니저 (Global B2B Account Manager | UAE-ISCO-2433): 공식 평균 연봉 $58,800, 신입 초봉 $41,000, 수요 높음 | 아랍에미리트(UAE-ISCO) 기준 SaaS·제조 솔루션 법인영업 및 파트너십 개발. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대\n- [디자인·미디어] UX·UI 프로덕트 디자이너 (UX/UI Product Designer | UAE-ISCO-2166): 공식 평균 연봉 $55,600, 신입 초봉 $39,900, 수요 높음 | 아랍에미리트(UAE-ISCO) 기준 디지털 서비스 사용자 경험 설계 및 디자인 시스템 구축. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대\n- [디자인·미디어] 브랜드·디지털 콘텐츠 디자이너 (Brand & Digital Content Designer | UAE-ISCO-2163): 공식 평균 연봉 $48,300, 신입 초봉 $35,700, 수요 보통 | 아랍에미리트(UAE-ISCO) 기준 글로벌 캠페인 비주얼·영상·인터랙티브 미디어 제작. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대\n- [교육·연구] 대학·연구소 R&D 연구원 (University & Institute Researcher | UAE-ISCO-2310): 공식 평균 연봉 $56,700, 신입 초봉 $41,000, 수요 보통 | 아랍에미리트(UAE-ISCO) 기준 이공계·사회과학 국제 공동연구 및 박사후 연구직. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대\n- [교육·연구] 에듀테크·기업 교육(L&D) 전문가 (EdTech & Corporate L&D Specialist | UAE-ISCO-2359): 공식 평균 연봉 $50,400, 신입 초봉 $36,800, 수요 보통 | 아랍에미리트(UAE-ISCO) 기준 디지털 학습 플랫폼 설계 및 글로벌 조직 역량 개발. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대\n- [물류·무역] 글로벌 공급망(SCM) 애널리스트 (Global Supply Chain Analyst | UAE-ISCO-3331): 공식 평균 연봉 $53,600, 신입 초봉 $38,800, 수요 높음 | 아랍에미리트(UAE-ISCO) 기준 다국적 조달·재고 최적화 및 수출입 통관 관리. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대\n- [물류·무역] 국제 물류·물류센터 운영 매니저 (International Logistics Operations Manager | UAE-ISCO-1324): 공식 평균 연봉 $56,700, 신입 초봉 $39,900, 수요 높음 | 아랍에미리트(UAE-ISCO) 기준 이커머스 풀필먼트 및 해상·항공 화물 운영 관리. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대\n- [법률·행정] 기업 규제·컴플라이언스 담당자 (Corporate Compliance & Risk Officer | UAE-ISCO-2619): 공식 평균 연봉 $64,000, 신입 초봉 $45,200, 수요 높음 | 아랍에미리트(UAE-ISCO) 기준 개인정보보호·금융규제·ESG 공시 대응 전문 인력. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대\n- [법률·행정] 글로벌 인사(HRBP) 스페셜리스트 (Global HRBP Specialist | UAE-ISCO-2423): 공식 평균 연봉 $54,600, 신입 초봉 $38,800, 수요 보통 | 아랍에미리트(UAE-ISCO) 기준 다국적 인재 채용·보상·노무 관리 및 조직문화 담당. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대\n- [관광·서비스] 호텔·호스피탈리티 운영 매니저 (Hotel & Hospitality Operations Manager | UAE-ISCO-1411): 공식 평균 연봉 $43,000, 신입 초봉 $31,500, 수요 보통 | 아랍에미리트(UAE-ISCO) 기준 글로벌 체인 호텔·리조트 고객경험 및 수익 관리. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대\n- [관광·서비스] 국제 컨벤션·MICE 이벤트 플래너 (International MICE & Event Planner | UAE-ISCO-3332): 공식 평균 연봉 $45,200, 신입 초봉 $32,600, 수요 보통 | 아랍에미리트(UAE-ISCO) 기준 글로벌 콘퍼런스·박람회 기획 및 다국어 운영. 개인소득세 비과세(0%) 및 골든비자 제도, 두바이·아부다비 글로벌 허브 진출 확대",
+    "metadata": {
+      "iso_code": "ARE",
+      "doc_type": "jobs_detail",
+      "country_kr": "아랍에미리트",
+      "youth_age_range": "만 15~24세",
+      "country_en": "United Arab Emirates",
+      "bundle": "extended",
+      "data_year": 2025,
+      "source": "UAE 연방경쟁력통계청 FCSC / ILOSTAT (2025)"
+    }
+  },
+  {
+    "id": "LVA_country_macro",
+    "text": "[국가 거시 청년고용 요약] 라트비아 (Latvia, LVA) | OECD 회원국 (북유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 30.8% | 청년 실업률: 14.8% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $21,200 USD (한국 대비 0.59배) / PPP $34,100 USD (한국 대비 0.68배)\n- 출처 연도·기관: 2025년, CSB Latvia·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,952 PPP(2025) · 30세미만 연 $33,606 PPP(2022))",
+    "metadata": {
+      "iso_code": "LVA",
+      "doc_type": "country_macro",
+      "country_kr": "라트비아",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Latvia",
+      "data_year": 2025,
+      "source": "CSB Latvia·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,952 PPP(2025) · 30세미만 연 $33,606 PPP(2022))"
+    }
+  },
+  {
+    "id": "LVA_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 라트비아 (Latvia, LVA) | 청년 기준 연령: 만 15~24세 | 청년 고용률 30.8%, 실업률 14.8%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 9.3%, 명목 $30,600, PPP $49,200, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 17.5%, 명목 $27,600, PPP $44,300, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 12.9%, 명목 $23,900, PPP $38,500, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 3.8%, 명목 $26,100, PPP $42,000, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 8.4%, 명목 $20,300, PPP $32,700, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 1.6%, 명목 $24,100, PPP $38,800, 전망 높음\n- 교육·연구(ISCO-23): 비중 5.8%, 명목 $23,800, PPP $38,300, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 6.0%, 명목 $20,800, PPP $33,400, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 15.7%, 명목 $23,500, PPP $37,800, 전망 완만\n- 관광·서비스(ISCO-51): 비중 19.0%, 명목 $14,600, PPP $23,500, 전망 보통",
+    "metadata": {
+      "iso_code": "LVA",
+      "doc_type": "jobs_macro",
+      "country_kr": "라트비아",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Latvia",
+      "data_year": 2025,
+      "source": "CSB Latvia·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $2,952 PPP(2025) · 30세미만 연 $33,606 PPP(2022))"
+    }
+  },
+  {
+    "id": "CHN_jobs_detail_core",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 중국 (China, CHN) - IT·소프트웨어 / 경영·금융·회계 / 엔지니어링·제조 세부 직무\n- 청년 기준 연령(youth_age_range): 만 16~24세 | 국가 청년 고용률: 41.5% (2024년, 중국 국가통계국 NBS / ILOSTAT (2024, 비재학생 도시조사 기준 · SDG시급 비민영 $7.12·민영 $3.94(2025)))\n- [IT·소프트웨어] 소프트웨어·클라우드 엔지니어 (Software & Cloud Engineer | CSCO-2512): 공식 평균 연봉 $21,900, 신입 초봉 $15,100, 수요 매우 높음 | 중국(CSCO) 기준 클라우드·백엔드·풀스택 개발 핵심 수요 직군. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요\n- [IT·소프트웨어] 데이터·AI 머신러닝 엔지니어 (Data & AI Machine Learning Engineer | CSCO-2521): 공식 평균 연봉 $22,800, 신입 초봉 $15,700, 수요 매우 높음 | 중국(CSCO) 기준 기업 AI 전환 및 데이터 플랫폼 구축 수요 급증. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요\n- [경영·금융·회계] 재무분석·투자 애널리스트 (Financial & Investment Analyst | CSCO-2413): 공식 평균 연봉 $20,300, 신입 초봉 $14,200, 수요 높음 | 중국(CSCO) 기준 기업 재무기획(FP&A)·투자분석·자산운용 핵심 직무. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요\n- [경영·금융·회계] 국제 회계·감사 스페셜리스트 (International Accountant & Auditor | CSCO-2411): 공식 평균 연봉 $19,100, 신입 초봉 $13,600, 수요 높음 | 중국(CSCO) 기준 IFRS·세무·내부통제 및 다국적 법인 결산 담당. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요\n- [엔지니어링·제조] 기계·친환경 에너지 엔지니어 (Mechanical & Clean Energy Engineer | CSCO-2144): 공식 평균 연봉 $18,200, 신입 초봉 $12,900, 수요 높음 | 중국(CSCO) 기준 신재생에너지·모빌리티·스마트 제조 설비 설계. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요\n- [엔지니어링·제조] 전기·전자·자동화 엔지니어 (Electrical & Automation Engineer | CSCO-2151): 공식 평균 연봉 $18,800, 신입 초봉 $13,200, 수요 높음 | 중국(CSCO) 기준 반도체·전력망·산업 자동화 제어 시스템 담당. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요",
+    "metadata": {
+      "iso_code": "CHN",
+      "doc_type": "jobs_detail",
+      "country_kr": "중국",
+      "youth_age_range": "만 16~24세",
+      "country_en": "China",
+      "bundle": "core",
+      "data_year": 2024,
+      "source": "중국 국가통계국 NBS / ILOSTAT (2024, 비재학생 도시조사 기준 · SDG시급 비민영 $7.12·민영 $3.94(2025))"
+    }
+  },
+  {
+    "id": "MEX_country_macro",
+    "text": "[국가 거시 청년고용 요약] 멕시코 (Mexico, MEX) | OECD 회원국 (중남미)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 41.3% | 청년 실업률: 5.6% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $11,800 USD (한국 대비 0.33배) / PPP $20,900 USD (한국 대비 0.42배)\n- 출처 연도·기관: 2025년, INEGI ENOE / OECD·ILOSTAT (2025, SDG시급 $3.21(2025) · 15~24세 월임금 $710 PPP(2025))",
+    "metadata": {
+      "iso_code": "MEX",
+      "doc_type": "country_macro",
+      "country_kr": "멕시코",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Mexico",
+      "data_year": 2025,
+      "source": "INEGI ENOE / OECD·ILOSTAT (2025, SDG시급 $3.21(2025) · 15~24세 월임금 $710 PPP(2025))"
+    }
+  },
+  {
+    "id": "MEX_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 멕시코 (Mexico, MEX) | 청년 기준 연령: 만 15~24세 | 청년 고용률 41.3%, 실업률 5.6%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 1.2%, 명목 $19,800, PPP $35,100, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 5.8%, 명목 $19,800, PPP $35,100, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 17.1%, 명목 $16,300, PPP $28,800, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 4.0%, 명목 $18,300, PPP $32,500, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 31.6%, 명목 $13,300, PPP $23,500, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 4.8%, 명목 $17,000, PPP $30,100, 전망 높음\n- 교육·연구(ISCO-23): 비중 2.3%, 명목 $17,900, PPP $31,800, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 11.7%, 명목 $12,400, PPP $22,000, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 9.0%, 명목 $15,500, PPP $27,500, 전망 완만\n- 관광·서비스(ISCO-51): 비중 12.4%, 명목 $8,400, PPP $14,900, 전망 보통",
+    "metadata": {
+      "iso_code": "MEX",
+      "doc_type": "jobs_macro",
+      "country_kr": "멕시코",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Mexico",
+      "data_year": 2025,
+      "source": "INEGI ENOE / OECD·ILOSTAT (2025, SDG시급 $3.21(2025) · 15~24세 월임금 $710 PPP(2025))"
+    }
+  },
+  {
+    "id": "CHN_jobs_detail_extended",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 중국 (China, CHN) - 보건·의료 / 마케팅·영업 / 디자인·미디어 / 교육·연구 / 물류·무역 / 법률·행정 / 관광·서비스 세부 직무\n- 청년 기준 연령(youth_age_range): 만 16~24세 | 국가 청년 고용률: 41.5% (2024년, 중국 국가통계국 NBS / ILOSTAT (2024, 비재학생 도시조사 기준 · SDG시급 비민영 $7.12·민영 $3.94(2025)))\n- [보건·의료] 공인 간호사·임상 케어 전문가 (Registered Nurse & Clinical Specialist | CSCO-2221): 공식 평균 연봉 $16,600, 신입 초봉 $12,300, 수요 매우 높음 | 중국(CSCO) 기준 고령화 및 의료인력 부족으로 해외 면허 전환 채용 활발. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요\n- [보건·의료] 바이오·제약 연구개발 스페셜리스트 (Biopharma R&D Specialist | CSCO-2131): 공식 평균 연봉 $19,400, 신입 초봉 $13,600, 수요 높음 | 중국(CSCO) 기준 임상시험·신약개발·바이오 공정 품질관리(QA/QC). 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요\n- [마케팅·영업] 디지털·그로스 마케팅 매니저 (Digital & Growth Marketing Manager | CSCO-2431): 공식 평균 연봉 $15,700, 신입 초봉 $11,400, 수요 높음 | 중국(CSCO) 기준 데이터 기반 퍼포먼스 마케팅 및 글로벌 브랜드 확장. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요\n- [마케팅·영업] 글로벌 B2B 어카운트 매니저 (Global B2B Account Manager | CSCO-2433): 공식 평균 연봉 $17,200, 신입 초봉 $12,000, 수요 높음 | 중국(CSCO) 기준 SaaS·제조 솔루션 법인영업 및 파트너십 개발. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요\n- [디자인·미디어] UX·UI 프로덕트 디자이너 (UX/UI Product Designer | CSCO-2166): 공식 평균 연봉 $16,300, 신입 초봉 $11,700, 수요 높음 | 중국(CSCO) 기준 디지털 서비스 사용자 경험 설계 및 디자인 시스템 구축. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요\n- [디자인·미디어] 브랜드·디지털 콘텐츠 디자이너 (Brand & Digital Content Designer | CSCO-2163): 공식 평균 연봉 $14,200, 신입 초봉 $10,500, 수요 보통 | 중국(CSCO) 기준 글로벌 캠페인 비주얼·영상·인터랙티브 미디어 제작. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요\n- [교육·연구] 대학·연구소 R&D 연구원 (University & Institute Researcher | CSCO-2310): 공식 평균 연봉 $16,600, 신입 초봉 $12,000, 수요 보통 | 중국(CSCO) 기준 이공계·사회과학 국제 공동연구 및 박사후 연구직. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요\n- [교육·연구] 에듀테크·기업 교육(L&D) 전문가 (EdTech & Corporate L&D Specialist | CSCO-2359): 공식 평균 연봉 $14,800, 신입 초봉 $10,800, 수요 보통 | 중국(CSCO) 기준 디지털 학습 플랫폼 설계 및 글로벌 조직 역량 개발. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요\n- [물류·무역] 글로벌 공급망(SCM) 애널리스트 (Global Supply Chain Analyst | CSCO-3331): 공식 평균 연봉 $15,700, 신입 초봉 $11,400, 수요 높음 | 중국(CSCO) 기준 다국적 조달·재고 최적화 및 수출입 통관 관리. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요\n- [물류·무역] 국제 물류·물류센터 운영 매니저 (International Logistics Operations Manager | CSCO-1324): 공식 평균 연봉 $16,600, 신입 초봉 $11,700, 수요 높음 | 중국(CSCO) 기준 이커머스 풀필먼트 및 해상·항공 화물 운영 관리. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요\n- [법률·행정] 기업 규제·컴플라이언스 담당자 (Corporate Compliance & Risk Officer | CSCO-2619): 공식 평균 연봉 $18,800, 신입 초봉 $13,200, 수요 높음 | 중국(CSCO) 기준 개인정보보호·금융규제·ESG 공시 대응 전문 인력. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요\n- [법률·행정] 글로벌 인사(HRBP) 스페셜리스트 (Global HRBP Specialist | CSCO-2423): 공식 평균 연봉 $16,000, 신입 초봉 $11,400, 수요 보통 | 중국(CSCO) 기준 다국적 인재 채용·보상·노무 관리 및 조직문화 담당. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요\n- [관광·서비스] 호텔·호스피탈리티 운영 매니저 (Hotel & Hospitality Operations Manager | CSCO-1411): 공식 평균 연봉 $12,600, 신입 초봉 $9,200, 수요 보통 | 중국(CSCO) 기준 글로벌 체인 호텔·리조트 고객경험 및 수익 관리. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요\n- [관광·서비스] 국제 컨벤션·MICE 이벤트 플래너 (International MICE & Event Planner | CSCO-3332): 공식 평균 연봉 $13,200, 신입 초봉 $9,500, 수요 보통 | 중국(CSCO) 기준 글로벌 콘퍼런스·박람회 기획 및 다국어 운영. 상하이·선전·베이징 테크·제조·소비재 거점, 한국계 대기업 및 글로벌 법인 수요",
+    "metadata": {
+      "iso_code": "CHN",
+      "doc_type": "jobs_detail",
+      "country_kr": "중국",
+      "youth_age_range": "만 16~24세",
+      "country_en": "China",
+      "bundle": "extended",
+      "data_year": 2024,
+      "source": "중국 국가통계국 NBS / ILOSTAT (2024, 비재학생 도시조사 기준 · SDG시급 비민영 $7.12·민영 $3.94(2025))"
+    }
+  },
+  {
+    "id": "NLD_country_macro",
+    "text": "[국가 거시 청년고용 요약] 네덜란드 (Netherlands, NLD) | OECD 회원국 (서유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 76.0% | 청년 실업률: 8.8% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $66,200 USD (한국 대비 1.85배) / PPP $68,400 USD (한국 대비 1.37배)\n- 출처 연도·기관: 2025년, CBS Netherlands·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $3,796 PPP(2025) · 30세미만 연 $45,019 PPP(2022))",
+    "metadata": {
+      "iso_code": "NLD",
+      "doc_type": "country_macro",
+      "country_kr": "네덜란드",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Netherlands",
+      "data_year": 2025,
+      "source": "CBS Netherlands·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $3,796 PPP(2025) · 30세미만 연 $45,019 PPP(2022))"
+    }
+  },
+  {
+    "id": "NLD_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 네덜란드 (Netherlands, NLD) | 청년 기준 연령: 만 15~24세 | 청년 고용률 76.0%, 실업률 8.8%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 3.1%, 명목 $96,600, PPP $99,800, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 9.2%, 명목 $86,800, PPP $89,700, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 8.9%, 명목 $78,300, PPP $80,900, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 14.4%, 명목 $83,100, PPP $85,800, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 21.7%, 명목 $68,500, PPP $70,800, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 7.8%, 명목 $77,000, PPP $79,600, 전망 높음\n- 교육·연구(ISCO-23): 비중 3.4%, 명목 $75,200, PPP $77,700, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 7.0%, 명목 $69,500, PPP $71,800, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 5.9%, 명목 $75,900, PPP $78,400, 전망 완만\n- 관광·서비스(ISCO-51): 비중 18.5%, 명목 $52,200, PPP $53,900, 전망 보통",
+    "metadata": {
+      "iso_code": "NLD",
+      "doc_type": "jobs_macro",
+      "country_kr": "네덜란드",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Netherlands",
+      "data_year": 2025,
+      "source": "CBS Netherlands·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $3,796 PPP(2025) · 30세미만 연 $45,019 PPP(2022))"
+    }
+  },
+  {
+    "id": "IDN_jobs_detail_core",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 인도네시아 (Indonesia, IDN) - IT·소프트웨어 / 경영·금융·회계 / 엔지니어링·제조 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 41.8% (2024년, 인도네시아 통계청 BPS Sakernas / ILOSTAT (2024, BPS 월평균 3.33백만 IDR(2025.8) · SDG시급 $1.07(2024) · 15~24세 청년임금 연 $5,098·월 $425 PPP(2024)))\n- [IT·소프트웨어] 백엔드·모바일 소프트웨어 개발자 (Backend & Mobile Software Developer | KBJI-2512): 공식 평균 연봉 $7,400, 신입 초봉 $4,900, 수요 매우 높음 | BPS KBJI 2512 기준(자카르타 전문·기술직 월 7.42백만 IDR, 전국 3.99백만 IDR). GoTo·Grab·핀테크 허브 수요 강세, 외국인 KITAS(RPTKA) 스폰서십 적용\n- [IT·소프트웨어] 데이터·클라우드 엔지니어 (Data & Cloud Infrastructure Engineer | KBJI-2521): 공식 평균 연봉 $8,100, 신입 초봉 $5,400, 수요 매우 높음 | KBJI 2521 기준. 자카르타 데이터센터·디지털뱅킹 확장에 따른 핵심 인재군, 영어 실무 가능 포지션 다수\n- [경영·금융·회계] 기업 재무·회계·세무 매니저 (Corporate Finance & Accounting Specialist | KBJI-2411): 공식 평균 연봉 $7,200, 신입 초봉 $4,800, 수요 높음 | KBJI 2411 기준(자카르타 관리·전문직 월 7.42~10.31백만 IDR). 현지 진출 한국계 법인 재무·공시 관리 수요 꾸준\n- [경영·금융·회계] 투자·여신 심사 및 금융 애널리스트 (Financial & Credit Risk Analyst | KBJI-2412): 공식 평균 연봉 $7,900, 신입 초봉 $5,200, 수요 높음 | KBJI 2412 기준. 인니 디지털 은행·소비자금융 급성장으로 리스크·재무 분석 인력 채용 확대\n- [엔지니어링·제조] 전기차·이차전지·니켈 공정 엔지니어 (EV, Battery & Mineral Process Engineer | KBJI-2144): 공식 평균 연봉 $7,800, 신입 초봉 $5,200, 수요 매우 높음 | KBJI 2144 기준(서부자바·카라왕·자카르타 생산·기술직 월 5.07~7.42백만 IDR+). 한국 완성차·배터리 밸류체인 핵심 거점\n- [엔지니어링·제조] 스마트제조·생산품질 관리 엔지니어 (Manufacturing & Quality Control Engineer | KBJI-2141): 공식 평균 연봉 $6,600, 신입 초봉 $4,500, 수요 매우 높음 | KBJI 2141 기준. 치카랑·브카시 산업단지 내 전자·섬유·화학 공장 중간관리자 및 신입 엔지니어 수요 탄탄",
+    "metadata": {
+      "iso_code": "IDN",
+      "doc_type": "jobs_detail",
+      "country_kr": "인도네시아",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Indonesia",
+      "bundle": "core",
+      "data_year": 2024,
+      "source": "인도네시아 통계청 BPS Sakernas / ILOSTAT (2024, BPS 월평균 3.33백만 IDR(2025.8) · SDG시급 $1.07(2024) · 15~24세 청년임금 연 $5,098·월 $425 PPP(2024))"
+    }
+  },
+  {
+    "id": "NOR_country_macro",
+    "text": "[국가 거시 청년고용 요약] 노르웨이 (Norway, NOR) | OECD 회원국 (북유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 58.3% | 청년 실업률: 14.0% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $69,500 USD (한국 대비 1.94배) / PPP $66,800 USD (한국 대비 1.34배)\n- 출처 연도·기관: 2025년, SSB Norway·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $3,600 PPP(2025) · 30세미만 연 $52,421 PPP(2022))",
+    "metadata": {
+      "iso_code": "NOR",
+      "doc_type": "country_macro",
+      "country_kr": "노르웨이",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Norway",
+      "data_year": 2025,
+      "source": "SSB Norway·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $3,600 PPP(2025) · 30세미만 연 $52,421 PPP(2022))"
+    }
+  },
+  {
+    "id": "NOR_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 노르웨이 (Norway, NOR) | 청년 기준 연령: 만 15~24세 | 청년 고용률 58.3%, 실업률 14.0%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 1.9%, 명목 $93,200, PPP $89,600, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 4.1%, 명목 $84,000, PPP $80,800, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 13.3%, 명목 $78,300, PPP $75,300, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 21.2%, 명목 $81,700, PPP $78,500, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 28.1%, 명목 $68,000, PPP $65,300, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 6.5%, 명목 $75,900, PPP $72,900, 전망 높음\n- 교육·연구(ISCO-23): 비중 3.4%, 명목 $72,400, PPP $69,600, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 6.3%, 명목 $70,300, PPP $67,600, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 4.9%, 명목 $74,600, PPP $71,700, 전망 완만\n- 관광·서비스(ISCO-51): 비중 10.2%, 명목 $53,000, PPP $50,900, 전망 보통",
+    "metadata": {
+      "iso_code": "NOR",
+      "doc_type": "jobs_macro",
+      "country_kr": "노르웨이",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Norway",
+      "data_year": 2025,
+      "source": "SSB Norway·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $3,600 PPP(2025) · 30세미만 연 $52,421 PPP(2022))"
+    }
+  },
+  {
+    "id": "IDN_jobs_detail_extended",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 인도네시아 (Indonesia, IDN) - 보건·의료 / 마케팅·영업 / 디자인·미디어 / 교육·연구 / 물류·무역 / 법률·행정 / 관광·서비스 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 41.8% (2024년, 인도네시아 통계청 BPS Sakernas / ILOSTAT (2024, BPS 월평균 3.33백만 IDR(2025.8) · SDG시급 $1.07(2024) · 15~24세 청년임금 연 $5,098·월 $425 PPP(2024)))\n- [보건·의료] 제약·의료기기 인허가(RA)·학술 전문가 (Pharma & Medical Device RA Specialist | KBJI-2262): 공식 평균 연봉 $6,400, 신입 초봉 $4,300, 수요 높음 | KBJI 2262 기준. 할랄(BPJPH)·식약처(BPOM) 인증 의무 강화로 헬스케어·K-바이오 인허가 전문인력 우대\n- [보건·의료] 병원 운영·국제진료 코디네이터 (Healthcare Operations & International Coordinator | KBJI-2221): 공식 평균 연봉 $5,200, 신입 초봉 $3,600, 수요 보통 | KBJI 2221/32 기준. 민간 프리미엄 병원 확충 및 의료관광 대응 인력 수요 증가\n- [마케팅·영업] 이커머스·틱톡샵 디지털 마케터 (E-Commerce & Social Commerce Marketer | KBJI-2431): 공식 평균 연봉 $5,600, 신입 초봉 $3,800, 수요 매우 높음 | KBJI 2431 기준(자카르타 판매·마케팅 월 5.01~7.42백만 IDR). 아세안 최대 K-뷰티·K-푸드 소비시장으로 현지화 마케터 선호\n- [마케팅·영업] B2B 산업재·법인 기술영업 매니저 (B2B Industrial & Corporate Sales Manager | KBJI-2433): 공식 평균 연봉 $6,200, 신입 초봉 $4,100, 수요 높음 | KBJI 2433 기준. 인프라·플랜트·화학소재 B2B 영업 및 인센티브 연계 보상 구조\n- [디자인·미디어] 모바일 서비스 UX/UI 디자이너 (Mobile Product UX/UI Designer | KBJI-2166): 공식 평균 연봉 $5,400, 신입 초봉 $3,700, 수요 보통 | KBJI 2166 기준. 모바일 퍼스트 금융·커머스 앱 고도화에 따른 프로덕트 디자인 수요\n- [디자인·미디어] 디지털 브랜드·영상 콘텐츠 PD (Digital Brand & Media Producer | KBJI-2654): 공식 평균 연봉 $4,500, 신입 초봉 $3,100, 수요 보통 | KBJI 2654 기준. 한류 콘텐츠·크리에이터 에이전시 협업 프로젝트 활발\n- [교육·연구] 기업 R&D·식품·바이오 응용연구원 (Corporate R&D & Food-Tech Researcher | KBJI-2310): 공식 평균 연봉 $5,800, 신입 초봉 $4,000, 수요 보통 | KBJI 2310 기준. 현지 입맛 특화 식품·화장품 제형 및 농생명 R&D 거점 확대\n- [교육·연구] 한국어·글로벌 직무교육 강사·기획자 (Korean Language & Corporate Training Specialist | KBJI-2353): 공식 평균 연봉 $4,800, 신입 초봉 $3,400, 수요 높음 | KBJI 2353 기준. 한국계 기업 현지 인력 직무교육 및 EPS-TOPIK·어학 에듀테크 수요 강세\n- [물류·무역] 아세안 수출입 통관·포워딩 매니저 (ASEAN Customs & Freight Forwarding Specialist | KBJI-3331): 공식 평균 연봉 $5,500, 신입 초봉 $3,800, 수요 매우 높음 | KBJI 3331 기준(자카르타 사무·물류 월 6.81백만 IDR). 탄중프리옥 항만·항공 물류 및 원산지(RCEP) 관리 핵심 직무\n- [물류·무역] 이커머스 풀필먼트·SCM 운영 관리자 (Fulfillment & Supply Chain Coordinator | KBJI-4321): 공식 평균 연봉 $4,900, 신입 초봉 $3,400, 수요 높음 | KBJI 4321 기준. 군도 지형 특성상 콜드체인·라스트마일 물류 최적화 인력 수요 지속\n- [법률·행정] 현지 법인설립·인허가·노무 컴플라이언스 (Corporate Legal, Licensing & HR Compliance | KBJI-2619): 공식 평균 연봉 $6,300, 신입 초봉 $4,300, 수요 높음 | KBJI 2619/334 기준(자카르타 행정·사무 월 6.81백만 IDR). OSS 인허가·노동법·KITAS 비자 행정 전문 인력 필수\n- [법률·행정] 한국계 법인 총무·통번역·인사 코디네이터 (Bilingual Corporate Admin & HR Specialist | KBJI-3343): 공식 평균 연봉 $5,400, 신입 초봉 $3,800, 수요 높음 | KBJI 3343 기준. 인니-한국어·영어 능통 청년의 해외취업(월드잡플러스 등) 대표 진입 직무\n- [관광·서비스] 발리·자카르타 글로벌 호텔·리조트 매니저 (Hospitality & Luxury Resort Operations Manager | KBJI-5151): 공식 평균 연봉 $4,600, 신입 초봉 $3,200, 수요 높음 | KBJI 5151 기준. 발리 등 세계적 휴양지 글로벌 호텔 체인 VIP 고객관리·MICE 운영 수요\n- [관광·서비스] 항공·여행 플랫폼 운영 스페셜리스트 (Aviation & Online Travel Operations Specialist | KBJI-5111): 공식 평균 연봉 $4,200, 신입 초봉 $2,900, 수요 보통 | KBJI 5111 기준. 한-인니 항공 노선 증편 및 OTA 여행 플랫폼 고객 경험 직무",
+    "metadata": {
+      "iso_code": "IDN",
+      "doc_type": "jobs_detail",
+      "country_kr": "인도네시아",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Indonesia",
+      "bundle": "extended",
+      "data_year": 2024,
+      "source": "인도네시아 통계청 BPS Sakernas / ILOSTAT (2024, BPS 월평균 3.33백만 IDR(2025.8) · SDG시급 $1.07(2024) · 15~24세 청년임금 연 $5,098·월 $425 PPP(2024))"
+    }
+  },
+  {
+    "id": "NZL_country_macro",
+    "text": "[국가 거시 청년고용 요약] 뉴질랜드 (New Zealand, NZL) | OECD 회원국 (오세아니아)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 54.1% | 청년 실업률: 15.7% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $49,400 USD (한국 대비 1.38배) / PPP $53,600 USD (한국 대비 1.07배)\n- 출처 연도·기관: 2025년, Stats NZ / OECD·ILOSTAT (2025, 15~24세 월임금 $2,423 PPP(2025))",
+    "metadata": {
+      "iso_code": "NZL",
+      "doc_type": "country_macro",
+      "country_kr": "뉴질랜드",
+      "youth_age_range": "만 15~24세",
+      "country_en": "New Zealand",
+      "data_year": 2025,
+      "source": "Stats NZ / OECD·ILOSTAT (2025, 15~24세 월임금 $2,423 PPP(2025))"
+    }
+  },
+  {
+    "id": "NZL_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 뉴질랜드 (New Zealand, NZL) | 청년 기준 연령: 만 15~24세 | 청년 고용률 54.1%, 실업률 15.7%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 4.3%, 명목 $69,800, PPP $75,700, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 10.2%, 명목 $64,700, PPP $70,300, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 17.9%, 명목 $57,700, PPP $62,600, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 10.5%, 명목 $59,700, PPP $64,800, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 17.7%, 명목 $50,600, PPP $54,900, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 3.5%, 명목 $47,600, PPP $51,600, 전망 높음\n- 교육·연구(ISCO-23): 비중 2.1%, 명목 $48,600, PPP $52,700, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 4.8%, 명목 $45,000, PPP $48,800, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 9.5%, 명목 $56,700, PPP $61,500, 전망 완만\n- 관광·서비스(ISCO-51): 비중 19.6%, 명목 $36,400, PPP $39,500, 전망 보통",
+    "metadata": {
+      "iso_code": "NZL",
+      "doc_type": "jobs_macro",
+      "country_kr": "뉴질랜드",
+      "youth_age_range": "만 15~24세",
+      "country_en": "New Zealand",
+      "data_year": 2025,
+      "source": "Stats NZ / OECD·ILOSTAT (2025, 15~24세 월임금 $2,423 PPP(2025))"
+    }
+  },
+  {
+    "id": "SGP_jobs_detail_core",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 싱가포르 (Singapore, SGP) - IT·소프트웨어 / 경영·금융·회계 / 엔지니어링·제조 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 31.3% (2025년, 싱가포르 인력부 MOM / ILOSTAT (2025, 거주자 기준 · SDG시급 $23.65(2025)))\n- [IT·소프트웨어] 소프트웨어·핀테크 개발자 (Software & FinTech Developer | SSOC-2512): 공식 평균 연봉 $84,500, 신입 초봉 $56,200, 수요 매우 높음 | 싱가포르 SSOC 2512 기준. 아세안 테크 허브로 글로벌 빅테크·핀테크 지역본부 집중, EP COMPASS 우대\n- [IT·소프트웨어] AI·데이터 사이언티스트 (AI & Data Scientist | SSOC-2521): 공식 평균 연봉 $88,600, 신입 초봉 $59,400, 수요 매우 높음 | SSOC 2521 기준. 국가 AI 전략 2.0 추진에 따라 부족직군(SOL) 가산점 대상 포함\n- [경영·금융·회계] 투자은행·자산운용 애널리스트 (Investment Banking & Wealth Analyst | SSOC-2413): 공식 평균 연봉 $92,400, 신입 초봉 $61,500, 수요 매우 높음 | SSOC 2413 기준. 아시아 최고 금융허브, 프라이빗 뱅킹·패밀리오피스·자산운용 성장 가파름\n- [경영·금융·회계] 국제 회계·감사·리스크 매니저 (International Accountant & Risk Manager | SSOC-2411): 공식 평균 연봉 $74,800, 신입 초봉 $51,200, 수요 높음 | SSOC 2411 기준. APAC 지역본부 재무총괄 기능 집중, CPA/ACCA 보유자 선호\n- [엔지니어링·제조] 반도체·전자공정 엔지니어 (Semiconductor & Electronics Engineer | SSOC-2152): 공식 평균 연봉 $71,200, 신입 초봉 $49,800, 수요 높음 | SSOC 2152 기준. 글로벌 파운드리·장비사 싱가포르 팹(Fab) 투자로 엔지니어 수요 탄탄\n- [엔지니어링·제조] 바이오제약·친환경 플랜트 엔지니어 (Biopharma & Sustainability Engineer | SSOC-2145): 공식 평균 연봉 $73,500, 신입 초봉 $51,400, 수요 높음 | SSOC 2145 기준. 글로벌 제약 생산기지 및 그린에너지 전환 프로젝트 확대",
+    "metadata": {
+      "iso_code": "SGP",
+      "doc_type": "jobs_detail",
+      "country_kr": "싱가포르",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Singapore",
+      "bundle": "core",
+      "data_year": 2025,
+      "source": "싱가포르 인력부 MOM / ILOSTAT (2025, 거주자 기준 · SDG시급 $23.65(2025))"
+    }
+  },
+  {
+    "id": "POL_country_macro",
+    "text": "[국가 거시 청년고용 요약] 폴란드 (Poland, POL) | OECD 회원국 (동유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 26.9% | 청년 실업률: 11.7% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $22,400 USD (한국 대비 0.63배) / PPP $39,600 USD (한국 대비 0.79배)\n- 출처 연도·기관: 2025년, GUS Poland·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $3,111 PPP(2025) · 30세미만 연 $35,070 PPP(2022))",
+    "metadata": {
+      "iso_code": "POL",
+      "doc_type": "country_macro",
+      "country_kr": "폴란드",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Poland",
+      "data_year": 2025,
+      "source": "GUS Poland·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $3,111 PPP(2025) · 30세미만 연 $35,070 PPP(2022))"
+    }
+  },
+  {
+    "id": "POL_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 폴란드 (Poland, POL) | 청년 기준 연령: 만 15~24세 | 청년 고용률 26.9%, 실업률 11.7%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 4.9%, 명목 $31,500, PPP $55,600, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 12.2%, 명목 $28,500, PPP $50,400, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 19.3%, 명목 $25,000, PPP $44,200, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 4.0%, 명목 $26,600, PPP $47,000, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 18.2%, 명목 $21,300, PPP $37,700, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 3.6%, 명목 $24,500, PPP $43,300, 전망 높음\n- 교육·연구(ISCO-23): 비중 2.1%, 명목 $24,500, PPP $43,200, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 14.8%, 명목 $20,900, PPP $36,900, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 9.9%, 명목 $23,600, PPP $41,800, 전망 완만\n- 관광·서비스(ISCO-51): 비중 11.0%, 명목 $15,600, PPP $27,600, 전망 보통",
+    "metadata": {
+      "iso_code": "POL",
+      "doc_type": "jobs_macro",
+      "country_kr": "폴란드",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Poland",
+      "data_year": 2025,
+      "source": "GUS Poland·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $3,111 PPP(2025) · 30세미만 연 $35,070 PPP(2022))"
+    }
+  },
+  {
+    "id": "SGP_jobs_detail_extended",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 싱가포르 (Singapore, SGP) - 보건·의료 / 마케팅·영업 / 디자인·미디어 / 교육·연구 / 물류·무역 / 법률·행정 / 관광·서비스 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 31.3% (2025년, 싱가포르 인력부 MOM / ILOSTAT (2025, 거주자 기준 · SDG시급 $23.65(2025)))\n- [보건·의료] 공인 간호사·임상 전문가 (Registered Nurse & Clinical Specialist | SSOC-2221): 공식 평균 연봉 $54,200, 신입 초봉 $39,600, 수요 매우 높음 | SSOC 2221 기준. 싱가포르 고령화 및 의료허브 확장으로 외국인 전문간호 인력 적극 유치\n- [보건·의료] 바이오메디컬 연구원 (Biomedical Scientist | SSOC-2131): 공식 평균 연봉 $68,400, 신입 초봉 $47,800, 수요 높음 | SSOC 2131 기준. 바이오폴리스(Biopolis) 연구단지 중심 글로벌 연구개발 일자리 풍부\n- [마케팅·영업] APAC 리저널 디지털 마케터 (APAC Regional Digital Marketer | SSOC-2431): 공식 평균 연봉 $64,800, 신입 초봉 $44,600, 수요 높음 | SSOC 2431 기준. 동남아·동북아 멀티마켓 캠페인 총괄, 한국어+영어 이중언어 인재 강점\n- [마케팅·영업] 글로벌 B2B 엔터프라이즈 세일즈 (Enterprise B2B Account Executive | SSOC-2433): 공식 평균 연봉 $78,500, 신입 초봉 $52,400, 수요 높음 | SSOC 2433 기준. 글로벌 SaaS·클라우드 기업 APAC 영업본부 밀집, 성과급 비중 높음\n- [디자인·미디어] 프로덕트 UX·UI 디자이너 (Product UX/UI Designer | SSOC-2166): 공식 평균 연봉 $66,200, 신입 초봉 $45,800, 수요 높음 | SSOC 2166 기준. 슈퍼앱·핀테크·이커머스 디자인 조직 집중\n- [디자인·미디어] 글로벌 브랜드·PR 스페셜리스트 (Global Brand & PR Specialist | SSOC-2432): 공식 평균 연봉 $61,400, 신입 초봉 $42,800, 수요 보통 | SSOC 2432 기준. 다국적 소비재·럭셔리·테크 기업 APAC PR 거점\n- [교육·연구] 대학·국책연구소(A*STAR) 연구원 (University & A*STAR Researcher | SSOC-2310): 공식 평균 연봉 $72,600, 신입 초봉 $50,800, 수요 높음 | SSOC 2310 기준. NUS·NTU·A*STAR 글로벌 연구 인력 유치 적극적\n- [교육·연구] 에듀테크·기업 교육 컨설턴트 (EdTech & Learning Consultant | SSOC-2359): 공식 평균 연봉 $58,400, 신입 초봉 $41,200, 수요 보통 | SSOC 2359 기준. 평생교육(SkillsFuture) 정책 연계 기업 교육 시장 성장\n- [물류·무역] 해운·항만·글로벌 SCM 스페셜리스트 (Maritime & Global SCM Specialist | SSOC-3331): 공식 평균 연봉 $67,400, 신입 초봉 $46,500, 수요 매우 높음 | SSOC 3331 기준. 세계 최대 환적항·원자재 트레이딩 허브로 한국 해운·물류 인재 진출 활발\n- [물류·무역] 원자재·에너지 트레이딩 오퍼레이션 (Commodity Trading Operations Analyst | SSOC-2421): 공식 평균 연봉 $76,200, 신입 초봉 $52,800, 수요 높음 | SSOC 2421 기준. 글로벌 에너지·농산물 트레이딩 데스크 밀집\n- [법률·행정] 국제 금융·기업 컴플라이언스 매니저 (Financial & Corporate Compliance Manager | SSOC-2611): 공식 평균 연봉 $81,200, 신입 초봉 $55,600, 수요 높음 | SSOC 2611 기준. MAS 금융규제·AML/KYC 대응 전문 인력 수요 지속\n- [법률·행정] APAC 글로벌 HRBP (APAC Regional HRBP | SSOC-2423): 공식 평균 연봉 $65,800, 신입 초봉 $45,200, 수요 보통 | SSOC 2423 기준. 다국적 기업 아시아 인사·채용 총괄 거점\n- [관광·서비스] 럭셔리 호텔·복합리조트 매니저 (Luxury Hotel & Integrated Resort Manager | SSOC-1411): 공식 평균 연봉 $49,600, 신입 초봉 $35,400, 수요 높음 | SSOC 1411 기준. 마리나베이·센토사 복합리조트 및 비즈니스 관광 수요 탄탄\n- [관광·서비스] 국제 컨벤션·MICE 매니저 (International MICE & Event Manager | SSOC-3332): 공식 평균 연봉 $52,400, 신입 초봉 $37,200, 수요 높음 | SSOC 3332 기준. 아시아 대표 국제회의 개최지로 다국어 이벤트 기획 수요 우수",
+    "metadata": {
+      "iso_code": "SGP",
+      "doc_type": "jobs_detail",
+      "country_kr": "싱가포르",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Singapore",
+      "bundle": "extended",
+      "data_year": 2025,
+      "source": "싱가포르 인력부 MOM / ILOSTAT (2025, 거주자 기준 · SDG시급 $23.65(2025))"
+    }
+  },
+  {
+    "id": "PRT_country_macro",
+    "text": "[국가 거시 청년고용 요약] 포르투갈 (Portugal, PRT) | OECD 회원국 (남유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 27.9% | 청년 실업률: 19.5% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $26,800 USD (한국 대비 0.75배) / PPP $37,400 USD (한국 대비 0.75배)\n- 출처 연도·기관: 2025년, INE Portugal·Eurostat / OECD·ILOSTAT (2025, SDG시급 $9.70(2025) · 15~24세 월임금 $1,590 PPP(2025) · 30세미만 연 $30,151 PPP(2022))",
+    "metadata": {
+      "iso_code": "PRT",
+      "doc_type": "country_macro",
+      "country_kr": "포르투갈",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Portugal",
+      "data_year": 2025,
+      "source": "INE Portugal·Eurostat / OECD·ILOSTAT (2025, SDG시급 $9.70(2025) · 15~24세 월임금 $1,590 PPP(2025) · 30세미만 연 $30,151 PPP(2022))"
+    }
+  },
+  {
+    "id": "PRT_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 포르투갈 (Portugal, PRT) | 청년 기준 연령: 만 15~24세 | 청년 고용률 27.9%, 실업률 19.5%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 5.4%, 명목 $41,000, PPP $57,200, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 10.9%, 명목 $37,100, PPP $51,800, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 17.4%, 명목 $31,000, PPP $43,300, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 11.5%, 명목 $35,200, PPP $49,100, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 20.1%, 명목 $27,600, PPP $38,600, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 6.2%, 명목 $32,800, PPP $45,800, 전망 높음\n- 교육·연구(ISCO-23): 비중 2.7%, 명목 $32,000, PPP $44,700, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 5.4%, 명목 $26,900, PPP $37,500, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 9.1%, 명목 $29,700, PPP $41,400, 전망 완만\n- 관광·서비스(ISCO-51): 비중 11.4%, 명목 $20,200, PPP $28,200, 전망 높음",
+    "metadata": {
+      "iso_code": "PRT",
+      "doc_type": "jobs_macro",
+      "country_kr": "포르투갈",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Portugal",
+      "data_year": 2025,
+      "source": "INE Portugal·Eurostat / OECD·ILOSTAT (2025, SDG시급 $9.70(2025) · 15~24세 월임금 $1,590 PPP(2025) · 30세미만 연 $30,151 PPP(2022))"
+    }
+  },
+  {
+    "id": "VNM_jobs_detail_core",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 베트남 (Vietnam, VNM) - IT·소프트웨어 / 경영·금융·회계 / 엔지니어링·제조 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 38.4% (2024년, 베트남 통계청 GSO / ILOSTAT (2024, SDG시급 $1.86(2024) · 15~24세 청년임금 연 $11,712·월 $976 PPP(2024)))\n- [IT·소프트웨어] 소프트웨어·클라우드 엔지니어 (Software & Cloud Engineer | VSCO-2512): 공식 평균 연봉 $6,800, 신입 초봉 $4,700, 수요 매우 높음 | 베트남(VSCO) 기준 클라우드·백엔드·풀스택 개발 핵심 수요 직군. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발\n- [IT·소프트웨어] 데이터·AI 머신러닝 엔지니어 (Data & AI Machine Learning Engineer | VSCO-2521): 공식 평균 연봉 $7,100, 신입 초봉 $4,900, 수요 매우 높음 | 베트남(VSCO) 기준 기업 AI 전환 및 데이터 플랫폼 구축 수요 급증. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발\n- [경영·금융·회계] 재무분석·투자 애널리스트 (Financial & Investment Analyst | VSCO-2413): 공식 평균 연봉 $6,300, 신입 초봉 $4,400, 수요 높음 | 베트남(VSCO) 기준 기업 재무기획(FP&A)·투자분석·자산운용 핵심 직무. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발\n- [경영·금융·회계] 국제 회계·감사 스페셜리스트 (International Accountant & Auditor | VSCO-2411): 공식 평균 연봉 $6,000, 신입 초봉 $4,200, 수요 높음 | 베트남(VSCO) 기준 IFRS·세무·내부통제 및 다국적 법인 결산 담당. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발\n- [엔지니어링·제조] 기계·친환경 에너지 엔지니어 (Mechanical & Clean Energy Engineer | VSCO-2144): 공식 평균 연봉 $5,700, 신입 초봉 $4,000, 수요 높음 | 베트남(VSCO) 기준 신재생에너지·모빌리티·스마트 제조 설비 설계. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발\n- [엔지니어링·제조] 전기·전자·자동화 엔지니어 (Electrical & Automation Engineer | VSCO-2151): 공식 평균 연봉 $5,900, 신입 초봉 $4,100, 수요 높음 | 베트남(VSCO) 기준 반도체·전력망·산업 자동화 제어 시스템 담당. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발",
+    "metadata": {
+      "iso_code": "VNM",
+      "doc_type": "jobs_detail",
+      "country_kr": "베트남",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Vietnam",
+      "bundle": "core",
+      "data_year": 2024,
+      "source": "베트남 통계청 GSO / ILOSTAT (2024, SDG시급 $1.86(2024) · 15~24세 청년임금 연 $11,712·월 $976 PPP(2024))"
+    }
+  },
+  {
+    "id": "SVK_country_macro",
+    "text": "[국가 거시 청년고용 요약] 슬로바키아 (Slovakia, SVK) | OECD 회원국 (동유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 21.7% | 청년 실업률: 15.3% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $20,600 USD (한국 대비 0.58배) / PPP $32,900 USD (한국 대비 0.66배)\n- 출처 연도·기관: 2025년, ŠÚ SR Slovakia·Eurostat / OECD·ILOSTAT (2025, SDG시급 $9.62(2022) · 15~24세 월임금 $3,110 PPP(2025) · 30세미만 연 $29,138 PPP(2022))",
+    "metadata": {
+      "iso_code": "SVK",
+      "doc_type": "country_macro",
+      "country_kr": "슬로바키아",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Slovakia",
+      "data_year": 2025,
+      "source": "ŠÚ SR Slovakia·Eurostat / OECD·ILOSTAT (2025, SDG시급 $9.62(2022) · 15~24세 월임금 $3,110 PPP(2025) · 30세미만 연 $29,138 PPP(2022))"
+    }
+  },
+  {
+    "id": "SVK_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 슬로바키아 (Slovakia, SVK) | 청년 기준 연령: 만 15~24세 | 청년 고용률 21.7%, 실업률 15.3%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 1.8%, 명목 $28,200, PPP $45,000, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 2.0%, 명목 $25,600, PPP $40,800, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 44.7%, 명목 $23,100, PPP $36,900, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 4.8%, 명목 $24,300, PPP $38,800, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 15.1%, 명목 $20,100, PPP $32,100, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 3.6%, 명목 $22,400, PPP $35,800, 전망 높음\n- 교육·연구(ISCO-23): 비중 5.1%, 명목 $21,900, PPP $35,000, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 13.6%, 명목 $20,000, PPP $32,000, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 1.6%, 명목 $22,100, PPP $35,300, 전망 완만\n- 관광·서비스(ISCO-51): 비중 7.7%, 명목 $15,300, PPP $24,500, 전망 보통",
+    "metadata": {
+      "iso_code": "SVK",
+      "doc_type": "jobs_macro",
+      "country_kr": "슬로바키아",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Slovakia",
+      "data_year": 2025,
+      "source": "ŠÚ SR Slovakia·Eurostat / OECD·ILOSTAT (2025, SDG시급 $9.62(2022) · 15~24세 월임금 $3,110 PPP(2025) · 30세미만 연 $29,138 PPP(2022))"
+    }
+  },
+  {
+    "id": "VNM_jobs_detail_extended",
+    "text": "[국가별 세부 직무 공식 연봉·초봉·수요] 베트남 (Vietnam, VNM) - 보건·의료 / 마케팅·영업 / 디자인·미디어 / 교육·연구 / 물류·무역 / 법률·행정 / 관광·서비스 세부 직무\n- 청년 기준 연령(youth_age_range): 만 15~24세 | 국가 청년 고용률: 38.4% (2024년, 베트남 통계청 GSO / ILOSTAT (2024, SDG시급 $1.86(2024) · 15~24세 청년임금 연 $11,712·월 $976 PPP(2024)))\n- [보건·의료] 공인 간호사·임상 케어 전문가 (Registered Nurse & Clinical Specialist | VSCO-2221): 공식 평균 연봉 $5,200, 신입 초봉 $3,800, 수요 매우 높음 | 베트남(VSCO) 기준 고령화 및 의료인력 부족으로 해외 면허 전환 채용 활발. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발\n- [보건·의료] 바이오·제약 연구개발 스페셜리스트 (Biopharma R&D Specialist | VSCO-2131): 공식 평균 연봉 $6,000, 신입 초봉 $4,200, 수요 높음 | 베트남(VSCO) 기준 임상시험·신약개발·바이오 공정 품질관리(QA/QC). 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발\n- [마케팅·영업] 디지털·그로스 마케팅 매니저 (Digital & Growth Marketing Manager | VSCO-2431): 공식 평균 연봉 $4,900, 신입 초봉 $3,600, 수요 높음 | 베트남(VSCO) 기준 데이터 기반 퍼포먼스 마케팅 및 글로벌 브랜드 확장. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발\n- [마케팅·영업] 글로벌 B2B 어카운트 매니저 (Global B2B Account Manager | VSCO-2433): 공식 평균 연봉 $5,400, 신입 초봉 $3,700, 수요 높음 | 베트남(VSCO) 기준 SaaS·제조 솔루션 법인영업 및 파트너십 개발. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발\n- [디자인·미디어] UX·UI 프로덕트 디자이너 (UX/UI Product Designer | VSCO-2166): 공식 평균 연봉 $5,100, 신입 초봉 $3,600, 수요 높음 | 베트남(VSCO) 기준 디지털 서비스 사용자 경험 설계 및 디자인 시스템 구축. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발\n- [디자인·미디어] 브랜드·디지털 콘텐츠 디자이너 (Brand & Digital Content Designer | VSCO-2163): 공식 평균 연봉 $4,400, 신입 초봉 $3,300, 수요 보통 | 베트남(VSCO) 기준 글로벌 캠페인 비주얼·영상·인터랙티브 미디어 제작. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발\n- [교육·연구] 대학·연구소 R&D 연구원 (University & Institute Researcher | VSCO-2310): 공식 평균 연봉 $5,200, 신입 초봉 $3,700, 수요 보통 | 베트남(VSCO) 기준 이공계·사회과학 국제 공동연구 및 박사후 연구직. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발\n- [교육·연구] 에듀테크·기업 교육(L&D) 전문가 (EdTech & Corporate L&D Specialist | VSCO-2359): 공식 평균 연봉 $4,600, 신입 초봉 $3,400, 수요 보통 | 베트남(VSCO) 기준 디지털 학습 플랫폼 설계 및 글로벌 조직 역량 개발. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발\n- [물류·무역] 글로벌 공급망(SCM) 애널리스트 (Global Supply Chain Analyst | VSCO-3331): 공식 평균 연봉 $4,900, 신입 초봉 $3,600, 수요 높음 | 베트남(VSCO) 기준 다국적 조달·재고 최적화 및 수출입 통관 관리. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발\n- [물류·무역] 국제 물류·물류센터 운영 매니저 (International Logistics Operations Manager | VSCO-1324): 공식 평균 연봉 $5,200, 신입 초봉 $3,600, 수요 높음 | 베트남(VSCO) 기준 이커머스 풀필먼트 및 해상·항공 화물 운영 관리. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발\n- [법률·행정] 기업 규제·컴플라이언스 담당자 (Corporate Compliance & Risk Officer | VSCO-2619): 공식 평균 연봉 $5,900, 신입 초봉 $4,100, 수요 높음 | 베트남(VSCO) 기준 개인정보보호·금융규제·ESG 공시 대응 전문 인력. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발\n- [법률·행정] 글로벌 인사(HRBP) 스페셜리스트 (Global HRBP Specialist | VSCO-2423): 공식 평균 연봉 $5,000, 신입 초봉 $3,600, 수요 보통 | 베트남(VSCO) 기준 다국적 인재 채용·보상·노무 관리 및 조직문화 담당. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발\n- [관광·서비스] 호텔·호스피탈리티 운영 매니저 (Hotel & Hospitality Operations Manager | VSCO-1411): 공식 평균 연봉 $3,900, 신입 초봉 $2,900, 수요 보통 | 베트남(VSCO) 기준 글로벌 체인 호텔·리조트 고객경험 및 수익 관리. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발\n- [관광·서비스] 국제 컨벤션·MICE 이벤트 플래너 (International MICE & Event Planner | VSCO-3332): 공식 평균 연봉 $4,100, 신입 초봉 $3,000, 수요 보통 | 베트남(VSCO) 기준 글로벌 콘퍼런스·박람회 기획 및 다국어 운영. 한국계 제조·IT 아웃소싱·유통 법인 다수 진출, 주재원·현지채용 관리자 수요 활발",
+    "metadata": {
+      "iso_code": "VNM",
+      "doc_type": "jobs_detail",
+      "country_kr": "베트남",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Vietnam",
+      "bundle": "extended",
+      "data_year": 2024,
+      "source": "베트남 통계청 GSO / ILOSTAT (2024, SDG시급 $1.86(2024) · 15~24세 청년임금 연 $11,712·월 $976 PPP(2024))"
+    }
+  },
+  {
+    "id": "SVN_country_macro",
+    "text": "[국가 거시 청년고용 요약] 슬로베니아 (Slovenia, SVN) | OECD 회원국 (남유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 31.1% | 청년 실업률: 12.1% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $30,400 USD (한국 대비 0.85배) / PPP $43,800 USD (한국 대비 0.88배)\n- 출처 연도·기관: 2025년, SURS Slovenia·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $4,272 PPP(2025) · 30세미만 연 $41,802 PPP(2022))",
+    "metadata": {
+      "iso_code": "SVN",
+      "doc_type": "country_macro",
+      "country_kr": "슬로베니아",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Slovenia",
+      "data_year": 2025,
+      "source": "SURS Slovenia·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $4,272 PPP(2025) · 30세미만 연 $41,802 PPP(2022))"
+    }
+  },
+  {
+    "id": "SVN_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 슬로베니아 (Slovenia, SVN) | 청년 기준 연령: 만 15~24세 | 청년 고용률 31.1%, 실업률 12.1%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 4.1%, 명목 $41,500, PPP $59,800, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 5.7%, 명목 $37,500, PPP $54,000, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 27.4%, 명목 $33,700, PPP $48,600, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 10.3%, 명목 $35,600, PPP $51,300, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 14.2%, 명목 $29,900, PPP $43,000, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 3.2%, 명목 $32,900, PPP $47,400, 전망 높음\n- 교육·연구(ISCO-23): 비중 3.9%, 명목 $32,300, PPP $46,500, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 7.4%, 명목 $29,500, PPP $42,500, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 7.6%, 명목 $32,800, PPP $47,300, 전망 완만\n- 관광·서비스(ISCO-51): 비중 16.4%, 명목 $23,000, PPP $33,100, 전망 보통",
+    "metadata": {
+      "iso_code": "SVN",
+      "doc_type": "jobs_macro",
+      "country_kr": "슬로베니아",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Slovenia",
+      "data_year": 2025,
+      "source": "SURS Slovenia·Eurostat / OECD·ILOSTAT (2025, 15~24세 월임금 $4,272 PPP(2025) · 30세미만 연 $41,802 PPP(2022))"
+    }
+  },
+  {
+    "id": "SWE_country_macro",
+    "text": "[국가 거시 청년고용 요약] 스웨덴 (Sweden, SWE) | OECD 회원국 (북유럽)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 43.3% | 청년 실업률: 24.3% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $53,600 USD (한국 대비 1.50배) / PPP $56,200 USD (한국 대비 1.13배)\n- 출처 연도·기관: 2025년, SCB Sweden·Eurostat / OECD·ILOSTAT (2025, SDG시급 $21.74(2022) · 15~24세 월임금 $3,442 PPP(2025) · 30세미만 연 $49,336 PPP(2022))",
+    "metadata": {
+      "iso_code": "SWE",
+      "doc_type": "country_macro",
+      "country_kr": "스웨덴",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Sweden",
+      "data_year": 2025,
+      "source": "SCB Sweden·Eurostat / OECD·ILOSTAT (2025, SDG시급 $21.74(2022) · 15~24세 월임금 $3,442 PPP(2025) · 30세미만 연 $49,336 PPP(2022))"
+    }
+  },
+  {
+    "id": "SWE_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 스웨덴 (Sweden, SWE) | 청년 기준 연령: 만 15~24세 | 청년 고용률 43.3%, 실업률 24.3%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 2.9%, 명목 $66,900, PPP $70,100, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 7.7%, 명목 $60,800, PPP $63,800, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 14.6%, 명목 $55,800, PPP $58,500, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 19.4%, 명목 $57,800, PPP $60,600, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 18.5%, 명목 $56,600, PPP $59,300, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 7.6%, 명목 $53,200, PPP $55,800, 전망 높음\n- 교육·연구(ISCO-23): 비중 3.0%, 명목 $51,700, PPP $54,200, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 10.9%, 명목 $48,400, PPP $50,700, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 6.4%, 명목 $53,100, PPP $55,700, 전망 완만\n- 관광·서비스(ISCO-51): 비중 9.1%, 명목 $49,000, PPP $51,300, 전망 보통",
+    "metadata": {
+      "iso_code": "SWE",
+      "doc_type": "jobs_macro",
+      "country_kr": "스웨덴",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Sweden",
+      "data_year": 2025,
+      "source": "SCB Sweden·Eurostat / OECD·ILOSTAT (2025, SDG시급 $21.74(2022) · 15~24세 월임금 $3,442 PPP(2025) · 30세미만 연 $49,336 PPP(2022))"
+    }
+  },
+  {
+    "id": "TUR_country_macro",
+    "text": "[국가 거시 청년고용 요약] 튀르키예 (Turkey, TUR) | OECD 회원국 (서아시아)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 40.3% | 청년 실업률: 15.3% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $14,200 USD (한국 대비 0.40배) / PPP $34,500 USD (한국 대비 0.69배)\n- 출처 연도·기관: 2025년, TÜİK TurkStat / OECD·ILOSTAT (2025, SDG시급 $6.11(2025) · 15~24세 월임금 $1,387 PPP(2025))",
+    "metadata": {
+      "iso_code": "TUR",
+      "doc_type": "country_macro",
+      "country_kr": "튀르키예",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Turkey",
+      "data_year": 2025,
+      "source": "TÜİK TurkStat / OECD·ILOSTAT (2025, SDG시급 $6.11(2025) · 15~24세 월임금 $1,387 PPP(2025))"
+    }
+  },
+  {
+    "id": "TUR_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 튀르키예 (Turkey, TUR) | 청년 기준 연령: 만 15~24세 | 청년 고용률 40.3%, 실업률 15.3%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 1.4%, 명목 $23,900, PPP $58,000, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 4.3%, 명목 $23,000, PPP $56,000, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 25.8%, 명목 $18,100, PPP $44,000, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 7.2%, 명목 $20,800, PPP $50,600, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 22.6%, 명목 $14,900, PPP $36,300, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 2.7%, 명목 $19,300, PPP $46,800, 전망 높음\n- 교육·연구(ISCO-23): 비중 2.2%, 명목 $20,200, PPP $49,100, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 9.9%, 명목 $14,100, PPP $34,200, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 7.3%, 명목 $17,500, PPP $42,600, 전망 완만\n- 관광·서비스(ISCO-51): 비중 16.6%, 명목 $9,400, PPP $22,800, 전망 보통",
+    "metadata": {
+      "iso_code": "TUR",
+      "doc_type": "jobs_macro",
+      "country_kr": "튀르키예",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Turkey",
+      "data_year": 2025,
+      "source": "TÜİK TurkStat / OECD·ILOSTAT (2025, SDG시급 $6.11(2025) · 15~24세 월임금 $1,387 PPP(2025))"
+    }
+  },
+  {
+    "id": "USA_country_macro",
+    "text": "[국가 거시 청년고용 요약] 미국(미합중국) (United States, USA) | OECD 회원국 (북미)\n- 청년 기준 연령(youth_age_range): 만 16~24세\n- 청년 고용률: 50.0% | 청년 실업률: 10.0% (조사 연령: 만 16~24세)\n- 평균 연봉: 명목 $80,100 USD (한국 대비 2.24배) / PPP $80,100 USD (한국 대비 1.61배)\n- 출처 연도·기관: 2025년, 미 노동통계국 BLS CPS·OES / OECD·ILOSTAT (2025, SDG시급 $43.49(2025) · 15~24세 월임금 $2,743 PPP(2025))",
+    "metadata": {
+      "iso_code": "USA",
+      "doc_type": "country_macro",
+      "country_kr": "미국",
+      "youth_age_range": "만 16~24세",
+      "country_en": "United States",
+      "data_year": 2025,
+      "source": "미 노동통계국 BLS CPS·OES / OECD·ILOSTAT (2025, SDG시급 $43.49(2025) · 15~24세 월임금 $2,743 PPP(2025))"
+    }
+  },
+  {
+    "id": "USA_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 미국(미합중국) (United States, USA) | 청년 기준 연령: 만 16~24세 | 청년 고용률 50.0%, 실업률 10.0%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 2.5%, 명목 $121,600, PPP $121,600, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 7.9%, 명목 $111,100, PPP $111,100, 전망 매우 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 10.8%, 명목 $91,300, PPP $91,300, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 14.9%, 명목 $100,400, PPP $100,400, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 16.4%, 명목 $75,300, PPP $75,300, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 5.5%, 명목 $92,500, PPP $92,500, 전망 높음\n- 교육·연구(ISCO-23): 비중 4.1%, 명목 $95,000, PPP $95,000, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 4.7%, 명목 $69,600, PPP $69,600, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 12.1%, 명목 $82,100, PPP $82,100, 전망 완만\n- 관광·서비스(ISCO-51): 비중 21.2%, 명목 $50,400, PPP $50,400, 전망 보통",
+    "metadata": {
+      "iso_code": "USA",
+      "doc_type": "jobs_macro",
+      "country_kr": "미국",
+      "youth_age_range": "만 16~24세",
+      "country_en": "United States",
+      "data_year": 2025,
+      "source": "미 노동통계국 BLS CPS·OES / OECD·ILOSTAT (2025, SDG시급 $43.49(2025) · 15~24세 월임금 $2,743 PPP(2025))"
+    }
+  },
+  {
+    "id": "ARE_country_macro",
+    "text": "[국가 거시 청년고용 요약] 아랍에미리트(UAE·두바이) (United Arab Emirates, ARE) | 비OECD 주요 진출국 (중동)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 50.8% | 청년 실업률: 4.9% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $52,500 USD (한국 대비 1.47배) / PPP $68,200 USD (한국 대비 1.37배)\n- 출처 연도·기관: 2025년, UAE 연방경쟁력통계청 FCSC / ILOSTAT (2025)",
+    "metadata": {
+      "iso_code": "ARE",
+      "doc_type": "country_macro",
+      "country_kr": "아랍에미리트",
+      "youth_age_range": "만 15~24세",
+      "country_en": "United Arab Emirates",
+      "data_year": 2025,
+      "source": "UAE 연방경쟁력통계청 FCSC / ILOSTAT (2025)"
+    }
+  },
+  {
+    "id": "ARE_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 아랍에미리트(UAE·두바이) (United Arab Emirates, ARE) | 청년 기준 연령: 만 15~24세 | 청년 고용률 50.8%, 실업률 4.9%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 2.1%, 명목 $74,200, PPP $96,400, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 23.3%, 명목 $68,800, PPP $89,400, 전망 매우 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 20.3%, 명목 $61,300, PPP $79,600, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 1.6%, 명목 $63,400, PPP $82,400, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 15.5%, 명목 $53,800, PPP $69,800, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 2.5%, 명목 $50,500, PPP $65,600, 전망 높음\n- 교육·연구(ISCO-23): 비중 1.4%, 명목 $51,600, PPP $67,000, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 13.0%, 명목 $47,800, PPP $62,200, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 8.5%, 명목 $60,200, PPP $78,200, 전망 완만\n- 관광·서비스(ISCO-51): 비중 11.7%, 명목 $38,700, PPP $50,300, 전망 높음",
+    "metadata": {
+      "iso_code": "ARE",
+      "doc_type": "jobs_macro",
+      "country_kr": "아랍에미리트",
+      "youth_age_range": "만 15~24세",
+      "country_en": "United Arab Emirates",
+      "data_year": 2025,
+      "source": "UAE 연방경쟁력통계청 FCSC / ILOSTAT (2025)"
+    }
+  },
+  {
+    "id": "CHN_country_macro",
+    "text": "[국가 거시 청년고용 요약] 중국 (China, CHN) | 비OECD 주요 진출국 (동아시아)\n- 청년 기준 연령(youth_age_range): 만 16~24세\n- 청년 고용률: 41.5% | 청년 실업률: 14.2% (조사 연령: 만 16~24세)\n- 평균 연봉: 명목 $15,400 USD (한국 대비 0.43배) / PPP $28,600 USD (한국 대비 0.57배)\n- 출처 연도·기관: 2024년, 중국 국가통계국 NBS / ILOSTAT (2024, 비재학생 도시조사 기준 · SDG시급 비민영 $7.12·민영 $3.94(2025))",
+    "metadata": {
+      "iso_code": "CHN",
+      "doc_type": "country_macro",
+      "country_kr": "중국",
+      "youth_age_range": "만 16~24세",
+      "country_en": "China",
+      "data_year": 2024,
+      "source": "중국 국가통계국 NBS / ILOSTAT (2024, 비재학생 도시조사 기준 · SDG시급 비민영 $7.12·민영 $3.94(2025))"
+    }
+  },
+  {
+    "id": "CHN_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 중국 (China, CHN) | 청년 기준 연령: 만 16~24세 | 청년 고용률 41.5%, 실업률 14.2%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 3.2%, 명목 $20,700, PPP $38,500, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 5.1%, 명목 $19,200, PPP $35,700, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 18.9%, 명목 $17,100, PPP $31,800, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 10.7%, 명목 $17,700, PPP $32,900, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 23.2%, 명목 $15,000, PPP $27,900, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 2.3%, 명목 $14,100, PPP $26,200, 전망 높음\n- 교육·연구(ISCO-23): 비중 1.9%, 명목 $14,400, PPP $26,800, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 6.5%, 명목 $13,400, PPP $24,800, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 5.8%, 명목 $16,800, PPP $31,300, 전망 완만\n- 관광·서비스(ISCO-51): 비중 22.4%, 명목 $10,800, PPP $20,100, 전망 보통",
+    "metadata": {
+      "iso_code": "CHN",
+      "doc_type": "jobs_macro",
+      "country_kr": "중국",
+      "youth_age_range": "만 16~24세",
+      "country_en": "China",
+      "data_year": 2024,
+      "source": "중국 국가통계국 NBS / ILOSTAT (2024, 비재학생 도시조사 기준 · SDG시급 비민영 $7.12·민영 $3.94(2025))"
+    }
+  },
+  {
+    "id": "IDN_country_macro",
+    "text": "[국가 거시 청년고용 요약] 인도네시아 (Indonesia, IDN) | 비OECD 주요 진출국 (동남아시아)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 41.8% | 청년 실업률: 15.2% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $4,200 USD (한국 대비 0.12배) / PPP $11,800 USD (한국 대비 0.24배)\n- 출처 연도·기관: 2024년, 인도네시아 통계청 BPS Sakernas / ILOSTAT (2024, BPS 월평균 3.33백만 IDR(2025.8) · SDG시급 $1.07(2024) · 15~24세 청년임금 연 $5,098·월 $425 PPP(2024))",
+    "metadata": {
+      "iso_code": "IDN",
+      "doc_type": "country_macro",
+      "country_kr": "인도네시아",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Indonesia",
+      "data_year": 2024,
+      "source": "인도네시아 통계청 BPS Sakernas / ILOSTAT (2024, BPS 월평균 3.33백만 IDR(2025.8) · SDG시급 $1.07(2024) · 15~24세 청년임금 연 $5,098·월 $425 PPP(2024))"
+    }
+  },
+  {
+    "id": "IDN_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 인도네시아 (Indonesia, IDN) | 청년 기준 연령: 만 15~24세 | 청년 고용률 41.8%, 실업률 15.2%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 0.7%, 명목 $5,700, PPP $15,900, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 2.2%, 명목 $5,600, PPP $15,800, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 14.3%, 명목 $4,600, PPP $12,800, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 2.4%, 명목 $5,000, PPP $14,000, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 45.8%, 명목 $4,000, PPP $11,300, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 1.4%, 명목 $4,600, PPP $13,000, 전망 높음\n- 교육·연구(ISCO-23): 비중 5.4%, 명목 $4,400, PPP $12,400, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 8.3%, 명목 $4,500, PPP $12,600, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 7.9%, 명목 $5,000, PPP $14,000, 전망 완만\n- 관광·서비스(ISCO-51): 비중 11.5%, 명목 $3,000, PPP $8,500, 전망 보통",
+    "metadata": {
+      "iso_code": "IDN",
+      "doc_type": "jobs_macro",
+      "country_kr": "인도네시아",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Indonesia",
+      "data_year": 2024,
+      "source": "인도네시아 통계청 BPS Sakernas / ILOSTAT (2024, BPS 월평균 3.33백만 IDR(2025.8) · SDG시급 $1.07(2024) · 15~24세 청년임금 연 $5,098·월 $425 PPP(2024))"
+    }
+  },
+  {
+    "id": "SGP_country_macro",
+    "text": "[국가 거시 청년고용 요약] 싱가포르 (Singapore, SGP) | 비OECD 주요 진출국 (동남아시아)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 31.3% | 청년 실업률: 7.2% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $58,600 USD (한국 대비 1.64배) / PPP $72,400 USD (한국 대비 1.45배)\n- 출처 연도·기관: 2025년, 싱가포르 인력부 MOM / ILOSTAT (2025, 거주자 기준 · SDG시급 $23.65(2025))",
+    "metadata": {
+      "iso_code": "SGP",
+      "doc_type": "country_macro",
+      "country_kr": "싱가포르",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Singapore",
+      "data_year": 2025,
+      "source": "싱가포르 인력부 MOM / ILOSTAT (2025, 거주자 기준 · SDG시급 $23.65(2025))"
+    }
+  },
+  {
+    "id": "SGP_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 싱가포르 (Singapore, SGP) | 청년 기준 연령: 만 15~24세 | 청년 고용률 31.3%, 실업률 7.2%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 5.9%, 명목 $80,900, PPP $99,900, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 17.2%, 명목 $75,000, PPP $92,700, 전망 매우 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 10.4%, 명목 $66,800, PPP $82,500, 전망 높음\n- 보건·의료(ISCO-22/32): 비중 8.3%, 명목 $69,100, PPP $85,400, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 16.5%, 명목 $58,600, PPP $72,400, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 4.7%, 명목 $55,100, PPP $68,100, 전망 높음\n- 교육·연구(ISCO-23): 비중 0.5%, 명목 $56,300, PPP $69,500, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 5.6%, 명목 $58,200, PPP $71,900, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 18.1%, 명목 $65,600, PPP $81,100, 전망 완만\n- 관광·서비스(ISCO-51): 비중 12.8%, 명목 $42,200, PPP $52,100, 전망 보통",
+    "metadata": {
+      "iso_code": "SGP",
+      "doc_type": "jobs_macro",
+      "country_kr": "싱가포르",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Singapore",
+      "data_year": 2025,
+      "source": "싱가포르 인력부 MOM / ILOSTAT (2025, 거주자 기준 · SDG시급 $23.65(2025))"
+    }
+  },
+  {
+    "id": "VNM_country_macro",
+    "text": "[국가 거시 청년고용 요약] 베트남 (Vietnam, VNM) | 비OECD 주요 진출국 (동남아시아)\n- 청년 기준 연령(youth_age_range): 만 15~24세\n- 청년 고용률: 38.4% | 청년 실업률: 6.4% (조사 연령: 만 15~24세)\n- 평균 연봉: 명목 $4,800 USD (한국 대비 0.13배) / PPP $12,400 USD (한국 대비 0.25배)\n- 출처 연도·기관: 2024년, 베트남 통계청 GSO / ILOSTAT (2024, SDG시급 $1.86(2024) · 15~24세 청년임금 연 $11,712·월 $976 PPP(2024))",
+    "metadata": {
+      "iso_code": "VNM",
+      "doc_type": "country_macro",
+      "country_kr": "베트남",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Vietnam",
+      "data_year": 2024,
+      "source": "베트남 통계청 GSO / ILOSTAT (2024, SDG시급 $1.86(2024) · 15~24세 청년임금 연 $11,712·월 $976 PPP(2024))"
+    }
+  },
+  {
+    "id": "VNM_jobs_macro",
+    "text": "[국가별 10대 직무군 연봉·청년비중] 베트남 (Vietnam, VNM) | 청년 기준 연령: 만 15~24세 | 청년 고용률 38.4%, 실업률 6.4%\n직무군(ISCO) | 청년비중 | 명목연봉 | PPP연봉 | 전망\n- IT·소프트웨어(ISCO-25): 비중 1.7%, 명목 $7,600, PPP $19,600, 전망 매우 높음\n- 경영·금융·회계(ISCO-24): 비중 5.4%, 명목 $7,000, PPP $18,100, 전망 높음\n- 엔지니어링·제조(ISCO-21/72): 비중 41.4%, 명목 $5,800, PPP $15,000, 전망 매우 높음\n- 보건·의료(ISCO-22/32): 비중 1.8%, 명목 $6,400, PPP $16,500, 전망 매우 높음\n- 마케팅·영업(ISCO-243/52): 비중 24.9%, 명목 $5,000, PPP $12,900, 전망 보통\n- 디자인·미디어(ISCO-216/26): 비중 0.8%, 명목 $5,900, PPP $15,200, 전망 높음\n- 교육·연구(ISCO-23): 비중 1.7%, 명목 $5,900, PPP $15,300, 전망 보통\n- 물류·무역(ISCO-333/43): 비중 5.2%, 명목 $5,000, PPP $12,800, 전망 높음\n- 법률·행정(ISCO-261/41): 비중 3.6%, 명목 $5,800, PPP $14,900, 전망 완만\n- 관광·서비스(ISCO-51): 비중 13.4%, 명목 $3,600, PPP $9,300, 전망 보통",
+    "metadata": {
+      "iso_code": "VNM",
+      "doc_type": "jobs_macro",
+      "country_kr": "베트남",
+      "youth_age_range": "만 15~24세",
+      "country_en": "Vietnam",
+      "data_year": 2024,
+      "source": "베트남 통계청 GSO / ILOSTAT (2024, SDG시급 $1.86(2024) · 15~24세 청년임금 연 $11,712·월 $976 PPP(2024))"
+    }
+  }
+]
